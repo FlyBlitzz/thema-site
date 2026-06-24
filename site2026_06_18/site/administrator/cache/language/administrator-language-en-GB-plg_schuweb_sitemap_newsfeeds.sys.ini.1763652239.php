@@ -1,0 +1,6 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_SCHUWEB_SITEMAP_NEWSFEEDS' => 'SchuWeb Sitemap - SchuWeb Sitemap Integration for Newsfeeds',
+  'PLG_SCHUWEB_SITEMAP_NEWSFEEDS_DESCRIPTION' => 'Adds support for Newsfeeds component',
+);

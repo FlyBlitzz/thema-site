@@ -1,0 +1,10 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_FIELDS_CHECKBOXES' => 'Champs - Cases à cocher',
+  'PLG_FIELDS_CHECKBOXES_LABEL' => 'Cases à cocher (%s)',
+  'PLG_FIELDS_CHECKBOXES_PARAMS_OPTIONS_LABEL' => 'Valeurs de la case à cocher',
+  'PLG_FIELDS_CHECKBOXES_PARAMS_OPTIONS_NAME_LABEL' => 'Texte',
+  'PLG_FIELDS_CHECKBOXES_PARAMS_OPTIONS_VALUE_LABEL' => 'Valeur',
+  'PLG_FIELDS_CHECKBOXES_XML_DESCRIPTION' => 'Ce plugin permet de créer de nouveaux champs de type \'checkboxes\' dans les extensions où les champs personnalisés sont implémentés.',
+);

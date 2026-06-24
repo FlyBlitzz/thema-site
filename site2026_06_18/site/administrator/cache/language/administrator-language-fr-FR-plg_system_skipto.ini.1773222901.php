@@ -1,0 +1,27 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_SYSTEM_SKIPTO' => 'Système - Navigation "Passer à"',
+  'PLG_SYSTEM_SKIPTO_ACCESS_KEY' => 'La clé d\'accès est $key',
+  'PLG_SYSTEM_SKIPTO_HEADING' => 'Aperçu de la page',
+  'PLG_SYSTEM_SKIPTO_HEADING_LEVEL' => 'Niveau de titre',
+  'PLG_SYSTEM_SKIPTO_HEADING_MOFN' => ' ($m sur $n)',
+  'PLG_SYSTEM_SKIPTO_HEADING_NONE' => 'Pas de titre pour passer au suivant',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_ASIDE' => 'De côté',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_FOOTER' => 'Footer',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_FORM' => 'Formulaire',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_HEADER' => 'Header',
+  'PLG_SYSTEM_SKIPTO_LANDMARK' => 'Points de repère',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_MAIN' => 'Principal',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_NAV' => 'Navigation',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_NONE' => 'Aucun point de repère à passer',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_REGION' => 'Région',
+  'PLG_SYSTEM_SKIPTO_LANDMARK_SEARCH' => 'Rechercher',
+  'PLG_SYSTEM_SKIPTO_MENU' => 'Points de repère et aperçu de la page',
+  'PLG_SYSTEM_SKIPTO_SECTION' => 'Section du site',
+  'PLG_SYSTEM_SKIPTO_SECTION_ADMIN' => 'Administration',
+  'PLG_SYSTEM_SKIPTO_SECTION_BOTH' => 'Les deux',
+  'PLG_SYSTEM_SKIPTO_SECTION_SITE' => 'Site',
+  'PLG_SYSTEM_SKIPTO_TITLE' => 'Navigation au clavier',
+  'PLG_SYSTEM_SKIPTO_XML_DESCRIPTION' => 'Ce plugin permet de créer un menu déroulant composé des liens vers les endroits importants d\'une page web donnée. Cela permet aux utilisateurs de clavier et de lecteur d\'écran de passer rapidement à l\'emplacement désiré en le choisissant dans le menu.',
+);

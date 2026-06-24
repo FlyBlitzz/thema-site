@@ -1,0 +1,7 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'MOD_BREADCRUMBS' => 'Fil de navigation',
+  'MOD_BREADCRUMBS_LAYOUT_DEFAULT' => 'Défaut',
+  'MOD_BREADCRUMBS_XML_DESCRIPTION' => 'Ce module affiche un fil de navigation permettant à l\'utilisateur de savoir où il se situe dans l\'arborescence du menu et de la remonter.',
+);

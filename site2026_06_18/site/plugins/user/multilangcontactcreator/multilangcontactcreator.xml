@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="user" method="upgrade" plugin="multilangcontactcreator">
+    <name>plg_user_multilangcontactcreator</name>
+    <author>Votre Nom</author>
+    <creationDate>Mars 2026</creationDate>
+    <copyright>(C) 2026 Votre Nom. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorEmail>votre@email.com</authorEmail>
+    <authorUrl>https://www.votresite.com</authorUrl>
+    <version>1.1.0</version>
+    <description>PLG_USER_MULTILANGCONTACTCREATOR_XML_DESCRIPTION</description>
+
+    <namespace path="src">Joomla\Plugin\User\MultilangContactCreator</namespace>
+
+    <files>
+        <filename plugin="multilangcontactcreator">multilangcontactcreator.xml</filename>
+        <folder>services</folder>
+        <folder>src</folder>
+    </files>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_user_multilangcontactcreator.ini</language>
+        <language tag="en-GB">en-GB/plg_user_multilangcontactcreator.sys.ini</language>
+        <language tag="fr-FR">fr-FR/plg_user_multilangcontactcreator.ini</language>
+        <language tag="fr-FR">fr-FR/plg_user_multilangcontactcreator.sys.ini</language>
+    </languages>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="category"
+                    type="category"
+                    extension="com_contact"
+                    label="PLG_USER_MULTILANGCONTACTCREATOR_FIELD_CATEGORY_LABEL"
+                    description="PLG_USER_MULTILANGCONTACTCREATOR_FIELD_CATEGORY_DESC"
+                    required="true"
+                    default=""
+                />
+                <field
+                    name="autopublish"
+                    type="radio"
+                    layout="joomla.form.field.radio.switcher"
+                    label="PLG_USER_MULTILANGCONTACTCREATOR_FIELD_AUTOPUBLISH_LABEL"
+                    description="PLG_USER_MULTILANGCONTACTCREATOR_FIELD_AUTOPUBLISH_DESC"
+                    default="0"
+                    >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field
+                    name="autowebpage"
+                    type="text"
+                    label="PLG_USER_MULTILANGCONTACTCREATOR_FIELD_AUTOWEBPAGE_LABEL"
+                    description="PLG_USER_MULTILANGCONTACTCREATOR_FIELD_AUTOWEBPAGE_DESC"
+                    default=""
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

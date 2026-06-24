@@ -1,0 +1,13 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_FIELDS_SQL' => 'Champs - SQL',
+  'PLG_FIELDS_SQL_CREATE_NOT_POSSIBLE' => 'Seul un Super Utilisateur peut créer un champ de type SQL !',
+  'PLG_FIELDS_SQL_LABEL' => 'SQL (%s)',
+  'PLG_FIELDS_SQL_PARAMS_HEADER_DESC' => 'Ajoutez une chaîne sans valeur en haut de la liste déroulante, par exemple \' -&#160;Sélectionner un article&#160;- \'.',
+  'PLG_FIELDS_SQL_PARAMS_HEADER_LABEL' => 'Header',
+  'PLG_FIELDS_SQL_PARAMS_MULTIPLE_LABEL' => 'Multiple',
+  'PLG_FIELDS_SQL_PARAMS_QUERY_DESC' => 'La requête SQL qui fournira les données de la liste déroulante. La requête doit retourner deux colonnes; une appelée \'value\' qui contiendra les valeurs des éléments de la liste; l\'autre appelée \'text\' contenant le texte dans la liste déroulante.',
+  'PLG_FIELDS_SQL_PARAMS_QUERY_LABEL' => 'Requête',
+  'PLG_FIELDS_SQL_XML_DESCRIPTION' => 'Ce plugin permet de créer de nouveaux champs de type \'sql\' dans les extensions où les champs personnalisés sont implémentés.',
+);

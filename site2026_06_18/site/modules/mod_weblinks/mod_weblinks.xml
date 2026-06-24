@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="3.5" client="site" method="upgrade">
+	<name>mod_weblinks</name>
+	<element>mod_weblinks</element>
+	<author>Joomla! Project</author>
+	<creationDate>2026-05-16</creationDate>
+	<copyright>Copyright (C) 2005 - 2017 Open Source Matters. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>admin@joomla.org</authorEmail>
+	<authorUrl>www.joomla.org</authorUrl>
+	<version>5.1.0</version>
+	<changelogurl>https://raw.githubusercontent.com/joomla-extensions/weblinks/5.x-dev/changelogs/mod_weblinks_changelog.xml</changelogurl>
+	<description>MOD_WEBLINKS_XML_DESCRIPTION</description>
+	<namespace path="src">Joomla\Module\Weblinks</namespace>
+	<files>
+		<folder>tmpl</folder>
+<folder>services</folder>
+<file>mod_weblinks.xml</file>
+<folder>src</folder>
+	</files>
+	<languages folder="language">
+		<language tag="ur-IN">ur-IN/mod_weblinks.ini</language>
+<language tag="ur-IN">ur-IN/mod_weblinks.sys.ini</language>
+<language tag="af-ZA">af-ZA/mod_weblinks.ini</language>
+<language tag="af-ZA">af-ZA/mod_weblinks.sys.ini</language>
+<language tag="hi-IN">hi-IN/mod_weblinks.ini</language>
+<language tag="hi-IN">hi-IN/mod_weblinks.sys.ini</language>
+<language tag="eo-XX">eo-XX/mod_weblinks.ini</language>
+<language tag="eo-XX">eo-XX/mod_weblinks.sys.ini</language>
+<language tag="es-CO">es-CO/mod_weblinks.ini</language>
+<language tag="es-CO">es-CO/mod_weblinks.sys.ini</language>
+<language tag="de-LI">de-LI/mod_weblinks.ini</language>
+<language tag="de-LI">de-LI/mod_weblinks.sys.ini</language>
+<language tag="pt-BR">pt-BR/mod_weblinks.ini</language>
+<language tag="pt-BR">pt-BR/mod_weblinks.sys.ini</language>
+<language tag="eu-ES">eu-ES/mod_weblinks.ini</language>
+<language tag="eu-ES">eu-ES/mod_weblinks.sys.ini</language>
+<language tag="ky-KG">ky-KG/mod_weblinks.ini</language>
+<language tag="ky-KG">ky-KG/mod_weblinks.sys.ini</language>
+<language tag="tr-TR">tr-TR/mod_weblinks.ini</language>
+<language tag="tr-TR">tr-TR/mod_weblinks.sys.ini</language>
+<language tag="bn-BD">bn-BD/mod_weblinks.ini</language>
+<language tag="bn-BD">bn-BD/mod_weblinks.sys.ini</language>
+<language tag="el-GR">el-GR/mod_weblinks.ini</language>
+<language tag="el-GR">el-GR/mod_weblinks.sys.ini</language>
+<language tag="it-IT">it-IT/mod_weblinks.ini</language>
+<language tag="it-IT">it-IT/mod_weblinks.sys.ini</language>
+<language tag="sr-RS">sr-RS/mod_weblinks.ini</language>
+<language tag="sr-RS">sr-RS/mod_weblinks.sys.ini</language>
+<language tag="ro-RO">ro-RO/mod_weblinks.ini</language>
+<language tag="ro-RO">ro-RO/mod_weblinks.sys.ini</language>
+<language tag="fi-FI">fi-FI/mod_weblinks.ini</language>
+<language tag="fi-FI">fi-FI/mod_weblinks.sys.ini</language>
+<language tag="en-AU">en-AU/mod_weblinks.ini</language>
+<language tag="en-AU">en-AU/mod_weblinks.sys.ini</language>
+<language tag="ca-ES">ca-ES/mod_weblinks.ini</language>
+<language tag="ca-ES">ca-ES/mod_weblinks.sys.ini</language>
+<language tag="zh-CN">zh-CN/mod_weblinks.ini</language>
+<language tag="zh-CN">zh-CN/mod_weblinks.sys.ini</language>
+<language tag="sr-YU">sr-YU/mod_weblinks.ini</language>
+<language tag="sr-YU">sr-YU/mod_weblinks.sys.ini</language>
+<language tag="lt-LT">lt-LT/mod_weblinks.ini</language>
+<language tag="lt-LT">lt-LT/mod_weblinks.sys.ini</language>
+<language tag="ta-IN">ta-IN/mod_weblinks.ini</language>
+<language tag="ta-IN">ta-IN/mod_weblinks.sys.ini</language>
+<language tag="da-DK">da-DK/mod_weblinks.ini</language>
+<language tag="da-DK">da-DK/mod_weblinks.sys.ini</language>
+<language tag="en-GB">en-GB/mod_weblinks.ini</language>
+<language tag="en-GB">en-GB/mod_weblinks.sys.ini</language>
+<language tag="nl-NL">nl-NL/mod_weblinks.ini</language>
+<language tag="nl-NL">nl-NL/mod_weblinks.sys.ini</language>
+<language tag="et-EE">et-EE/mod_weblinks.ini</language>
+<language tag="et-EE">et-EE/mod_weblinks.sys.ini</language>
+<language tag="hu-HU">hu-HU/mod_weblinks.ini</language>
+<language tag="hu-HU">hu-HU/mod_weblinks.sys.ini</language>
+<language tag="ja-JP">ja-JP/mod_weblinks.ini</language>
+<language tag="ja-JP">ja-JP/mod_weblinks.sys.ini</language>
+<language tag="fa-AF">fa-AF/mod_weblinks.ini</language>
+<language tag="fa-AF">fa-AF/mod_weblinks.sys.ini</language>
+<language tag="pt-PT">pt-PT/mod_weblinks.ini</language>
+<language tag="pt-PT">pt-PT/mod_weblinks.sys.ini</language>
+<language tag="be-BY">be-BY/mod_weblinks.ini</language>
+<language tag="be-BY">be-BY/mod_weblinks.sys.ini</language>
+<language tag="uk-UA">uk-UA/mod_weblinks.ini</language>
+<language tag="uk-UA">uk-UA/mod_weblinks.sys.ini</language>
+<language tag="sl-SI">sl-SI/mod_weblinks.ini</language>
+<language tag="sl-SI">sl-SI/mod_weblinks.sys.ini</language>
+<language tag="sk-SK">sk-SK/mod_weblinks.ini</language>
+<language tag="sk-SK">sk-SK/mod_weblinks.sys.ini</language>
+<language tag="cy-GB">cy-GB/mod_weblinks.ini</language>
+<language tag="cy-GB">cy-GB/mod_weblinks.sys.ini</language>
+<language tag="de-DE">de-DE/mod_weblinks.ini</language>
+<language tag="de-DE">de-DE/mod_weblinks.sys.ini</language>
+<language tag="hr-HR">hr-HR/mod_weblinks.ini</language>
+<language tag="hr-HR">hr-HR/mod_weblinks.sys.ini</language>
+<language tag="bg-BG">bg-BG/mod_weblinks.ini</language>
+<language tag="bg-BG">bg-BG/mod_weblinks.sys.ini</language>
+<language tag="kk-KZ">kk-KZ/mod_weblinks.ini</language>
+<language tag="kk-KZ">kk-KZ/mod_weblinks.sys.ini</language>
+<language tag="lv-LV">lv-LV/mod_weblinks.ini</language>
+<language tag="lv-LV">lv-LV/mod_weblinks.sys.ini</language>
+<language tag="sv-SE">sv-SE/mod_weblinks.ini</language>
+<language tag="sv-SE">sv-SE/mod_weblinks.sys.ini</language>
+<language tag="id-ID">id-ID/mod_weblinks.ini</language>
+<language tag="id-ID">id-ID/mod_weblinks.sys.ini</language>
+<language tag="nl-BE">nl-BE/mod_weblinks.ini</language>
+<language tag="nl-BE">nl-BE/mod_weblinks.sys.ini</language>
+<language tag="cs-CZ">cs-CZ/mod_weblinks.ini</language>
+<language tag="cs-CZ">cs-CZ/mod_weblinks.sys.ini</language>
+<language tag="es-ES">es-ES/mod_weblinks.ini</language>
+<language tag="es-ES">es-ES/mod_weblinks.sys.ini</language>
+<language tag="ar-AA">ar-AA/mod_weblinks.ini</language>
+<language tag="ar-AA">ar-AA/mod_weblinks.sys.ini</language>
+<language tag="de-AT">de-AT/mod_weblinks.ini</language>
+<language tag="de-AT">de-AT/mod_weblinks.sys.ini</language>
+<language tag="ga-IE">ga-IE/mod_weblinks.ini</language>
+<language tag="ga-IE">ga-IE/mod_weblinks.sys.ini</language>
+<language tag="en-US">en-US/mod_weblinks.ini</language>
+<language tag="en-US">en-US/mod_weblinks.sys.ini</language>
+<language tag="zh-TW">zh-TW/mod_weblinks.ini</language>
+<language tag="zh-TW">zh-TW/mod_weblinks.sys.ini</language>
+<language tag="de-LU">de-LU/mod_weblinks.ini</language>
+<language tag="de-LU">de-LU/mod_weblinks.sys.ini</language>
+<language tag="fr-CA">fr-CA/mod_weblinks.ini</language>
+<language tag="fr-CA">fr-CA/mod_weblinks.sys.ini</language>
+<language tag="th-TH">th-TH/mod_weblinks.ini</language>
+<language tag="th-TH">th-TH/mod_weblinks.sys.ini</language>
+<language tag="si-LK">si-LK/mod_weblinks.ini</language>
+<language tag="si-LK">si-LK/mod_weblinks.sys.ini</language>
+<language tag="fr-FR">fr-FR/mod_weblinks.ini</language>
+<language tag="fr-FR">fr-FR/mod_weblinks.sys.ini</language>
+<language tag="fa-IR">fa-IR/mod_weblinks.ini</language>
+<language tag="fa-IR">fa-IR/mod_weblinks.sys.ini</language>
+<language tag="nb-NO">nb-NO/mod_weblinks.ini</language>
+<language tag="nb-NO">nb-NO/mod_weblinks.sys.ini</language>
+<language tag="de-CH">de-CH/mod_weblinks.ini</language>
+<language tag="de-CH">de-CH/mod_weblinks.sys.ini</language>
+<language tag="ru-RU">ru-RU/mod_weblinks.ini</language>
+<language tag="ru-RU">ru-RU/mod_weblinks.sys.ini</language>
+<language tag="pl-PL">pl-PL/mod_weblinks.ini</language>
+<language tag="pl-PL">pl-PL/mod_weblinks.sys.ini</language>
+	</languages>
+	<help key="Extensions_Module_Manager_Weblinks" />
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field
+					name="catid"
+					type="category"
+					label="JCATEGORY"
+					extension="com_weblinks"
+					required="true"
+					multiple="true"
+					filter="intarray"
+					class="multipleCategories"
+					layout="joomla.form.field.list-fancy-select"
+				/>
+
+				<field
+					name="groupby"
+					type="radio"
+					label="MOD_WEBLINKS_FIELD_GROUPBY_LABEL"
+					layout="joomla.form.field.radio.switcher"
+					default="0"
+					>
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+
+				<field
+					name="groupby_showtitle"
+					type="radio"
+					label="MOD_WEBLINKS_FIELD_GROUPBYSHOWTITLE_LABEL"
+					layout="joomla.form.field.radio.switcher"
+					default="1"
+					showon="groupby:1"
+					>
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+
+				<field
+					name="show_parent_category"
+					type="radio"
+					label="MOD_WEBLINKS_FIELD_SHOWPARENT_LABEL"
+					layout="joomla.form.field.radio.switcher"
+					default="0"
+					showon="groupby:1"
+					>
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+
+				<field
+					name="maxLevel"
+					type="list"
+					label="JGLOBAL_MAXIMUM_CATEGORY_LEVELS_LABEL"
+					showon="groupby:1"
+					>
+					<option value="-1">JALL</option>
+					<option value="1">J1</option>
+					<option value="2">J2</option>
+					<option value="3">J3</option>
+					<option value="4">J4</option>
+					<option value="5">J5</option>
+				</field>
+
+				<field
+					name="groupby_ordering"
+					type="list"
+					label="MOD_WEBLINKS_FIELD_GROUPBYORDERING_LABEL"
+					default="c.lft"
+					showon="groupby:1"
+					>
+					<option value="c.title">JGLOBAL_TITLE</option>
+					<option value="c.lft">MOD_WEBLINKS_FIELD_VALUE_ORDER</option>
+				</field>
+
+				<field
+					name="groupby_direction"
+					type="list"
+					label="MOD_WEBLINKS_FIELD_GROUPBYDIRECTION_LABEL"
+					default="asc"
+					showon="groupby:1"
+					>
+					<option value="asc">MOD_WEBLINKS_FIELD_VALUE_ASCENDING</option>
+					<option value="desc">MOD_WEBLINKS_FIELD_VALUE_DESCENDING</option>
+				</field>
+
+				<field
+					name="groupby_columns"
+					type="list"
+					label="MOD_WEBLINKS_FIELD_COLUMNS_LABEL"
+					default="3"
+					>
+					<option value="1">J1</option>
+					<option value="2">J2</option>
+					<option value="3">J3</option>
+					<option value="4">J4</option>
+					<option value="6">J6</option>
+				</field>
+
+				<field
+					name="count"
+					type="text"
+					label="MOD_WEBLINKS_FIELD_COUNT_LABEL"
+					default="5"
+				/>
+
+				<field
+					name="ordering"
+					type="list"
+					label="MOD_WEBLINKS_FIELD_ORDERING_LABEL"
+					default="title"
+					>
+					<option value="title">JGLOBAL_TITLE</option>
+					<option value="order">MOD_WEBLINKS_FIELD_VALUE_ORDER</option>
+					<option value="hits">MOD_WEBLINKS_FIELD_VALUE_HITS</option>
+				</field>
+
+				<field
+					name="direction"
+					type="list"
+					label="MOD_WEBLINKS_FIELD_ORDERDIRECTION_LABEL"
+					default="asc"
+					>
+					<option value="asc">MOD_WEBLINKS_FIELD_VALUE_ASCENDING</option>
+					<option value="desc">MOD_WEBLINKS_FIELD_VALUE_DESCENDING</option>
+				</field>
+
+				<field
+					name="follow"
+					type="list"
+					label="MOD_WEBLINKS_FIELD_FOLLOW_LABEL"
+					default="follow"
+					>
+					<option value="follow">MOD_WEBLINKS_FIELD_VALUE_FOLLOW</option>
+					<option value="nofollow">MOD_WEBLINKS_FIELD_VALUE_NOFOLLOW</option>
+				</field>
+
+				<field
+					name="description"
+					type="radio"
+					label="MOD_WEBLINKS_FIELD_DESCRIPTION_LABEL"
+					layout="joomla.form.field.radio.switcher"
+					default="0"
+					>
+				<option value="0">JHIDE</option>
+				<option value="1">JSHOW</option>
+				</field>
+
+				<field
+					name="hits"
+					type="radio"
+					label="MOD_WEBLINKS_FIELD_HITS_LABEL"
+					layout="joomla.form.field.radio.switcher"
+					default="0"
+					>
+				<option value="0">JHIDE</option>
+				<option value="1">JSHOW</option>
+				</field>
+			</fieldset>
+
+			<fieldset name="advanced">
+				<field
+					name="layout"
+					type="modulelayout"
+					label="JFIELD_ALT_LAYOUT_LABEL"
+					class="form-select"
+					validate="moduleLayout"
+				/>
+
+
+				<field
+					name="moduleclass_sfx"
+					type="textarea"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					rows="3"
+					validate="CssIdentifier"
+				/>
+
+				<field
+					name="cache"
+					type="list"
+					label="COM_MODULES_FIELD_CACHING_LABEL"
+					default="1"
+					>
+					<option value="1">JGLOBAL_USE_GLOBAL</option>
+					<option value="0">COM_MODULES_FIELD_VALUE_NOCACHING</option>
+				</field>
+
+				<field
+					name="cache_time"
+					type="text"
+					label="COM_MODULES_FIELD_CACHE_TIME_LABEL"
+					default="900"
+				/>
+
+				<field
+					name="cachemode"
+					type="hidden"
+					default="static"
+				/>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

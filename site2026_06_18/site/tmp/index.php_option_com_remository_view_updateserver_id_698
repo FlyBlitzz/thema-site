@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en-gb" dir="ltr">
+
+
+<head>
+<script type="text/javascript">  (function(){    function blockCookies(disableCookies, disableLocal, disableSession){    if(disableCookies == 1){    if(!document.__defineGetter__){    Object.defineProperty(document, 'cookie',{    get: function(){ return ''; },    set: function(){ return true;}    });    }else{    var oldSetter = document.__lookupSetter__('cookie');    if(oldSetter) {    Object.defineProperty(document, 'cookie', {    get: function(){ return ''; },    set: function(v){    if(v.match(/reDimCookieHint\=/) || v.match(/d5da79bc0b36f7f37f1d1beb5d2efb16\=/)) {    oldSetter.call(document, v);    }    return true;    }    });    }    }    var cookies = document.cookie.split(';');    for (var i = 0; i < cookies.length; i++) {    var cookie = cookies[i];    var pos = cookie.indexOf('=');    var name = '';    if(pos > -1){    name = cookie.substr(0, pos);    }else{    name = cookie;    }    if(name.match(/reDimCookieHint/)) {    document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT';    }    }    }    if(disableLocal == 1){    window.localStorage.clear();    window.localStorage.__proto__ = Object.create(window.Storage.prototype);    window.localStorage.__proto__.setItem = function(){ return undefined; };    }    if(disableSession == 1){    window.sessionStorage.clear();    window.sessionStorage.__proto__ = Object.create(window.Storage.prototype);    window.sessionStorage.__proto__.setItem = function(){ return undefined; };    }    }    blockCookies(1,1,1);    }());    </script>
+
+
+    <meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="generator" content="Joomla! - Open Source Content Management">
+	<title></title>
+	<link href="https://remository.com/component/remository/view-downloads" rel="canonical" data-asset-name="System - Link Canonical">
+	<link href="https://remository.com/component/remository/view-downloads?tmpl=component" rel="alternate" data-asset-name="System - Link Canonical">
+	<link href="/media/templates/site/cassiopeia/images/joomla-favicon.svg" rel="icon" type="image/svg+xml">
+	<link href="/media/templates/site/cassiopeia/images/favicon.ico" rel="alternate icon" type="image/vnd.microsoft.icon">
+	<link href="/media/templates/site/cassiopeia/images/joomla-favicon-pinned.svg" rel="mask-icon" color="#000">
+
+    <link href="/media/system/css/joomla-fontawesome.min.css?69eddf" rel="lazy-stylesheet"><noscript><link href="/media/system/css/joomla-fontawesome.min.css?69eddf" rel="stylesheet"></noscript>
+	<link href="/media/com_remository/css/remository.min.css?69eddf" rel="stylesheet">
+	<link href="/media/templates/site/cassiopeia/css/template.min.css?69eddf" rel="stylesheet">
+	<link href="/media/templates/site/cassiopeia/css/global/colors_standard.min.css?69eddf" rel="stylesheet">
+	<link href="/media/com_remository/css/remository.module.min.css?69eddf" rel="stylesheet">
+	<link href="/media/com_remository/css/dtree.css?69eddf" rel="stylesheet">
+	<link href="/media/templates/site/cassiopeia/css/vendor/joomla-custom-elements/joomla-alert.min.css?0.4.1" rel="stylesheet">
+	<link href="/plugins/system/cookiehint/css/redimstyle.css?69eddf" rel="stylesheet">
+	<link href="/modules/mod_signal_agent/tmpl/assets/css/animate.min.css" rel="stylesheet">
+	<link href="/modules/mod_signal_agent/tmpl/assets/css/style.css" rel="stylesheet">
+	<style>:root {
+		--hue: 214;
+		--template-bg-light: #f0f4fb;
+		--template-text-dark: #495057;
+		--template-text-light: #ffffff;
+		--template-link-color: var(--link-color);
+		--template-special-color: #001B4C;
+		
+	}</style>
+	<style>#redim-cookiehint-modal {position: fixed; top: 0; bottom: 0; left: 0; right: 0; z-index: 99998; display: flex; justify-content : center; align-items : center;}</style>
+	<style>.rsp-search-wrapper {
+    position: relative;
+}
+.rsp-row {
+    display: flex;
+    align-items: stretch;
+}
+.rsp-area-details {
+    position: relative;
+    flex-shrink: 0;
+}
+.rsp-area-details > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 0.375rem 0.75rem;
+    cursor: pointer;
+    list-style: none;
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-right: 0;
+    border-radius: 0.375rem 0 0 0.375rem;
+    color: #495057;
+    transition: background-color 0.15s ease-in-out, color 0.15s ease-in-out;
+    white-space: nowrap;
+    user-select: none;
+}
+.rsp-area-details > summary::-webkit-details-marker { display: none; }
+.rsp-area-details > summary::marker { display: none; }
+.rsp-area-details > summary:hover,
+.rsp-area-details[open] > summary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #fff;
+}
+.rsp-area-panel {
+    position: absolute;
+    top: calc(100% + 2px);
+    left: 0;
+    z-index: 1050;
+    min-width: 220px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,.15);
+    border-radius: 0.375rem;
+    padding: 0.75rem 1rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15);
+}
+.rsp-area-heading {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6c757d;
+}
+.rsp-search-input {
+    flex: 1 1 auto;
+    min-width: 0;
+    border-radius: 0;
+}
+.rsp-search-link {
+    display: flex;
+    align-items: center;
+    padding: 0.375rem 0.65rem;
+    border: 1px solid #dee2e6;
+    border-left: 0;
+    border-radius: 0 0.375rem 0.375rem 0;
+    background: #fff;
+    text-decoration: none;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease-in-out;
+}
+.rsp-search-link:hover {
+    background-color: #e9ecef;
+}
+.rsp-search-link img {
+    display: block;
+    width: 1.25rem;
+    height: 1.25rem;
+    opacity: 0.55;
+}
+.rsp-search-link:hover img {
+    opacity: 1;
+}
+button.rsp-search-link {
+    cursor: pointer;
+    font-family: inherit;
+}
+.rsp-results {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 3px);
+    z-index: 1050;
+    background-color: #fff;
+    border: 1px solid rgba(0,0,0,.15);
+    border-radius: 0.375rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15);
+    overflow: hidden;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+@media (min-width: 576px) {
+    .rsp-results {
+        left: auto;
+        right: 0;
+        width: 560px;
+        max-width: calc(100vw - 2rem);
+    }
+}
+.rsp-results:empty { display: none; }
+.rsp-result {
+    transition: background-color 0.1s ease;
+    background-color: #fff;
+}
+.rsp-result:last-child {
+    border-bottom: none !important;
+}
+.rsp-result:hover {
+    background-color: #f8f9fa;
+}
+mark.rsp-mark {
+    background-color: #fff3cd;
+    padding: 0 2px;
+    border-radius: 2px;
+    font-weight: 600;
+}</style>
+	<style>.wa_agent_header, .wa_agent_header_tab { background-color:#3A76F0;color:#fff;} .wa_agent_header,.wa_agent_header_tab {background-image: url('https://remository.com//modules/mod_signal_agent/tmpl/assets/img/doodle.png');}</style>
+
+    <script src="/media/vendor/metismenujs/js/metismenujs.min.js?1.4.0" defer></script>
+	<script src="/media/com_remository/js/favourite.js?69eddf"></script>
+	<script src="/media/com_remository/js/dtree.js?69eddf"></script>
+	<script src="/media/templates/site/cassiopeia/js/mod_menu/menu-metismenu.min.js?69eddf" defer></script>
+	<script src="/media/lib_blacksheepresearchlibrary/js/htmx.min.js?69eddf"></script>
+	<script type="application/json" class="joomla-script-options new">{"joomla.jtext":{"ERROR":"Error","MESSAGE":"Message","NOTICE":"Notice","WARNING":"Warning","JCLOSE":"Close","JOK":"OK","JOPEN":"Open"},"system.paths":{"root":"","rootFull":"https:\/\/remository.com\/","base":"","baseFull":"https:\/\/remository.com\/"},"csrf.token":"ce03588789ad3bbcb6b6a2a77030c21d","plg_system_schedulerunner":{"interval":300}}</script>
+	<script src="/media/system/js/core.min.js?a3d8f8"></script>
+	<script src="/media/templates/site/cassiopeia/js/template.min.js?69eddf" type="module"></script>
+	<script src="/media/vendor/bootstrap/js/collapse.min.js?5.3.8" type="module"></script>
+	<script src="/media/templates/site/cassiopeia/js/user.js?69eddf"></script>
+	<script src="/media/system/js/messages.min.js?9a4811" type="module"></script>
+	<script src="/media/plg_system_schedulerunner/js/run-schedule.min.js?229d3b" type="module"></script>
+	<script src="/plugins/system/cleantalkantispam/js/ct-functions.js?1782284127"></script>
+	<script src="https://fd.cleantalk.org/ct-bot-detector-wrapper.js"></script>
+	<script>
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelector(".rem-top-search-dropdown-link").addEventListener("click", function(event) {
+        event.stopPropagation();
+        var dropdownMenu = document.querySelector("#rem-top-search-dropdown-menu");
+        dropdownMenu.style.display = dropdownMenu.style.display === "block" ? "none" : "block";
+    });
+
+    document.addEventListener("click", function(e) {
+        if (!e.target.closest("#rem-top-search-dropdown-menu")) {
+            document.querySelector("#rem-top-search-dropdown-menu").style.display = "none";
+        }
+    });
+    document.querySelector("#rem-jump-menu").addEventListener("change", function() {
+        window.open(this.value, "_self");
+    });
+});
+
+    // Function to toggle view and set cookie
+    function toggleView() {
+        const listContainerFolder = document.getElementById('listContainerFolder');
+        const listContainerFile = document.getElementById('listContainerFile');
+        const stackedIcon = document.querySelector('.stacked-icon');
+        const cardIcon = document.querySelector('.card-icon');
+        const viewSwitch = document.getElementById('viewSwitch');
+
+        if (!stackedIcon || !cardIcon || !viewSwitch) {
+            console.error('One or more essential elements not found');
+            return;
+        }
+
+        if (viewSwitch.checked) {            if (listContainerFolder) listContainerFolder.classList.add('rem-grid');            if (listContainerFile) listContainerFile.classList.add('rem-grid');            stackedIcon.classList.remove('active');
+            cardIcon.classList.add('active');
+            document.cookie = 'viewMode=card; expires=' + new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toUTCString();
+        } else {            if (listContainerFolder) listContainerFolder.classList.remove('rem-grid');            if (listContainerFile) listContainerFile.classList.remove('rem-grid');            stackedIcon.classList.add('active');
+            cardIcon.classList.remove('active');
+            document.cookie = 'viewMode=stacked; expires=' + new Date(Date.now() + 7 * 24 * 60 * 60 * 1000).toUTCString();
+        }
+    }
+
+    // Function to get cookie value by name
+    function getCookie(name) {
+        const cookies = document.cookie.split(';');
+        for (let i = 0; i < cookies.length; i++) {
+            const cookie = cookies[i].trim();
+            if (cookie.startsWith(name + '=')) {
+                return cookie.substring(name.length + 1);
+            }
+        }
+        return null;
+    }
+
+    // Function to check the view mode from cookie
+    function checkViewMode() {
+        const viewMode = getCookie('viewMode');
+        const viewSwitch = document.getElementById('viewSwitch');
+
+        if (!viewSwitch) {
+            console.error('View switch element not found');
+            return;
+        }
+
+        if (viewMode === 'card' || viewMode === null) {
+            viewSwitch.checked = true;
+        } else {
+            viewSwitch.checked = false;
+        }
+
+        toggleView(); // Apply the correct view
+    }
+
+    // Check the view mode when the page loads
+    document.addEventListener('DOMContentLoaded', (event) => {
+        checkViewMode();
+    });
+</script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://remository.com/#/schema/BreadcrumbList/17","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://remository.com/","name":"Home"}}]}</script>
+	<script>
+				document.addEventListener("DOMContentLoaded", () =>{
+					window.htmlAddContent = window?.htmlAddContent || "";
+					if (window.htmlAddContent) {
+        				document.body.insertAdjacentHTML("beforeend", window.htmlAddContent);
+					}
+				});
+			</script>
+	<script>
+document.addEventListener('DOMContentLoaded', function() {
+	/* show hide widget */
+	var waAgentBtn = document.querySelector('.wa_agent_btn');
+	var waAgent = document.querySelector('.wa_agent');
+	var closeChat = document.querySelector('.close_chat');
+	var tabs = document.querySelectorAll('ul.tabs li.tab-link');
+	var tabContents = document.querySelectorAll('.tab_content');
+	var backToList = document.querySelector('.back_to_list');
+  
+	if (waAgentBtn) {
+	  waAgentBtn.addEventListener('click', function() {
+		waAgent.classList.remove('is_hide', 'bounceOutDown');
+		waAgent.classList.add('is_show', 'bounceInUp');
+	  });
+	}
+  
+	if (closeChat) {
+	  closeChat.addEventListener('click', function() {
+		waAgent.classList.remove('is_show', 'bounceInUp');
+		waAgent.classList.add('bounceOutDown');
+		setTimeout(function() {
+		  waAgent.classList.add('is_hide');
+		}, 2000);
+	  });
+	}
+  
+	if (tabs) {
+	  tabs.forEach(function(tab) {
+		tab.addEventListener('click', function() {
+		  var tab_id = tab.getAttribute('data-tab');
+  
+		  tabs.forEach(function(t) {
+			t.classList.remove('current');
+		  });
+  
+		  tabContents.forEach(function(content) {
+			content.classList.remove('current');
+		  });
+  
+		  tab.classList.add('current');
+		  document.getElementById(tab_id).classList.add('current');
+		  document.querySelector('.tabs').style.display = 'none';
+	document.querySelector('.wa_agent_header').style.display = 'none';
+		
+		  
+		});
+	  });
+	}
+  
+	if (backToList) {
+	  backToList.addEventListener('click', function() {
+		document.querySelector('.tabs').style.display = 'block';
+		document.querySelector('.wa_agent_header').style.display = 'block';
+		tabContents.forEach(function(content) {
+		  content.classList.remove('current');
+		});
+	  });
+	}
+  });
+</script>
+	<script>
+	var localtime = new Date().getHours();
+	var greeting;
+	var morning = `<p class='wa_heading'>Hi, Good Morning </p><p>Is there anything we can help you with this morning ?</p>`;
+	var afternoon = `<p class='wa_heading'>Hi, Good Afternoon </p><p>Is there anything we can help you with this afternoon ?</p>`;
+	var evening = `<p class='wa_heading'>Hi, Good Evening </p><p>Is there anything we can help you with this evening ?</p>`;
+
+	if (localtime >= 0 && localtime < 12) {
+	greeting = morning;
+	} else if (localtime >= 12 && localtime < 17) {
+	greeting = afternoon;
+	} else if (localtime >= 17 && localtime < 24) {
+	greeting = evening;
+	}
+
+	document.addEventListener('DOMContentLoaded', function() {
+	var greetingElement = document.querySelector('.greeting');
+	if (greetingElement) {
+		greetingElement.innerHTML = greeting;
+	}
+	});
+</script>
+	<script>document.addEventListener("DOMContentLoaded", function() {
+						var waAgentBtnElements = document.querySelectorAll(".wa_agent_btn li");
+						var onlineAgentCount = 1;
+					  
+						waAgentBtnElements.forEach(function(element) {
+						  var div = document.createElement("div");
+						  div.className = "online_agent_count";
+						  div.textContent = onlineAgentCount;
+						  element.appendChild(div);
+						});
+					  });
+					</script>
+	<script>(function () {
+	try {
+		var SPPB_TIME_ZONE = Intl.DateTimeFormat().resolvedOptions().timeZone;
+
+		if (!SPPB_TIME_ZONE){
+			return;
+		}
+
+		document.cookie =
+			'sppb_user_timezone=' + encodeURIComponent(SPPB_TIME_ZONE) +
+			'; path=/' +
+			'; max-age=43200'; // 12 hours
+	} catch (e) {}
+})();</script>
+	<script>
+			const initColorMode = () => {
+				const colorVariableData = [];
+				const sppbColorVariablePrefix = "--sppb";
+				let activeColorMode = localStorage.getItem("sppbActiveColorMode") || "";
+				activeColorMode = "";
+				const modes = [];
+
+				if(!modes?.includes(activeColorMode)) {
+					activeColorMode = "";
+					localStorage.setItem("sppbActiveColorMode", activeColorMode);
+				}
+
+				document?.body?.setAttribute("data-sppb-color-mode", activeColorMode);
+
+				if (!localStorage.getItem("sppbActiveColorMode")) {
+					localStorage.setItem("sppbActiveColorMode", activeColorMode);
+				}
+
+				if (window.sppbColorVariables) {
+					const colorVariables = typeof(window.sppbColorVariables) === "string" ? JSON.parse(window.sppbColorVariables) : window.sppbColorVariables;
+
+					for (const colorVariable of colorVariables) {
+						const { path, value } = colorVariable;
+						const variable = String(path[0]).trim().toLowerCase().replaceAll(" ", "-");
+						const mode = path[1];
+						const variableName = `${sppbColorVariablePrefix}-${variable}`;
+
+						if (activeColorMode === mode) {
+							colorVariableData.push(`${variableName}: ${value}`);
+						}
+					}
+
+					document.documentElement.style.cssText += colorVariableData.join(";");
+				}
+			};
+
+			window.sppbColorVariables = [];
+			
+			initColorMode();
+
+			document.addEventListener("DOMContentLoaded", initColorMode);
+		</script>
+	<script>
+				const ctPublicData = {
+					typeOfCookie: "simple_cookies"
+				}
+			</script>
+	<script>var ct_setcookie = 1;</script>
+	<script>ctSetCookie("ct_checkjs", "1746263933", "0");</script>
+	<style type='text/css'>
+/* Remository specific CSS requiring variables */
+
+div#remositorypageheading {
+        background-image:       url(/components/com_remository/images/header.gif) ;
+        height:                 auto;
+}
+div#remositorypageheading h2, div#remositorypageheading h3 {
+        margin-left:       72px;
+}
+
+.remositoryonethumb {
+	width: 220px;
+}
+.remositorydelthumb {
+	height:		200px;
+}
+div.remositoryfilesummary {
+	padding-right: 220px;
+	min-height: 150px;
+}
+#remository h3.remositoryfileleft {
+	padding-left: 42px;
+	height: 36px;
+}
+#remository h3.remositoryfileright {
+	padding-right: 42px;
+	height: 36px;
+}
+/* End of variable Remository CSS */
+</style>
+	<base href="https://remository.com/" />
+	<link rel='alternate' type='application/rss+xml' title='RSS - Recent Files' href='/downloads/view-rss/no_html,1/' />
+	<script defer src="https://umami.bsr.cloud/script.js" data-website-id="52276207-bdbd-4138-a04d-30414e8da13a"></script>
+
+</head>
+
+<body id="top" class="site com_remository wrapper-static view-page no-layout no-task has-sidebar-right">
+    <header class="header container-header full-width">
+
+        
+        
+                    <div class="grid-child">
+                <div class="navbar-brand">
+                    <a class="brand-logo" href="/">
+                        <img loading="eager" decoding="async" src="https://remository.com/images/admin_logo.png" alt="Remository" width="400" height="125">                    </a>
+                                    </div>
+            </div>
+        
+                    <div class="grid-child container-nav">
+                                    
+<nav class="navbar navbar-expand-lg" aria-label="Main Menu">
+    <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbar1" aria-controls="navbar1" aria-expanded="false" aria-label="Toggle Navigation">
+        <span class="icon-menu" aria-hidden="true"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbar1">
+        <ul class="mod-menu mod-menu_dropdown-metismenu metismenu mod-list ">
+<li class="metismenu-item item-101 level-1 default current active"><a href="/" aria-current="location">Home</a></li><li class="metismenu-item item-137 level-1"><a href="/downloads" >Downloads</a></li><li class="metismenu-item item-165 level-1"><a href="/register" >Pricing and Registration</a></li><li class="metismenu-item item-216 level-1 deeper parent"><a href="/support" >Support</a><button class="mm-collapsed mm-toggler mm-toggler-link" aria-haspopup="true" aria-expanded="false" aria-label="Support"></button><ul class="mm-collapse"><li class="metismenu-item item-150 level-2"><a href="/support/support-tickets/controlpanel?view=jssupportticket" >Support Tickets</a></li><li class="metismenu-item item-1999 level-2"><a href="/support/forum?view=forum" >Forum</a></li><li class="metismenu-item item-1963 level-2"><a href="/support/ai-chat-with-user-manuals" >AI Chat with User Manuals</a></li><li class="metismenu-item item-1299 level-2"><a href="/support/changelogs?view=changelogs" >Changelogs</a></li><li class="metismenu-item item-187 level-2"><a href="/support/questions-and-answers?view=faqs" >Questions &amp; Answers</a></li><li class="metismenu-item item-118 level-2"><a href="https://manuals.remository.com/remository/" >Remository User Manual</a></li><li class="metismenu-item item-1962 level-2"><a href="https://manuals.remository.com/plotalot/" >Plotalot User Manual</a></li><li class="metismenu-item item-1226 level-2"><a href="https://manuals.remository.com/userpoints/" >UserPoints User Manual</a></li><li class="metismenu-item item-1227 level-2"><a href="https://manuals.remository.com/ladkit" >Ladkit User Manual</a></li><li class="metismenu-item item-1983 level-2"><a href="/downloads/07_-Public-Files/" >Payage User Manual</a></li></ul></li><li class="metismenu-item item-203 level-1"><a href="/login" >Login</a></li></ul>
+    </div>
+</nav>
+
+                                                    <div class="container-search">
+                        <div class="rsp-search-wrapper my-2">
+    <div class="rsp-row shadow-sm">
+        <details class="rsp-area-details">
+            <summary title="Select search areas">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                     viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M1.5 1.5A.5.5 0 0 1 2 1h12a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.128.334L10 8.692V13.5a.5.5 0 0 1-.342.474l-3 1A.5.5 0 0 1 6 14.5V8.692L1.628 3.834A.5.5 0 0 1 1.5 3.5v-2z"/>
+                </svg>
+            </summary>
+            <div class="rsp-area-panel">
+                <p class="rsp-area-heading mb-2">Search areas</p>
+                                                        <div class="form-check">
+                        <input type="hidden" id="rsp-hidden-remository" name="area" value="remository">
+                        <input class="form-check-input" type="checkbox"
+                               name="checked"
+                               value="1"
+                               id="rsp-area-remository"
+                               hx-post="/remsearchpro/area"
+                               hx-trigger="change"
+                               hx-swap="none"
+                               hx-include="#rsp-hidden-remository"
+                             checked>
+                        <label class="form-check-label" for="rsp-area-remository">
+                            Remository                        </label>
+                    </div>
+                                                        <div class="form-check">
+                        <input type="hidden" id="rsp-hidden-content" name="area" value="content">
+                        <input class="form-check-input" type="checkbox"
+                               name="checked"
+                               value="1"
+                               id="rsp-area-content"
+                               hx-post="/remsearchpro/area"
+                               hx-trigger="change"
+                               hx-swap="none"
+                               hx-include="#rsp-hidden-content"
+                             checked>
+                        <label class="form-check-label" for="rsp-area-content">
+                            Articles                        </label>
+                    </div>
+                            </div>
+        </details>
+        <input type="text"
+               class="form-control rsp-search-input"
+               id="rsp-206-q"
+               name="searchword"
+               placeholder="Start typing to search…"
+               hx-post="/remsearchpro/search"
+               hx-trigger="input changed delay:500ms, search"
+               hx-target="#rsp-206-results">
+        <button type="button" class="rsp-search-link" title="Open full search"
+                data-href="/component/remsearchpro/?task=search"
+                onclick="var i=document.getElementById('rsp-206-q'),v=i?i.value.trim():'',u=this.dataset.href;if(v)u+=(u.indexOf('?')>=0?'&amp;':'?')+'searchword='+encodeURIComponent(v);location.href=u">
+            <img src="/media/mod_remsearchpro/images/magnifier.png" alt="Search">
+        </button>
+    </div>
+    <div class="rsp-results mt-2" id="rsp-206-results"></div>
+</div>
+
+                    </div>
+                            </div>
+            </header>
+
+    <div class="site-grid">
+        
+        
+        
+        
+        <div class="grid-child container-component">
+            <nav class="mod-breadcrumbs__wrapper" aria-label="Breadcrumbs">
+    <ol class="mod-breadcrumbs breadcrumb px-3 py-2">
+                    <li class="mod-breadcrumbs__here float-start">
+                You are here: &#160;
+            </li>
+        
+        <li class="mod-breadcrumbs__item breadcrumb-item active"><span>Home</span></li>    </ol>
+    </nav>
+
+            
+            <div id="system-message-container" aria-live="polite"></div>
+
+            <main>
+                
+<!-- Start of Remository HTML -->
+<div id="remository">
+
+  <div class="rem-list-wrapper">
+    
+    <!-- LIST : HEADING BLOCK -->
+    <div class="rem-row rem-list-heading-block middle-xs">
+        <div class="rem-col-sm-6 rem-col-xs-12">
+            <div class="rem-row middle-xs">
+                <h2>Remository Files</h2><span class="rem-header-counter">9 Containers </span>
+            </div>
+        </div>
+    <div class="rem-col-sm-6 rem-col-xs-12">
+        <div class="rem-toolbar">
+            <div class="top-search">
+                <label for="topSearch">Search</label>
+                <form method="post" action="/downloads/search/">
+                    <input type="hidden" name="ce03588789ad3bbcb6b6a2a77030c21d" value="1">
+                    <input type="text" name="search_text" id="topSearch" placeholder="Search for files">
+                    <input type="hidden" name="submit_search" value="submit" />
+                    <input type="hidden" name="search_filetitle" value="1" />
+                    <input type="hidden" name="search_filedesc" value="1" />
+                </form>
+            </div>
+        <div class="switch-container">
+            <label for="viewSwitch" class="switch-label">
+                    <img src="/media/com_remository/images/icon-switch-list.svg" alt="Stacked View" class="stacked-icon active">
+                    <img src="/media/com_remository/images/icon-switch-card.svg" alt="Card View" class="card-icon">
+            </label>
+            <input type="checkbox" id="viewSwitch" class="switch-input" onchange="toggleView()">
+            <div class="rem-top-search-dropdown-link center-xs">
+                <button>
+                    <img src="https://remository.com/media/com_remository/images/icon-dots.png" width="4" />
+                </button>
+            </div>
+        </div>        </div>
+    </div>
+    </div>
+    <div class="rem-row">
+    <div class="rem-col-xs">
+            <div class="rem-folder-desc">
+                
+            </div>
+        </div>
+    </div>
+    <!-- END OF LIST : HEADING BLOCK -->
+        
+        <!-- LIST : BLOCK -->
+        <div class="rem-grid rem-folder" id="listContainerFolder">
+            
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/icon-06.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/117/">01. Remository</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            0 folders / 4 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            Now available! A completely refreshed version of Remository with a brand new interface. All the powerful features of Remository and a few more. New Remository will also function as a Joomla update server. 
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_blue.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/136/">02. Advanced extras for UserPoints</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            2 folders / 5 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            Add value to your site by integrating extensions or adding features with UserPoints Extras.
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_blue.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/134/">03. Useful Things</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            1 folders / 11 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            Software that make it easier to create good Joomla sites, or helps in the development of extensions. To encourage use, you can download any or all of them for a modest annual fee. 
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_blue.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/135/">04. Free Products incl. UserPoints</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            2 folders / 16 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            We hope you find these useful and that they contribute to the success of your site.
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_orange.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/124/">05. Automation of SSL Certificates</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            0 folders / 1 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            Files needed to implement automatic renewal of SSL certificates, using our DNS verification service.
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_blue.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/132/">06. Plotalot Pro</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            0 folders / 1 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            The Plotalot plugin provides extra capabilities. Also, a subscription entitles the user to support for Plotalot on a best efforts basis. Please note that I did not write Plotalot, and am making it available only because Les Arbres Design has sadly disappeared because of Chris' ill health. I will be providing support and maintenance as best I can to preserve the value of this excellent product.
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/icon-06.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/125/">07. Public Files</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            0 folders / 7 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            Freely available
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_blue.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/119/">08. Language Packages</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            1 folders / 3 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            Language packages for Remository and related software.
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+    <div class="rem-folder-card">
+        <img src="/media/com_remository/images/folder_icons/folder_blue.png" class="rem-folder-icon" alt="Folder icon" width="30"/>
+        <h3><a href="/downloads/view-downloads/138/">99. Under Test</a></h3>
+            
+            
+        <div class="rem-folder-counter rem-font-md">
+            0 folders / 1 files
+        </div>
+        <div class="rem-folder-card-desc bottom-xs rem-font-sm">
+            
+        </div>
+        <div class="subcat-links">
+            
+        </div>
+    </div>
+
+        </div>
+        <!-- END OF LIST : BLOCK -->
+
+<script type="text/javascript">
+    function download(url) {
+        window.location = url
+    }
+</script>
+
+    <!-- LIST : TOP DROPDOWN MENU -->
+    <div id="rem-top-search-dropdown-menu">
+        <ul>
+                    
+            <li>
+                <a href="/downloads/view-addfile/">
+                    <img src="https://remository.com//media/com_remository/images/icon-submit.png" width="16" />Submit
+                </a>
+            </li>
+        
+                    
+            <li>
+                <a href="/downloads/view-rss/no_html,1/">
+                    <img src="https://remository.com//media/com_remository/images/icon-rss.png" width="16" />RSS
+                </a>
+            </li>
+        
+            <li>
+                <div>
+                    <a href="https://remository.com" target="_blank">Remository 5.0.13</a> uses technologies
+                    <a href="https://www.php.net" target="_blank">PHP</a>,
+                    <a href="https://mariadb.org" target="_blank">SQL</a> and UI by <a href="https://templateplazza.com">TemplatePlazza</a>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <!-- END LIST : TOP DROPDOWN MENU -->
+
+
+ </div>
+<!-- End of Remository HTML -->
+
+            </main>
+            
+        </div>
+
+                    <div class="grid-child container-sidebar-right">
+                <div class="sidebar-right card ">
+            <h3 class="card-header ">Explore Repository</h3>        <div class="card-body">
+                
+<!-- Start of Remository HTML -->
+<div id="remository">
+
+	<div class="dtree">
+		<p><a href="javascript: remostree.openAll();">open all</a> | <a href="javascript: remostree.closeAll();">close all</a></p>
+		<script type="text/javascript">
+		<!--
+                const hidden = [];
+                const path = '/media/com_remository/images/dtree/';
+		remostree = new dTree('remostree', hidden, path);
+		
+		remostree.add(0, -1, 'Repository', '/downloads/');
+
+		remostree.add(117, 0, '01. Remository', '/downloads/01_-Remository/');
+
+		remostree.add(136, 0, '02. Advanced extras for UserPoints', '/downloads/02_-Advanced-extras-for-UserPoints/');
+
+		remostree.add(134, 0, '03. Useful Things', '/downloads/03_-Useful-Things/');
+
+		remostree.add(135, 0, '04. Free Products incl. UserPoints', '/downloads/04_-Free-Products-incl_-UserPoints/');
+
+		remostree.add(124, 0, '05. Automation of SSL Certificates', '/downloads/05_-Automation-of-SSL-Certificates/');
+
+		remostree.add(132, 0, '06. Plotalot Pro', '/downloads/06_-Plotalot-Pro/');
+
+		remostree.add(125, 0, '07. Public Files', '/downloads/07_-Public-Files/');
+
+		remostree.add(119, 0, '08. Language Packages', '/downloads/08_-Language-Packages/');
+
+		remostree.add(138, 0, '99. Under Test', '/downloads/99_-Under-Test/');
+
+		remostree.add(120, 119, 'French Language Packages', '/downloads/08_-Language-Packages/French-Language-Packages/');
+
+		remostree.add(131, 135, 'Payage', '/downloads/04_-Free-Products-incl_-UserPoints/Payage/');
+
+		remostree.add(130, 135, 'Various UserPoints Integrations', '/downloads/04_-Free-Products-incl_-UserPoints/Various-UserPoints-Integrations/');
+
+		remostree.add(139, 134, 'Payage Pro', '/downloads/03_-Useful-Things/Payage-Pro/');
+
+		remostree.add(128, 136, 'Integrations with Joomdonation Products', '/downloads/02_-Advanced-extras-for-UserPoints/Integrations-with-Joomdonation-Products/');
+
+		remostree.add(129, 128, 'Payment Plugins', '/downloads/02_-Advanced-extras-for-UserPoints/Integrations-with-Joomdonation-Products/Payment-Plugins/');
+
+		document.write(remostree);
+		//-->
+		</script>
+	</div>
+
+ </div>
+<!-- End of Remository HTML -->
+    </div>
+</div>
+<div class="sidebar-right card ">
+            <h3 class="card-header ">Fighting Spam</h3>        <div class="card-body">
+                
+<div id="mod-custom199" class="mod-custom custom">
+    <p>We run our own mail server, but we have front ended it with a <a href="http://mxguarddog.com/">spam blocker</a> by MX Guard Dog. This enables us to run our mail server with much lower resources, because it does not need anti-spam or anti-virus software. If you want help to do the same, get in touch.</p></div>
+    </div>
+</div>
+
+            </div>
+        
+        
+            </div>
+
+    
+    
+    <ul class="wa_agent_btn btnright">
+	<li class="wa_agent_btn btn_type_3 boxright"><span>Need help? Let's chat on Signal</span>
+	</li>
+</ul>
+<div class="wa_agent animated is_hide bounceInUp boxright"
+ style="bottom:70px!important;">
+	<div class="wa_agent_header">
+		<div class="greeting"></div>
+		<span class="close_chat"></span>
+	</div>
+	<div class="wa_agent_body">
+		<ul class="tabs wa_agent_body_list">
+									<li class="tab-link" data-tab="tab-1">
+							<span class="wavatar_list" style="background-image:url('/images/Square100.jpg#joomlaImage://local-images/Square100.jpg?width=100&height=100');"></span>
+							<span class="wa_agent_role">Development & Support</span>
+							<span class="wa_agent_name">Martin</span>
+							<span class="wa_agent_status agent_is_online">Online</span>
+						</li>
+								
+
+		</ul>
+					<div id="tab-1" class="tab_content">
+				<div class="wa_agent_header_tab">
+					<p class="wa_heading">Martin</p>
+					<p>Development & Support</p>
+				</div>
+								<div class="wa_agent_body_tab">
+					<span class="wavatar" style="background-image:url('/images/Square100.jpg#joomlaImage://local-images/Square100.jpg?width=100&height=100');"></span>
+					<div class="talk-bubble tri-right left-top">
+						<div class="talktext">
+							<span class="wa_agent_name">Martin</span>
+							<p>Is there anything I can help you with?.</p>
+							<span class="wa_msg_time">00:01</span>
+						</div>
+					</div>
+					<span class="back_to_list"></span>
+				</div>
+				<div class="wa_agent_msg_input">
+					<form autocomplete="off" >
+						<input id="text1" type="text" placeholder="Enter your message">
+						<button class="send_msg" onclick="sendMsg1();"></button>
+						<script>
+						function sendMsg1()
+						{
+							var wa_phone = "447771787010";
+							var encordedUrl = "https://signal.me/#p/+"+wa_phone;
+							window.event.preventDefault();
+							document.location.href = encordedUrl						}
+						</script>
+					</form>
+				</div>
+							</div>
+
+			</div>
+</div>
+<audio src="/modules/mod_signal_agent/tmpl/assets/sound/click.mp3" type="audio/mpeg" autoplay></audio>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  function setCookie(name, value, days) {
+    var expires = '';
+    if (days) {
+      var date = new Date();
+      date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+      expires = '; expires=' + date.toUTCString();
+    }
+    document.cookie = name + '=' + value + expires + '; path=/';
+  }
+
+  setCookie('wa_bgsound', 'yes', 7);
+});
+</script>
+
+
+
+
+<script type="text/javascript">   function cookiehintsubmitnoc(obj) {     if (confirm("A refusal will affect the functions of the website. Do you really want to decline?")) {       document.cookie = 'reDimCookieHint=-1; expires=0; path=/';       cookiehintfadeOut(document.getElementById('redim-cookiehint-modal'));       return true;     } else {       return false;     }   } </script> <div id="redim-cookiehint-modal">   <div id="redim-cookiehint">     <div class="cookiehead">       <span class="headline">We use cookies</span>     </div>     <div class="cookiecontent">   <p>We use cookies on our website. Some of them are essential for the operation of the site, while others help us to improve this site and the user experience (tracking cookies). You can decide for yourself whether you want to allow cookies or not. Please note that if you reject them, you may not be able to use all the functionalities of the site.</p>    </div>     <div class="cookiebuttons">       <a id="cookiehintsubmit" onclick="return cookiehintsubmit(this);" href="https://remository.com/index.php?option=com_remository&amp;view=downloads&amp;rCH=2"         class="btn">Ok</a>           <a id="cookiehintsubmitno" onclick="return cookiehintsubmitnoc(this);" href="https://remository.com/index.php?option=com_remository&amp;view=downloads&amp;rCH=-2"           class="btn">Decline</a>          <div class="text-center" id="cookiehintinfo">                     </div>      </div>     <div class="clr"></div>   </div> </div>     <script type="text/javascript">        if (!navigator.cookieEnabled) {         document.addEventListener("DOMContentLoaded", function (event) {           document.getElementById('redim-cookiehint-modal').remove();         });       }        function cookiehintfadeOut(el) {         el.style.opacity = 1;         (function fade() {           if ((el.style.opacity -= .1) < 0) {             el.style.display = "none";           } else {             requestAnimationFrame(fade);           }         })();       }             function cookiehintsubmit(obj) {         document.cookie = 'reDimCookieHint=1; expires=Thu, 24 Jun 2027 23:59:59 GMT;; path=/';         cookiehintfadeOut(document.getElementById('redim-cookiehint-modal'));         return true;       }        function cookiehintsubmitno(obj) {         document.cookie = 'reDimCookieHint=-1; expires=0; path=/';         cookiehintfadeOut(document.getElementById('redim-cookiehint-modal'));         return true;       }     </script>     
+</body>
+
+</html>

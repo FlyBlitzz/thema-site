@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.7" type="plugin" group="system" method="upgrade">
+	<name>plg_system_weblinks</name>
+	<author>Joomla! Project</author>
+	<creationDate>2026-05-16</creationDate>
+	<copyright>(C) 2005 - 2026 Open Source Matters. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>admin@joomla.org</authorEmail>
+	<authorUrl>www.joomla.org</authorUrl>
+	<version>5.1.0</version>
+	<changelogurl>https://raw.githubusercontent.com/joomla-extensions/weblinks/5.x-dev/changelogs/plg_system_weblinks_changelog.xml</changelogurl>
+	<description>PLG_SYSTEM_WEBLINKS_XML_DESCRIPTION</description>
+	<namespace path="src">Joomla\Plugin\System\Weblinks</namespace>
+	<files>
+		<file>weblinks.xml</file>
+<folder plugin="weblinks">services</folder>
+<folder>language</folder>
+<folder>src</folder>
+		
+	</files>
+	<languages folder="language">
+		
+	</languages>
+</extension>

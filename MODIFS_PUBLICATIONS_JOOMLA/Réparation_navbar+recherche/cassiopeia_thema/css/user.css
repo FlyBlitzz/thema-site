@@ -1,0 +1,4448 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+
+
+a:not([class]) {
+  text-decoration: none;
+}
+
+ul.fields-container {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+
+/******************************************
+* Page d'accueil	
+* - taille h1
+*										  
+*******************************************/
+@media (min-width: 988px) {
+  main h1 {
+    font-size: 32px;
+    font-weight: 700;
+  }
+}
+
+
+/******************************************
+* Page d'accueil	
+* - gestion des blogs items Version pc						  
+*										  
+*******************************************/
+.site-grid .grid-child main .blog-items {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+}
+
+.site-grid .grid-child main .blog-item:first-child {
+  flex: 0 0 35%;
+}
+
+.site-grid .grid-child main .blog-item:nth-child(2) {
+  flex: 1;
+}
+
+/*aligne les logos avec l'image de gauche*/
+.logosaccueil {
+  position: relative;
+  top: 60px;
+}
+
+/******************************************
+* Page d'accueil	
+* - gestion des blogs items images logos passent en bas						  
+*										  
+*******************************************/
+@media (max-width: 1062px) and (min-width: 738px) {
+  .logosaccueil {
+    display: flex;
+    margin-top: 200px;
+    top: 0;
+  }
+
+  .logosaccueil img {
+    flex: 1;
+  }
+}
+
+/******************************************
+* Page d'accueil	
+* - gestion des blogs items Version mobile						  
+*										  
+*******************************************/
+@media (max-width: 738px) {
+  .site-grid .grid-child main .blog-items {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .logosaccueil {
+    margin-top: 0;
+    top: 0;
+  }
+}
+
+/******************************************
+* Page d'accueil	
+* - h1 acctualités					  
+*										  
+*******************************************/
+.card-header {
+  font-size: 32px;
+  font-weight: bold;
+  padding: 0;
+  margin-top: 66px;
+  margin-bottom: 37.4px;
+}
+
+
+/***************************************************
+***************************************************
+*
+style du footer pour toutes les tailles d'Ã©crans
+*
+***************************************************
+***************************************************/
+.footer {
+  color: #333 !important;
+  background-image: none !important;
+  background-color: #fff !important;
+}
+
+/*style du 3eme div (3 liens en gras)*/
+.piedPage3Accueil .mod-custom p a,
+.piedPage3 .mod-custom p a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000000;
+  /*couleur des liens dans le 3eme div du footer*/
+}
+
+.piedPage3Accueil .mod-custom,
+.piedPage3 .mod-custom {
+  font-size: 16px;
+}
+
+/*taille texte au dessus des images*/
+.piedPage1 .mod-custom p {
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+/*taille texte au dessus des images*/
+.piedPage2 .mod-custom p {
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+/*taille texte footer-extra fin de page*/
+.piedPage5 .mod-custom {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/*la barre au dessus du footer*/
+.container-footer hr {
+  width: 90%;
+  margin: 3px auto;
+  border: none;
+  border-top: 1px solid #c6c6c6;
+  border-bottom: 1px solid #fff;
+}
+
+/*les 3 divs qui composent le footer*/
+.container-footer .grid-child {
+  display: grid;
+  align-items: start;
+  /*permet d'aligner les 3 div vers le haut*/
+  padding-bottom: 0 !important;
+}
+
+/****style pied de page 3 accueil****/
+.piedPage3Accueil .mod-custom .flex-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.piedPage3Accueil .mod-custom .flex-container p {
+  margin: 0;
+  flex: 1;
+}
+
+.piedPage3Accueil .mod-custom .flex-container p img {
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+
+
+/***hover liens pied de page 3***/
+.piedPage3Accueil .mod-custom .flex-container a:hover,
+.piedPage3 .mod-custom .flex-container a:hover {
+  color: #005e8d;
+  text-decoration: underline;
+}
+
+/***taille minimal pour afficher les liens sans saut de ligne pied de page accueil***/
+.piedPage3Accueil .mod-custom .flex-container p:first-child {
+  min-width: 130px;
+  margin-right: 20px;
+}
+
+/***taille minimal pour afficher les liens sans saut de ligne pied de page classique***/
+.piedPage3 .mod-custom .flex-container p:first-child {
+  min-width: 130px;
+}
+
+/******************************************
+* footer Version pc						  
+*										  
+*******************************************/
+
+@media (min-width: 738px) {
+
+  .container-footer .grid-child {
+    /* On passe de 280px à 210px pour autoriser l'affichage de 4 colonnes */
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    /* On donne un peu plus de largeur globale au footer (95% au lieu de 85%) */
+    width: 95%;
+    gap: 15px;
+    /* Ajoute un espace propre entre les colonnes */
+  }
+
+  .container-footer hr {
+    margin-top: 30px;
+  }
+
+  /***** logo CNRS ET UBE *****/
+  .piedPage3 .mod-custom>p:nth-of-type(1) {
+    width: 100%;
+  }
+
+  /***** logo CNRS *****/
+  .piedPage3 .mod-custom>p a:nth-of-type(1) {
+    margin-right: 10px;
+  }
+
+  .piedPage3 .mod-custom {
+    display: flex;
+    flex-direction: column;
+    /* Organise les enfants en colonne */
+    align-items: stretch;
+    /* Ã‰tire les enfants pour qu'ils prennent toute la largeur */
+    gap: 15px;
+    /* Espacement entre les Ã©lÃ©ments */
+  }
+
+  .piedPage3 .mod-custom .flex-container {
+    display: flex;
+    justify-content: space-between;
+    /* Centre les Ã©lÃ©ments horizontalement */
+    align-items: center;
+    /* Centre tout le contenu horizontalement */
+    width: 100%;
+  }
+
+  .piedPage3 .mod-custom .flex-container p {
+    flex: 1;
+  }
+
+  /**3 liens dans footer**/
+  .piedPage3 .flex-container p:first-of-type {
+    position: relative;
+    text-align: left;
+    /* Garde le texte alignÃ© Ã  gauche */
+    left: 40px;
+  }
+
+  .piedPage3 .mod-custom .flex-container p:nth-of-type(2) {
+    text-align: center;
+  }
+
+  .piedPage3 .mod-custom .div-image-cnrs-ube {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /**positionnement image cnrs ube**/
+  .piedPage3 .mod-custom .div-image-cnrs-ube p {
+    flex: 1;
+    text-align: center;
+  }
+
+
+  /**positionnement logo univ pied de page 3 classique**/
+  .piedPage3 .mod-custom>p {
+    text-align: center;
+  }
+
+}
+
+
+/******************************************
+* footer Version mobile						  
+*										  
+*******************************************/
+
+@media (max-width: 738px) {
+
+  .container-footer .grid-child {
+    grid-template-columns: repeat(2, 1fr);
+    /* 2 colonnes par dÃ©faut */
+    gap: 5px;
+    width: 100%;
+    justify-items: center;
+  }
+
+  footer>.grid-child {
+    padding: 5px !important;
+  }
+
+  /* Modifier uniquement les deux derniers div pour les aligner Ã  gauche */
+  .grid-child>div:nth-child(3) {
+    text-align: left;
+    justify-self: start;
+    width: 100%;
+  }
+
+  .container-footer hr {
+    margin-bottom: 20px;
+  }
+
+  /***Positionne le texte au dessus de l'image sans dÃ©placer l'image peut importe la place qu'occupe le texte***/
+  .piedPage1 .mod-custom {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  .piedPage1 .mod-custom p:first-child {
+    position: absolute;
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-end;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+
+  /*decale l'image pour laisser de la place au dessus d'elle pour le texte*/
+  .piedPage1 .mod-custom p:last-child {
+    margin-top: 100px;
+  }
+
+  .piedPage2 .mod-custom {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+  }
+
+  .piedPage2 .mod-custom p:first-child {
+    position: absolute;
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-end;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  /*decale l'image pour laisser de la place au dessus d'elle pour le texte*/
+  .piedPage2 .mod-custom p:last-child {
+    margin-top: 100px;
+  }
+
+
+  .piedPage3Accueil .mod-custom .flex-container,
+  .piedPage3 .flex-container {
+    position: relative;
+  }
+
+  /***image linkedin pied de page accueil***/
+  .piedPage3Accueil .mod-custom .flex-container img {
+    position: absolute;
+    left: 170px;
+    width: 40px;
+    height: 40px;
+  }
+
+
+  /****style pied de page 3 classique****/
+  .piedPage3 .mod-custom .flex-container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    width: 180%;
+  }
+
+  .piedPage3 .mod-custom .flex-container p {
+    margin: 0;
+    flex: 1;
+  }
+
+  /***taille minimal pour afficher les liens sans saut de ligne pied de page classique***/
+  .piedPage3 .mod-custom .flex-container p:first-child {
+    min-width: 130px;
+  }
+
+
+  /***image linkedin pied de page classique***/
+  .piedPage3 .mod-custom .flex-container p:nth-child(2) a:nth-of-type(1) img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .piedPage3 .mod-custom>p {
+    margin-top: 5px;
+  }
+
+  .piedPage3 .mod-custom .div-image-cnrs-ube {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+  }
+
+  /**positionnement image cnrs ube**/
+  .piedPage3 .mod-custom .div-image-cnrs-ube p {
+    flex: 1;
+    text-align: center;
+  }
+
+
+  .piedPage3 .mod-custom .div-image-cnrs-ube p:nth-of-type(1) a:nth-of-type(1) img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .piedPage3 .mod-custom .div-image-cnrs-ube p:nth-of-type(1) a:nth-of-type(2) img {
+    width: 64px;
+    height: 36px;
+  }
+
+  /**positionnement logo univ pied de page 3 classique**/
+  .piedPage3 .mod-custom>p {
+    width: 150%;
+  }
+
+  /**positionnement logo univ pied de page 3 classique**/
+  .piedPage3 .mod-custom>p a img {
+    top: 30px;
+  }
+}
+
+/*********************** FIN FOOTER *****************************/
+
+
+
+
+/******************************************
+  * Conteneur boitecentre version ordianateur / telephone
+  * - gestion des div theme_axe
+  * ******************************************/
+
+.boitecentre {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.boitecentre .theme_axe {
+  width: 200px;
+  text-align: left;
+}
+
+.boitecentre .theme_axe a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.boitecentre .theme_axe img {
+  width: 100%;
+  height: auto;
+}
+
+.boitecentre.theme_axe h3 {
+  word-wrap: break-word;
+  white-space: normal;
+}
+
+
+
+
+
+
+/********************************************************************
+      * Conteneur boitecentre
+      *
+      ********************************************************************/
+.theme_axe {
+  float: left;
+  width: 200px;
+  height: 300px;
+  border-right: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  border-left: 5px solid #2aa34b;
+}
+
+.theme_axe a:hover {
+  filter: saturate(0.3);
+  text-decoration: underline;
+}
+
+.theme_axe h3 {
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+  display: table-cell;
+  vertical-align: middle;
+}
+
+/*taille des h3*/
+.com-content-article__body h5,
+.com-content-article__body h3 {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.theme_axe h4 {
+  padding: 10px;
+  width: 200px;
+  height: 100px;
+  display: table-cell;
+  vertical-align: middle;
+}
+
+
+/******************************************
+* Version mobile						  
+*										  
+*******************************************/
+@media (max-width: 820px) {
+
+  body.site {
+    margin: 20px;
+    padding: 0;
+    border: 1px solid #ddd;
+  }
+
+  /******************************************
+  * Menu			  
+  * - placement de la barre de recherche
+  * ******************************************/
+  .search form .button {
+    position: fixed;
+    height: 2.1em !important;
+    right: 1.6em;
+  }
+
+  .searchthema-recherche form .button {
+    position: fixed;
+    height: 2.1em !important;
+    right: 1.6em;
+    top: 1.6em;
+    z-index: 2000;
+  }
+
+  /******************************************
+  * Menu			  
+  * - Taille du logo
+  * ******************************************/
+  .container-header .grid-child {
+    padding: 0 0 0 2px;
+  }
+
+  .brand-logo img {
+    height: 80px;
+    width: 260px
+  }
+
+  /******************************************
+  * Menu			  
+  * - placement du choix de la section
+  * ******************************************/
+  .maximenumobiletogglericonck {
+    position: fixed;
+    right: 1em;
+    top: 2em;
+    z-index: 2000;
+    cursor: pointer;
+  }
+
+  #menu_principal_general_mobile {
+    position: fixed;
+  }
+
+  #menu_principal_general_mobile .maximenuck-toggler-anchor {
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+    display: none;
+  }
+
+  div#menu_principal_general_mobile {
+    right: 10px;
+    width: 292px;
+    padding-top: 0 !important;
+    top: 110px;
+  }
+
+  #menu_principal_general_mobile .maximenuck {
+    background-color: rgb(240, 240, 240);
+    padding-right: 10px !important;
+    padding-top: 3px !important;
+    padding-bottom: 3px !important;
+    line-height: 1;
+  }
+
+  .maximenuck .parent.level1 {
+    text-align: center !important;
+    margin-top: -10px !important;
+    margin-bottom: -10px !important;
+  }
+
+  #sous_menu_general .maximenumobiletogglericonck {
+    display: block !important;
+    font-size: 33px !important;
+    text-align: right !important;
+    padding-top: 10px !important;
+  }
+
+  #menu_principal_general {
+    /*padding-right: 10px;
+      position: fixed;*/
+  }
+
+  #menu_principal_general .maximenumobiletogglerck:checked+ul.maximenuck {
+    display: block !important;
+  }
+
+
+  #menu_principal_general .maximenumobiletogglericonck {
+    display: block !important;
+    font-size: 33px !important;
+    text-align: right !important;
+    padding-top: 10px !important;
+    position: fixed;
+    right: 1em;
+    top: 2em;
+    z-index: 2000;
+  }
+
+  /******************************************
+  * Menu			  
+  * - placement du choix des langues
+  * ******************************************/
+
+  .site-grid {
+    margin-top: 50px;
+    margin-bottom: 30px;
+  }
+
+  #language_btn_224.btn.btn-secondary.dropdown-toggle {
+    padding: 0;
+    margin: 10px 0 0 0;
+  }
+
+  .card-body {
+    padding: 0;
+  }
+
+  .main-top.card.aligndivdroite {
+    margin: 0;
+  }
+}
+
+
+/******************************************
+  * Version ordinateur  
+  *						
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+@media (min-width: 988px) {
+  body.site {
+    margin-left: 20px;
+    margin-right: 20px;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/******************************************
+  * Menu	
+  * - placement du bouton de recherche 
+  *						
+  *******************************************/
+@media (min-width: 821px) {
+  .form-inline .button {
+    position: absolute;
+    height: 3.5em;
+    display: inline;
+    width: auto;
+    right: 2%;
+    z-index: 1000;
+  }
+
+
+  header div#menu_principal_general_mobile ul.maximenuck {
+    display: none !important;
+  }
+
+}
+
+/******************************************
+  * Menu	
+  * - Affichage du menu 
+  *						
+  *******************************************/
+@media (min-width: 988px) {
+  body.site {
+    padding: 20px;
+    background-color: #ffffff;
+    border-top: 0 !important;
+    margin-right: auto;
+    margin-left: auto;
+
+  }
+
+  body {
+    font-size: 13px;
+    line-height: 18px;
+    width: 1200px;
+    max-width: 1200px;
+  }
+
+  .header {
+    height: 100px;
+  }
+
+  .container-header {
+    z-index: 10000 !important;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 50px;
+    gap: 10px;
+  }
+
+  .header .grid-child {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+
+  .container-header .grid-child {
+    padding: 0px;
+  }
+
+  .brand-logo img {
+    height: 80px;
+  }
+
+  #sous_menu_general {
+    width: 100%;
+    height: 40px;
+  }
+
+  div#menu_principal_general {
+    width: 100%;
+    height: 50px;
+    position: relative;
+    /*florian */
+    /*bottom: 10px;*/
+    text-align: center;
+  }
+
+  .mod-languages__select .btn-secondary {
+    border: 0;
+  }
+
+  .card-body {
+    border: 0;
+    padding-top: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .main-top.card.aligndivdroite {
+    border: 0;
+  }
+
+  /* BAR GRISE
+  .site-grid .grid-child{
+ 	border-top: 1px solid rgba(0,0,0,0.075);
+  }
+  */
+
+  div.mod-languages__select.btn-group {
+    font-size: 13px;
+  }
+
+}
+
+/******************************************
+  * zone d'images        			  
+  * - alignement des images centrÃ©es       
+  * - ajustement de zone vide avant images 	
+  ******************************************/
+
+
+.com-content-category-blog.blog {
+  padding-top: 0px !important;
+}
+
+.card-body {
+  padding-bottom: 0px;
+}
+
+
+
+
+
+
+
+
+
+
+/******************************************
+  * Version ordinateur  
+  *******************************************/
+
+/******************************************
+  * Page d'accueil	
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+
+/******************************************
+  * dimension page accueil version ordinateur	
+  *******************************************/
+@media (min-width: 988px) {
+  body.site {
+    padding: 20px;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+  }
+
+  /******************************************
+  * Page d'accueil	
+  * - gestion de paragraphes  
+  *						
+  *******************************************/
+  main p {
+    font-size: 17px;
+  }
+
+
+
+
+  .site-grid {
+    margin-bottom: 30px !important;
+  }
+
+
+
+
+
+
+  /******************************************
+  * Titre sur image
+  *
+  *******************************************/
+  .titre_page h1 {
+    font-size: 36px;
+  }
+
+
+
+
+  /******************************************
+  * Page Annuaire	
+  * - Mise en page dans la carte 
+  *						
+  *******************************************/
+
+  .user-card {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    height: 140px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 4px 2px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
+    border-left: 5px solid #2AA34B;
+    background: #f5f5f5;
+  }
+
+  .user-card-photo {
+    width: 25%;
+    display: flex;
+    align-items: center;
+  }
+
+  .user-card-photo img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: none;
+    margin-left: 5px;
+    padding: 0px !important;
+  }
+
+  .user-card-info {
+    width: 65%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 1rem;
+  }
+
+  .user-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /**Ajouté*/
+  .user-card-header a {
+    text-decoration: none;
+  }
+
+  .user-name {
+    display: flex;
+    gap: 5px;
+    font-size: 16px;
+    font-weight: bold;
+  }
+
+
+  .lastname {
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  .user-email {
+    height: 10px;
+    /*background-color: aquamarine !important;*/
+    text-align: right;
+    flex: 1;
+  }
+
+  .user-fonction {
+    font-weight: bold;
+  }
+
+  .user-details {
+    display: flex;
+    gap: 5px;
+  }
+
+
+
+  .cbUserListResultCount {
+    display: none;
+  }
+
+  .text-right {
+    text-align: left !important;
+  }
+
+  .cbColumns {
+    max-width: 300px;
+    margin-bottom: 20px;
+  }
+
+
+
+
+
+}
+
+/******************************************
+* Version mobile 
+* Page d'annuaire
+*
+*******************************************/
+@media (max-width: 988px) {
+
+  .cbUserListResultCount {
+    display: none;
+  }
+
+  .user-card {
+    display: flex;
+    width: 100%;
+    max-width: 600px;
+    height: 140px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 4px 2px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid #2AA34B;
+    background: #f5f5f5;
+    font-size: 10px;
+  }
+
+  .user-card-photo {
+    width: 25%;
+    display: flex;
+    align-items: center;
+  }
+
+  .user-card-photo img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border: none;
+    margin-left: 5px;
+    padding: 0px !important;
+  }
+
+  .user-card-info {
+    width: 65%;
+    margin-left: 10px;
+    padding: 5px;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .user-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .user-name {
+    display: flex;
+    gap: 5px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+
+  .lastname {
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+
+  .user-email {
+    height: 10px;
+    background-color: aquamarine !important;
+    text-align: right;
+    flex: 1;
+  }
+
+  .user-fonction {
+    font-weight: bold;
+    font-size: 14px;
+  }
+
+  .user-details {
+    display: flex;
+    gap: 5px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  /**Ajouté*/
+  .cbListFieldCont {
+    position: relative;
+    top: -5px;
+  }
+
+
+
+
+
+}
+
+
+
+
+
+/******************************************
+  * Suppression des Ã©lÃ©ments inutiles     *
+  *										  *
+  ******************************************/
+.com-content-category-blog>h1 {
+  display: none;
+}
+
+
+@media (min-width:980px) {
+  main h1 {
+    font-size: 32px;
+    font-weight: 700;
+  }
+
+  main h2 {
+    font-size: 2.653vw;
+  }
+
+  main h3 {
+    font-size: 2.041vw;
+    line-height: 22px;
+  }
+
+
+  main p,
+  main li {
+    /*font-size: 1.735vw;*/
+
+    line-height: 25px;
+  }
+
+  .accordion {
+    font-size: 1.735vw;
+  }
+}
+
+@media (min-width:767px) and (max-width:979px) {
+  main h1 {
+    font-size: 3.906vw;
+    font-weight: 700;
+  }
+
+  main h2 {
+    font-size: 3.125vw;
+  }
+
+  main h3 {
+    font-size: 2.344vw;
+    line-height: 22px;
+  }
+
+  main h4 {
+    font-size: 1.953vw !important;
+    line-height: 22px;
+  }
+
+  main h5 {
+    font-size: 1.823vw;
+    line-height: 22px;
+  }
+
+  main h6 {
+    font-size: 1.563vw;
+  }
+
+  main p,
+  main li {
+    font-size: 15px;
+    line-height: 25px;
+  }
+
+  .accordion {
+    font-size: 1.953vw;
+  }
+
+  td {
+    font-size: 1.953vw;
+  }
+}
+
+@media (min-width:638px) and (max-width:767px) {
+  main h1 {
+    font-size: 4.389vw;
+    font-weight: 700;
+  }
+
+  main h2 {
+    font-size: 3.448vw;
+  }
+
+  main h3 {
+    font-size: 2.508vw;
+    line-height: 22px;
+  }
+
+  main h4 {
+    font-size: 2.038vw !important;
+    line-height: 22px;
+  }
+
+  main h5 {
+    font-size: 2.038vw;
+    line-height: 22px;
+  }
+
+  main h6 {
+    font-size: 1.567vw;
+  }
+
+  main p,
+  main li {
+    font-size: 2.194vw;
+    line-height: 25px;
+  }
+
+  .accordion {
+    font-size: 2.038vw;
+  }
+
+  td {
+    font-size: 2.194vw;
+  }
+}
+
+@media (max-width:637px) {
+  main h1 {
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  main h2 {
+    font-size: 20px;
+  }
+
+  main h3 {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  main h4 {
+    font-size: 13px !important;
+    line-height: 22px;
+  }
+
+  main h5 {
+    font-size: 13px;
+    line-height: 22px;
+  }
+
+  main h6 {
+    font-size: 12px;
+  }
+
+  main p,
+  main li {
+    font-size: 13px;
+    line-height: 25px;
+  }
+
+  .accordion {
+    font-size: 11px;
+  }
+
+  td {
+    font-size: 13px;
+  }
+}
+
+main span {
+  line-height: 25px;
+}
+
+.accordion {
+  font-size: 17px;
+}
+
+main a,
+main a:hover,
+main a:focus {
+  color: #2AA34B !important;
+}
+
+.accordion-toggle {
+  color: #000000 !important;
+}
+
+/* icone de langues */
+.mod-languages button {
+  border-color: white;
+}
+
+/* marge autour titre accordeon */
+.afc .accordion-heading .accordion-toggle {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.accordion-heading a {
+  text-decoration: none;
+}
+
+/* marge texte accordeon */
+.accordion-inner .content {
+  padding: 10px 15px 20px;
+}
+
+li {
+  font-size: 17px;
+  line-height: 25px;
+}
+
+.container-header {
+  background-color: #fff !important;
+  background-image: none !important;
+}
+
+.container-header {
+  box-shadow: none !important;
+}
+
+.container-header {
+  display: grid;
+  grid-template-columns: 2fr 7fr 1fr;
+  /* CrÃ©er 2 colonnes de tailles Ã©gales */
+  grid-template-rows: 50px;
+  /* CrÃ©er 1 lignes */
+  gap: 10px;
+  /* Espacement entre les colonnes et lignes */
+  grid-template-areas: "col1 col2 col3";
+}
+
+.container-nav {
+  display: grid;
+  grid-template-columns: 1fr 10px;
+  /* CrÃ©er 2 colonnes de tailles Ã©gales */
+  grid-template-rows: repeat(2, auto);
+  /* CrÃ©er 2 lignes */
+  gap: 10px;
+  /* Espacement entre les colonnes et lignes */
+
+}
+
+#menu_principal_general {
+
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+
+
+.header .grid-child {
+  margin-left: 0px;
+  margin-right: 0px;
+}
+
+
+@media (min-width:988px) {
+  .maximenuck {
+    display: flex;
+    /* Utilise Flexbox pour aligner horizontalement */
+    justify-content: space-between;
+    /* Espacement Ã©gal entre les Ã©lÃ©ments */
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    /* Supprime les puces des listes */
+  }
+}
+
+div.mod-languages .btn-group .btn {
+  font-size: 12px;
+}
+
+body {
+  font-family: Arial, Roboto, sans-serif;
+  width: auto;
+}
+
+@media (min-width:980px) {
+  body {
+
+    /*width:1020px; /* 40 padding */
+  }
+
+  .body .container {
+    border: 0;
+    box-shadow: unset;
+  }
+
+
+}
+
+body.site.fluid {
+  background-color: #FFFFFF;
+  /* Le fond de la page sera blanche */
+}
+
+.row-fluid {
+  padding-top: 0 !important;
+}
+
+main {
+  margin-top: 0;
+}
+
+div.blog {
+  padding-top: 35px !important;
+}
+
+
+
+
+@media (min-width:980px) {
+  .titre_page {
+    top: 260px;
+  }
+}
+
+@media (min-width:980px) {
+  .photo_groupe_thema .titre_page {
+    top: 332px;
+  }
+}
+
+@media (min-width:988px) and (max-width:979px) {
+  .titre_page {
+    top: 180px;
+  }
+}
+
+@media (max-width:767px) {
+  .titre_page {
+    top: 0;
+  }
+}
+
+/********************************************************************
+    * Gestion generale (pour les versions mobile et pc)
+    *
+    ********************************************************************/
+/***************************************************/
+/* Titre sur image                   */
+/***************************************************/
+.titre_page {
+  position: absolute;
+  left: 0;
+  padding-left: 20px;
+  padding-right: 20px;
+  background: #2AA34B;
+  font-weight: bold;
+  color: white;
+  font-size: 30px;
+  height: 70px;
+
+  /*centrer le titre*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.titre_page h1 {
+  margin: 0;
+}
+
+
+
+
+/******************************************
+      * Laboratoire -> PrÃ©sentation
+      * - gestion paragraphe
+      *******************************************/
+.item-page .com-content-article__body {
+  margin-top: 0px;
+}
+
+.item-page .com-content-article__body>h1 {
+  margin-bottom: 15px;
+}
+
+.com-content-article ul>li {
+  margin-left: 20px;
+  margin-bottom: 10px;
+  list-style-type: disc;
+}
+
+/******************************************
+      * Laboratoire -> AccÃ¨s Contact
+      * - gestion paragraphe
+      *******************************************/
+@media (max-width: 768px) {
+  blockquote>p {
+    border-left: #e6e4e4 5px solid;
+    padding-left: 10px;
+    margin-left: -10px;
+  }
+
+  h4 {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 17px;
+    margin-left: -10px;
+  }
+}
+
+@media (min-width: 768px) {
+  blockquote>p {
+    border-left: #e6e4e4 5px solid;
+    padding-left: 10px;
+    margin-left: -30px;
+    /*max-width: 90%;*/
+    max-width: 100%;
+  }
+
+  h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 17px;
+
+  }
+}
+
+h5 {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/***************************************************/
+/* Langue                         */
+/***************************************************/
+.chzn-container,
+.chzn-container-single .chzn-single {
+  width: 51px;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: none !important;
+  padding-top: 0;
+  margin-top: 9px;
+}
+
+.mod-languages .chzn-container {
+  width: 60px !important;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* barre grise */
+@media (max-width: 640px) {
+
+  .header,
+  .header-inner {
+    height: 5px;
+  }
+}
+
+@media (min-width: 641px) {
+
+  .header,
+  .header-inner {
+    width: 100%;
+  }
+}
+
+@media (max-width: 979px) {
+  .header {
+    padding-bottom: 3.5em;
+  }
+}
+
+.card-body a {
+  color: #2AA34B !important;
+}
+
+.navbar-brand {
+  margin: 0 !important;
+  width: max-content;
+}
+
+
+span#UMR2 {
+  background: #2AA34B;
+  color: #FFFFFF;
+  font-size: 20px;
+  padding: 0.3em 0.3em 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.site-title {
+  font-family: Arial, 'Roboto', sans-serif;
+}
+
+.card {
+  border: none !important;
+}
+
+.card-header {
+  background-color: #fff !important;
+  border-bottom: none !important;
+}
+
+.mfp_cat a {
+  background-color: rgba(42, 163, 75, 0.7) !important;
+  margin-top: 1em;
+  font-size: 1.539em;
+}
+
+.mfp_date {
+  border: 0 !important;
+  box-shadow: none !important;
+  bottom: 35px;
+  display: inline;
+  height: auto;
+}
+
+
+@media screen and (min-width: 988px) {
+  #menu_principal_general_mobile {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 821px) {
+  #menu_principal_general {
+    display: none !important;
+  }
+
+  #sous_menu_general {
+    display: none !important;
+  }
+}
+
+
+.footer {
+  color: #333 !important;
+  background-image: none !important;
+  background-color: #fff !important;
+  border-top: 1px solid #eee;
+}
+
+
+#content2 {
+  display: none !important;
+}
+
+.copyrightlink {
+  display: none;
+}
+
+/* organigramme */
+
+
+.trois-table tr td:nth-child(2) p {
+  text-align: right;
+}
+
+#orga {
+  margin-top: 150px;
+}
+
+#orga h4 {
+  font-weight: bold;
+}
+
+#orga a {
+  color: #003108 !important;
+  text-decoration: none;
+}
+
+#orga a:hover {
+  color: #2AA34B !important;
+  text-decoration: underline;
+}
+
+.container-top {
+  display: flex;
+  height: 144px;
+  max-width: max-content;
+  background-color: transparent;
+  border-collapse: collapse;
+  border-spacing: 0;
+  justify-content: space-between;
+  column-gap: 50px;
+}
+
+.direction,
+.responsabilites {
+  height: 144px;
+}
+
+.services-communs {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 20% 1fr;
+}
+
+.tab-title {
+  grid-area: 1 / 1 / 2 / 2;
+}
+
+/* ActualitÃ©s */
+@media screen and (max-width: 767px) {
+  .thema-actus .items-row {
+    display: block;
+  }
+}
+
+.thema-actus .items-row {
+  display: flex;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 13px 0 rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  box-sizing: border-box;
+  margin-bottom: 40px;
+}
+
+.row-fluid {
+  width: 100%;
+}
+
+.row-fluid:before,
+.row-fluid:after {
+  display: table;
+  content: "";
+  line-height: 0;
+}
+
+.thema-actus .items-row [class*="span"] {
+  margin-bottom: 0;
+  padding: 0 0 0 0;
+  position: relative;
+  margin-top: -18px;
+}
+
+.row-fluid [class*="span"]:first-child {
+  margin-left: 0;
+}
+
+.row-fluid [class*="span"] {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  float: left;
+  margin-left: 2.127659574%;
+}
+
+.layout-protostar-thema-2020themablog .categorieblog {
+  position: relative;
+  top: 35px;
+}
+
+
+
+
+.thema-actus .items-row .page-header {
+  border: 0;
+  margin: 0 0 5px 200px;
+  padding-bottom: 5px;
+}
+
+
+
+.thema-actus .item-content .ï¿½theMAIntrotextï¿½ {
+  margin-top: 30px;
+}
+
+
+
+.thema-actus figure {
+  position: relative;
+  top: 30px;
+}
+
+
+
+.thema-actus .items-row {
+  max-height: 224px;
+  height: 224px;
+}
+
+.thema-actus .page-header a:hover {
+  text-decoration: underline;
+}
+
+.thema-actus .item-content img {
+  display: none;
+}
+
+
+
+.thema-actus .item-content .icon-folder-open,
+.thema-actus .item-content .icon-calendar {
+  display: none;
+}
+
+.text-muted {
+  color: #999 !important;
+}
+
+
+.item-content .category-name {
+  background: #2AA34BD0;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline;
+  padding: 3px 8px;
+  text-align: left;
+}
+
+.thema-actus .item-content .category-name a {
+  color: white !important;
+  position: relative;
+  top: 0;
+  left: 0;
+  text-decoration: none !important;
+}
+
+.thema-actus .item-content .category-name a:hover {
+  text-decoration: underline !important;
+}
+
+#menu_actus {
+  grid-area: 3/2;
+  display: none;
+}
+
+.item-page .page-header {
+  margin-bottom: 5px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+
+.item-page .article-info .category-name {
+  display: none;
+}
+
+.item-page .article-info .published {
+  position: relative;
+  top: 190px;
+  left: 960px;
+
+}
+
+.item-page .article-info .published .icon-calendar {
+  display: none;
+}
+
+
+
+
+.item-page .page-header h1 {
+  font-size: 22px;
+  margin: 0 0 5px 0;
+  padding-bottom: 5px;
+  font-weight: bold !important;
+}
+
+/******************************************
+ * Page d'organigramme 
+ *						
+ *******************************************/
+/******************************************
+ * Page d'organigramme Ordinateur
+ *
+ *******************************************/
+@media (min-width: 988px) {
+
+  /******************************************
+ * Mini tableau
+ *
+ *******************************************/
+  #mini-tableau {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  #mini-tableau thead,
+  #mini-tableau tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  #mini-tableau thead tr {
+    display: flex;
+    box-sizing: border-box;
+  }
+
+  #mini-tableau thead th {
+    flex: 1;
+    text-align: center;
+  }
+
+  #mini-tableau thead h2 {
+    text-align: left;
+    margin-bottom: 5px;
+    font-size: 17px;
+    font-weight: bold;
+  }
+
+  #mini-tableau p {
+    margin: 0;
+    font-size: 17px;
+  }
+
+  #mini-tableau a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  #mini-tableau a:hover {
+    text-decoration: underline;
+    color: #51a351;
+  }
+
+  #mini-tableau tbody td {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: left;
+    max-width: 400px;
+    box-sizing: border-box;
+    margin-bottom: -15px !important;
+  }
+
+  #mini-tableau tbody td p {
+    margin-bottom: 5px;
+    white-space: nowrap;
+  }
+
+  #mini-tableau tbody tr {
+    display: contents;
+  }
+
+  /******************************************
+ * Double tableau Organigramme
+ *
+ *******************************************/
+  table {
+    width: 100%;
+  }
+
+  .block-container {
+    border: #dbdbdb 2px solid;
+  }
+
+  .orga-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #dbdbdb;
+  }
+
+  .orga-table tbody td {
+    vertical-align: top;
+  }
+
+  .orga-table h2 {
+    font-size: 20px;
+  }
+
+  .orga-table h3 {
+    font-weight: normal !important;
+    margin-bottom: 5px;
+    text-align: center;
+    margin-top: 0px !important;
+  }
+
+  .orga-table h3 span {
+    background-color: #51a351;
+    color: white;
+    margin: 0;
+    font-size: 18px;
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+  }
+
+  .orga-table h3 p {
+    white-space: normal;
+  }
+
+  .orga-table .none {
+    max-width: none;
+  }
+
+  .orga-table a {
+    color: inherit !important;
+    text-decoration: none !important;
+    text-align: center;
+  }
+
+  .orga-table a:hover {
+    text-decoration: underline;
+    color: #51a351;
+  }
+
+  .orga-table p {
+    font-size: 16px;
+    margin-bottom: 0 !important;
+    white-space: nowrap;
+    padding-left: 5px;
+    max-width: 300px;
+  }
+
+  .orga-table h5 {
+    font-size: 16px;
+    margin: 5px;
+    text-align: center;
+  }
+
+  .orga-table span {
+    white-space: nowrap;
+  }
+
+
+  /* pour mettre le nom du representant centre */
+  .block-container h3 span p {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+
+
+  .text-align-right {
+    text-align: right;
+    width: 100px;
+    padding-right: 5px;
+  }
+
+
+
+  .footer_vert {
+    background-color: #51a351;
+    text-align: center;
+  }
+
+  .footer_vert p {
+    max-width: none;
+  }
+
+  .footer_right {
+    width: 100%;
+    text-align: right;
+  }
+
+  .footer_right p {
+    max-width: none;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+
+  /* Gestion des espaces pour alligner le dernier tableau */
+  .espace1 {
+    height: 19px;
+    color: white;
+  }
+
+  .espace2 {
+    height: 25px;
+    color: white;
+  }
+
+  .espace3 {
+    height: 19px;
+    color: white;
+  }
+
+  .espace4 {
+    height: 19px;
+    color: white;
+  }
+
+  .espace5 {
+    height: 19px;
+    color: white;
+  }
+
+}
+
+
+/***************************/
+/* Recherche */
+/* Conteneur des images pour que les images soient espacé equitablement  */
+
+/* Conteneur des images */
+.boitecentre {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  gap: 20px;
+  text-align: center;
+}
+
+.theme_axe {
+  width: 200px;
+  /* largeur fixe pour que toutes les colonnes soient égales */
+}
+
+
+/******************************************
+ * Page d'organigramme Telephone
+ *
+ *******************************************/
+@media (max-width: 988px) {
+
+  /******************************************
+ * Mini tableau
+ *
+ *******************************************/
+  #mini-tableau {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  #mini-tableau thead {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  #mini-tableau thead tr {
+    display: flex;
+    width: 50%;
+    box-sizing: border-box;
+    margin: 0;
+  }
+
+  #mini-tableau thead th {
+    flex: 1;
+  }
+
+  #mini-tableau thead h2 {
+    text-align: left;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 12px;
+  }
+
+  #mini-tableau tbody tr {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+  }
+
+  #mini-tableau tbody td {
+    width: 50%;
+    word-wrap: break-word;
+    padding-right: 10px;
+  }
+
+  #mini-tableau tbody td p {
+    margin-bottom: 5px;
+  }
+
+  #mini-tableau a {
+    color: inherit !important;
+    text-decoration: none;
+  }
+
+
+  /******************************************
+ * Double tableau Organigramme
+ *
+ *******************************************/
+  .orga-table h3 span {
+    background-color: #51a351;
+    color: white;
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+    display: block;
+    width: 100%;
+    border-radius: 5px;
+  }
+
+  .orga-table h3 {
+    font-weight: normal;
+    margin: 0;
+    text-align: center;
+  }
+
+
+  .orga-table h3 p a {
+    color: inherit !important;
+  }
+
+  .block-container,
+  .block-container tr {
+    display: block;
+    width: 100%;
+  }
+
+  .block-container table,
+  .block-container tbody,
+  .block-container tr {
+    width: 100%;
+  }
+
+  .block-container-sans-tour,
+  .block-container-sans-tour tr {
+    display: block;
+    width: 100%;
+  }
+
+  .block-container-sans-tour table,
+  .block-container-sans-tour tbody,
+  .block-container-sans-tour tr {
+    width: 100%;
+  }
+
+  .orga-table h3 {
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 10px;
+  }
+
+  .orga-table h5 {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .orga-table a {
+    color: inherit !important;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+
+  .orga-table p {
+    margin-bottom: 0;
+
+  }
+
+  .text-align-right {
+    text-align: right;
+    width: 120px;
+  }
+
+  .trois-table tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .trois-table td {
+    width: 100%;
+  }
+
+  .block-container {
+    border: #dbdbdb 2px solid;
+  }
+
+  .orga-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #dbdbdb;
+  }
+
+  .footer_vert {
+    background-color: #51a351;
+  }
+
+  .espace2 {
+    height: 25px;
+    color: white;
+  }
+
+  .espace3 {
+    height: 17px;
+    color: white;
+  }
+
+  .espace4 {
+    height: 18px;
+    color: white;
+  }
+
+  .espace5 {
+    height: 18px;
+    color: white;
+  }
+
+
+
+
+
+}
+
+
+thead th[colspan="2"],
+thead th[colspan="3"] {
+  background-color: #51a351;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+
+
+/******************************************
+ * Page actualités version ordinateur
+ *
+ *******************************************/
+/*******************************************
+* Gestion de chaque cartes pour les articles
+*
+*******************************************/
+.actu-page .com-content-category-blog__item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 25px;
+  padding: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0.3, 0.3, 0.3, 0.3);
+  margin-bottom: 20px;
+  align-items: center;
+  flex: none !important;
+  width: 100%;
+}
+
+
+.actu-page .com-content-category-blog__item .left.item-image {
+  max-width: 200px;
+  height: auto;
+  display: flex;
+  margin: 0 !important;
+  align-items: flex-start;
+  top: 0;
+}
+
+.actu-page .com-content-category-blog__item .left.item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  margin-left: 10px;
+  margin: 0 !important;
+}
+
+/*************************************
+*
+* Zone de texte
+*
+**************************************/
+.actu-page .com-content-category-blog__item .item-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-height: 200px;
+  position: relative;
+}
+
+/************************************************
+*
+* Texte résumé
+*
+************************************************/
+.actu-page .com-content-category-blog__item .item-content h2 {
+  font-size: 20px;
+}
+
+.actu-page .com-content-category-blog__item .item-content h2 a {
+  text-decoration: none;
+}
+
+.actu-page .com-content-category-blog__item .item-content h5,
+.actu-page .com-content-category-blog__item .item-content h4 {
+  font-size: 18px !important;
+  font-weight: normal;
+}
+
+
+
+
+/************************************************
+*
+* Date de publication et catégorie
+* modifier le php 
+*
+************************************************/
+.actu-page .com-content-category-blog__item {
+  position: relative;
+}
+
+.actu-page .com-content-category-blog__item .article-info {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+
+
+.actu-page .com-content-category-blog__item .category-name {
+  position: absolute;
+  top: 1px;
+  font-weight: bold;
+}
+
+.actu-page .com-content-category-blog__item .published {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 14px;
+  color: gray;
+}
+
+
+
+/******************************************
+  * Version ordinateur  
+  *******************************************/
+
+/******************************************
+  * Page Accès et contact	
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+
+@media (min-width: 988px) {
+
+  .com-content-article__body h2 {
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .com-content-article__body h5,
+  .com-content-article__body h3 {
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 22px
+  }
+}
+
+/******************************************
+  * Version Mobile  
+  *******************************************/
+
+/******************************************
+  * Page Accès et contact	
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+@media (max-width: 988px) {
+
+  .com-content-article__body h3 {
+    font-weight: bold;
+  }
+
+}
+
+
+/******************************************
+  * Version ordinateur  
+  *******************************************/
+
+/******************************************
+  * Thèse et HDR	   // Rejoindre théma   //   Dossier d'évalutation
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+
+@media (min-width: 988px) {
+  .com-content-article__body blockquote {
+    margin-left: 30px;
+    margin-right: -30px;
+  }
+
+  .com-content-article__body blockquote p {
+    margin-bottom: 0px;
+  }
+
+  .com-content-article__body blockquote p a {
+    text-decoration: none;
+  }
+
+  .item-page em {
+    font-style: italic;
+  }
+
+  .item-page p strong {
+    font-weight: bold;
+  }
+
+  .com-content-article__body h3 {
+    margin-bottom: 10px;
+    margin-top: 30px;
+  }
+
+  .item-page p {
+    margin-bottom: 10px;
+  }
+
+  .item-page p a {
+    text-decoration: none;
+  }
+}
+
+
+/******************************************
+  * Version mobile 
+  *******************************************/
+
+/******************************************
+  * Thèse et HDR	   // Rejoindre théma   //   Dossier d'évalutation
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+@media (max-width: 988px) {
+  .com-content-article__body blockquote {
+    margin-left: 5px;
+  }
+
+  .com-content-article__body blockquote p {
+    margin-bottom: 0px;
+  }
+
+  .com-content-article__body blockquote p a {
+    text-decoration: none;
+  }
+
+  .item-page em {
+    font-style: italic;
+  }
+
+  .item-page p {
+    margin-bottom: 10px;
+  }
+
+  .item-page p strong {
+    font-weight: bold;
+  }
+
+  .item-page p a {
+    text-decoration: none;
+  }
+
+  .com-content-article__body h3 {
+    margin-bottom: 10px;
+    margin-top: 30px;
+  }
+}
+
+/******************************************
+  * Version ordinateur  
+  *******************************************/
+
+/******************************************
+  * Menu logiciel
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+
+@media (min-width: 988px) {
+  .logiciels h3 a {
+    text-decoration: none;
+  }
+
+  .com-content-article__body .logiciels h4 {
+    font-size: 16px !important;
+    font-weight: bold;
+  }
+
+  .logiciels td {
+    vertical-align: middle;
+  }
+
+  .logiciels td[style*="width: 30%"] {
+    text-align: center;
+  }
+
+  .logiciels td[style*="width: 67%"] {
+    text-align: left;
+  }
+
+
+}
+
+
+/******************************************
+  * Version mobile  
+  *******************************************/
+
+/******************************************
+  * Menu logiciel
+  * -proportions sur ecran 
+  *						
+  *******************************************/
+@media (max-width: 988px) {
+
+  .logiciels tr {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .logiciels td {
+    width: 100% !important;
+    display: block;
+  }
+
+  .logiciels h3 a {
+    text-decoration: none;
+  }
+
+
+
+}
+
+
+/******************************************
+  * Version ordinateur  
+  *******************************************/
+
+/******************************************
+  * Accordéon
+  * -proportions sur ecran 
+  * - gestion de la div "membres de l'axe"
+  *						
+  *******************************************/
+@media (min-width: 988px) {
+
+  #rlta-panel-thèses-en-cours h4 {
+    font-size: 18px !important;
+    margin-bottom: 10px;
+  }
+
+  #rlta-panel-thèses-en-cours h6 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .accordion {
+    display: block;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+  }
+
+  [data-rlta-element="container"] {
+    margin-bottom: 0 !important;
+  }
+
+}
+
+
+/******************************************
+  * Version mobile  
+  *******************************************/
+
+/******************************************
+  * Accordéon
+  *
+  * - gestion de la div "membres de l'axe"
+  *						
+  *******************************************/
+@media (max-width: 768px) {
+  .accordion {
+    display: block;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+  }
+
+  [data-rlta-element="container"] {
+    margin-bottom: 0 !important;
+  }
+}
+
+/******************************************
+  * Version ordinateur
+  *******************************************/
+
+/******************************************
+  * Menu Recherche Projet
+  *
+  * - mise en forme du tableau
+  *						
+  *******************************************/
+@media (min-width: 768px) {
+  .class_projet_tableau__actuel thead {
+    background-color: rgb(237, 237, 237);
+    border-top: 2px solid #ddd;
+
+  }
+
+  .class_projet_tableau__actuel thead h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-left: 10px;
+  }
+
+  .class_projet_tableau__actuel h3 {
+    color: #2AA34B !important;
+  }
+
+  tr.projet_expand {
+    border-top: 2px solid #ddd;
+  }
+
+
+  .projet_desc {
+    display: none;
+  }
+
+}
+
+/******************************************
+  * Version mobile
+  *******************************************/
+
+/******************************************
+  * Menu Recherche Projet
+  *
+  * - mise en forme du tableau
+  *						
+  *******************************************/
+@media (max-width: 768px) {
+
+  .class_projet_tableau__actuel thead {
+    background-color: rgb(237, 237, 237);
+    border-top: 2px solid #ddd;
+
+  }
+
+
+  .class_projet_tableau__actuel thead h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+  }
+
+  .class_projet_tableau__actuel>thead:nth-child(1)>tr:nth-child(1)>td:nth-child(4) {
+    padding-left: 5px;
+  }
+
+  .class_projet_tableau__actuel h3 {
+    color: #2AA34B !important;
+  }
+
+  tr.projet_expand {
+    border-top: 2px solid #ddd;
+  }
+
+  .projet_desc {
+    display: none;
+  }
+
+}
+
+/******************************************
+ * Affichage de la page de recherche
+ *
+ *******************************************/
+
+.btn.hasTooltip {
+  border: 1px solid #bbb;
+  border-bottom-color: #a2a2a2;
+  margin-left: 10px;
+  padding: 2px 20px;
+  background-color: #f5f5f5;
+  background-image: linear-gradient(to bottom, #fff, #e6e6e6);
+  color: #333;
+}
+
+#search-searchword.inputbox {
+  border-radius: 3px;
+  height: 28px;
+}
+
+.search .phrases legend {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 18px;
+  font-size: 19.5px;
+  line-height: 36px;
+  color: #333;
+  border: 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.form-check.form-check-inline {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: normal;
+  line-height: 18px;
+  cursor: pointer;
+  color: #333;
+}
+
+.form-check.form-check-inline .form-check-input {
+  appearance: auto;
+}
+
+.search .phrases .ordering {
+  display: block;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.search .phrases #ordering {
+  height: 28px;
+  width: 220px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background-color: #fff;
+  color: #555;
+  margin-bottom: 9px;
+}
+
+.search .only legend {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 18px;
+  font-size: 19.5px;
+  line-height: 36px;
+  color: #333;
+  border: 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.search .only .checkbox {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #333;
+}
+
+/******************************************
+ * Alignement du menu
+ *
+ *******************************************/
+
+div#menu_principal_general.maximenuckh ul.maximenuck li.level1.parent>span.separator::after {
+  content: none !important
+}
+
+
+body.accueil div#menu_principal_general div.floatck {
+  padding-left: 5px !important;
+  /*florian deuximene menu trop bas*/
+  /*top: 135px;*/
+}
+
+
+/******************************************
+ * Changement de couleur du background du menu caché
+ *
+ *******************************************/
+.maxidrop-main {
+  background-color: #f7f7f7;
+}
+
+div#menu_principal_general ul.maximenuck li.maximenuck a {
+  background-color: #f7f7f7 !important;
+}
+
+/******************************************
+ * Aligner les noms des sous menus avec le titre du menu
+ * et réduit les espacements entre les du textes des sous-menus
+ *
+ *******************************************/
+
+div#menu_principal_general ul.maximenuck li.maximenuck a {
+  padding: 10px 10px 4px 4px !important;
+
+}
+
+/******************************************
+ * Réduit la taille du texte des sous-menus
+ *
+ *******************************************/
+
+div#menu_principal_general ul.maximenuck li.maximenuck a {
+  font-size: 15px !important;
+
+}
+
+
+/******************************************
+ * Ajustement menu
+ *
+ *******************************************/
+@media (min-width: 988px) {
+
+  div#menu_principal_general ul.maximenuck li.maximenuck.level1 {
+    font-size: 100% !important;
+    text-align: justify;
+    justify-content: space-between;
+  }
+
+  div#sous_menu_general ul.maximenuck li.maximenuck.level1 {
+    margin: 0 0.5em !important;
+    width: auto;
+  }
+
+  div#sous_menu_general {
+    text-align: center !important;
+  }
+
+  div#menu_principal_general ul.maximenuck li.maximenuck span.separator {
+    padding: 12px 4px !important;
+  }
+
+  div#menu_principal_general {
+    margin-left: 20px;
+  }
+
+  header div#menu_principal_general ul.maximenuck {
+    text-align: center !important;
+    display: flex !important;
+    bottom: 0px;
+  }
+
+}
+
+@media (min-width: 640px) and (max-width: 820px) {
+  header div#menu_principal_general_mobile ul.maximenuck {
+    display: none !important;
+  }
+
+  .maximenumobiletogglericonck {
+    display: block !important;
+    font-size: 33px !important;
+    text-align: right !important;
+    padding-top: 10px !important;
+  }
+
+}
+
+@media (min-width: 820px) and (max-width: 987px) {
+  body {
+    margin: 20px !important;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+  }
+
+  header {
+    padding-bottom: 0 !important;
+  }
+
+  .grid-child.container-nav {
+    margin-top: 50px;
+    padding-bottom: 0;
+  }
+
+  header div#menu_principal_general ul.maximenuck {
+    display: flex !important;
+    text-align: justify;
+    justify-content: space-between;
+    width: 100%;
+    height: 50px;
+    position: relative;
+    bottom: 15px;
+  }
+
+
+  div#sous_menu_general {
+    text-align: center !important;
+  }
+
+  .brand-logo img {
+    height: 80px;
+  }
+
+  .site-grid .grid-child {
+    border-top: 1px solid rgba(0, 0, 0, 0.075);
+  }
+
+}
+
+.header.container-header.full-width .grid-child:first-of-type {
+  grid-area: col1;
+}
+
+.grid-child.container-nav {
+  grid-area: col2;
+  float: none;
+  display: flow-root;
+  width: 100%;
+}
+
+.grid-child.container-nav>nav.maximenuck {
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Cette colonne passera en dessous */
+.grid-child.container-search-2025 {
+  grid-area: col3;
+}
+
+@media (max-width: 987px) {
+  header.header.container-header.full-width {
+    grid-template-columns: 0.5fr 0.5fr;
+    /* Passe en 2 colonnes */
+    grid-template-areas:
+      "col1 col3"
+      "col2 col2";
+    /* La colonne 2 passe seule en dessous */
+  }
+}
+
+.search-bar .inputbox.search-query.input-medium {
+  display: none;
+}
+
+/******************************************
+ * Fige les menus principaux
+ *
+ *******************************************/
+header.header.container-header.full-width {
+  position: sticky;
+  top: 0;
+  padding: 10px 0 63px 0;
+  z-index: 1000;
+  background: white;
+  margin-bottom: 10px;
+}
+
+/*florian */
+.header {
+  position: relative;
+  height: auto;
+}
+
+
+.header::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  /* Colle exactement au bord */
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: rgba(0, 0, 0, 0.075);
+  z-index: 10;
+}
+
+.site-grid {
+  margin-top: 0;
+  padding-top: 10px;
+  /* Espace après le header */
+}
+
+/******************************************
+ * Réduit la Taille du menu langage
+ *
+ *******************************************/
+
+/*Réduit la police*/
+div.mod-languages a {
+  font-size: 12px;
+}
+
+/*Réduit le conteneur*/
+div.mod-languages .dropdown-menu {
+  --dropdown-min-width: 62px;
+}
+
+div.mod-languages ul li {
+  padding: 0 !important;
+}
+
+
+.main-top.card.aligndivdroite {
+  margin-top: 0;
+}
+
+main {
+  margin-top: 2px !important;
+}
+
+
+/****************************************************************
+  *Annuaire, affichage de la version anglaise ou française
+  *
+  *****************************************************************/
+html[lang="fr-FR"] .cbPosLine2 {
+  display: none;
+}
+
+html[lang="en-GB"] .cbPosLine1 {
+  display: none;
+}
+
+/****************************************************************
+  *Accordéon du menu formation
+  *
+  *****************************************************************/
+[data-rlta-element="container"][data-rlta-state="ready"] {
+  margin-top: 15px;
+}
+
+
+/****************************************************************
+  *Paysage et environnement met les urls de retour à droites
+  *
+  *****************************************************************/
+
+.com-content-article .com-content-article__body .align-right-url-retour {
+  text-align: right;
+}
+
+
+/*****************************************************************
+ *
+ * Article et ouvrages
+ *
+ *****************************************************************/
+
+/**************************************************************/
+/* HAL                               */
+/**************************************************************/
+.nav-collapse {
+  display: flex;
+  justify-content: space-between;
+}
+
+.itemid-907 .row-fluid {
+  padding-top: 0px;
+}
+
+.menu_publications {
+  /*position: fixed;
+    top: 220px;*/
+  /*position: relative;
+    left: -374px;
+    top: 50px;*/
+}
+
+.moduletablemenu_publications::before {
+  content: "Date : ";
+  font-size: 15px;
+  position: relative;
+  top: -7;
+}
+
+
+select.menu_publications,
+input.menu_publications[type="file"] {
+  height: 28px;
+  line-height: 18px;
+  margin-top: 17px;
+  margin-bottom: 10px;
+  font-size: 17px;
+
+  /*height: 38px;
+    line-height: 28px;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    font-size: 20px;*/
+}
+
+/* mettre tout Ã  la ligne */
+.thema-hal dd,
+.thema-hal dt {
+  display: inline;
+}
+
+/* decalage de la premier ligne */
+.thema-hal dd:nth-child(2),
+.thema-hal .NoticeRes {
+  text-indent: -30px;
+}
+
+.thema-hal dd:first-line,
+.thema-hal dt:first-line= {
+  color: blue;
+}
+
+.thema-hal dd."ValeurRes article" a {
+  dispay: none;
+}
+
+.thema-hal .NoticeRes {
+  /* haut | droit | bas | gauche */
+  margin: 10px 20px 0px 40px;
+}
+
+/* classes pour les rubriques pour certains type de classement (type de publi, annÃ©e de publi) */
+.thema-hal .Rubrique {
+  /* ouvrages scientifiques, Chapitres d'ouvrages scientifiques ,Articles dans des revues avec comitÃ© de lecture */
+  >
+  /*display: none;*/
+  border: 0;
+  color: #58529f;
+  margin-left: 0.2em;
+  margin-bottom: 0.2em;
+  font-weight: bold;
+  font-size: 1.4em;
+}
+
+.thema-hal .Rubrique {
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #333333;
+  /*	position: relative;*/
+  /*	font-size:x-large;
+          color:#446;
+          letter-spacing:2px;
+          font-weight:bold;
+          background:#CCC;
+          text-align:left;
+          border: solid 1px #558;
+          padding: 3px 0px 2px 10px;
+          margin-top: 5px;
+          margin-bottom: 12px;*/
+}
+
+/* enleve accès au bibtex et RÃ¨f biblio */
+
+/* toute la notice */
+.thema-hal .NoticeRes {
+  text-align: justify;
+  font-size: 13.3px;
+  ;
+}
+
+.thema-hal .ChampRes {
+  display: none;
+  text-align: justify;
+}
+
+/* enleve le lien Bib */
+.thema-hal img[title="BibTex"] {
+  display: none;
+}
+
+.thema-hal .ValeurRes {
+  margin-left: 25%;
+  margin-bottom: 0em;
+  margin-top: 0em;
+  padding: 0em;
+  text-align: justify;
+  /*font-size: 0.9em;
+    font-size: 1em;*/
+}
+
+/* enleve pdf et Bib*/
+.thema-hal .ValeurRes a img {
+  display: none;
+}
+
+.thema-hal .ref_biblio_hal a {
+  text-decoration: none;
+}
+
+.thema-hal .ValeurRes a:hover {
+  text-decoration: none;
+  color: #2AA34B !important;
+}
+
+.thema-hal .ValeurRes a,
+.thema-hal .ValeurRes a:focus {
+  text-decoration: none;
+  color: black !important;
+}
+
+.thema-hal dd.article a {
+  /* efface les doi */
+  display: none;
+}
+
+/*rajoute du texte Ã  la fin */
+.thema-hal .Auteurs:after,
+.Titre:after,
+.thema-hal .Detail:after {
+  content: ".";
+}
+
+/* enleve un lien */
+.thema-hal .Fichier_joint {
+  /* efface les icones */
+  display: none;
+}
+
+/* Couleur du text en gris */
+.thema-hal .ValeurRes {
+  color: :#565656 !important;
+  margin-left: 0em;
+}
+
+dl.NoticeRes {
+  margin-bottom: 1em !important;
+}
+
+.thema-hal dl.NoticeRes,
+.thema-hal dd.ValeurRes {
+  line-height: 15px;
+  font-size: 14.5px;
+}
+
+/**************************************************************
+  *
+  * Version PC
+  *
+  ***************************************************************/
+@media (min-width: 988px) {
+
+
+  .cbCanvasLayoutBottom {
+    /**background-color: #f8f9fa !important;  **/
+    background-color: #f8f9fa !important;
+  }
+
+  .cb_template .bg-white {
+    background-color: #f8f9fa !important;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .no-overflow {
+    background-color: #f8f9fa !important;
+  }
+
+  .col-sm-3 {
+    padding-top: 10px;
+    position: relative;
+    top: 60px;
+
+  }
+
+  #cbtf_25 {
+    line-height: 1.5;
+    font-size: 14px;
+    font-size: 1rem;
+  }
+
+
+  .order-last {
+    text-align: right;
+    width: 100%;
+    margin-right: 20px !important;
+  }
+
+  .cb_template h1 {
+    font-size: 30px !important;
+    font-weight: normal;
+  }
+
+  .img-thumbnail {
+    border: none;
+  }
+
+  #cb_tabid_25 {
+    border-top: 3px solid #2AA34B !important;
+    /*width: 155%;*/
+    width: 100%;
+  }
+
+  .cb_field .gap-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cbPosCanvasInfo {
+    max-width: 70% !important;
+    margin: 0 auto;
+  }
+
+  .cbPosLine label {
+    font-weight: bold;
+    font-size: 22px !important;
+  }
+
+  .cbPosLine h4 {
+    font-size: 16px !important;
+  }
+
+  .cbPosLine ul li {
+    margin-left: 30px !important;
+  }
+}
+
+
+.mfp_default_item div {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.mfp_date {
+  margin-top: auto;
+  text-align: right;
+}
+
+.mfp_default_title a {
+  text-decoration: none !important;
+}
+
+.mfp_default_title a:hover {
+  text-decoration: underline !important;
+}
+
+
+/***************************************************/
+/* Tableau projet                   */
+/***************************************************/
+
+/* Styles pour les flèches */
+tr.projet_expand {
+  position: relative;
+}
+
+tr.projet_expand h4,
+tr.projet_expand h5 {
+  padding-right: 25px;
+}
+
+tr.projet_expand.down h4::after,
+tr.projet_expand.down h5::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 8px solid #2aa34b;
+  border-right: 8px solid transparent;
+  border-left: 8px solid transparent;
+}
+
+tr.projet_expand.right h4::after,
+tr.projet_expand.right h5::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 8px solid #2aa34b;
+}
+
+/* Animation fluide */
+.thema_projet_detail,
+td.projet_desc {
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* Pour les projets */
+.thema_projet_titre.active {
+  font-weight: bold;
+  color: #2aa34b;
+}
+
+.class_projet_tableau table {
+  border-top: 1px solid #ddd;
+  min-width: 3em !important;
+  /*border-collapse: separate;
+	border-spacing: 15px 15px;*/
+}
+
+.class_projet_tableau thead tr th {
+  font-weight: bold;
+}
+
+.class_projet_tableau tbody td {
+  border-top: 1px solid #ddd;
+  padding-left: 15px;
+}
+
+@media screen and (max-width: 454px) {
+  .class_projet_tableau tbody td {
+    border-top: 1px solid #ddd;
+    padding-inline: 0px !important;
+  }
+}
+
+.class_projet_tableau p {
+  margin: 10px;
+}
+
+.class_projet_tableau tbody tr:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+.class_projet_tableau tbody tr:nth-child(even) {
+  background-color: #FFFFFF;
+}
+
+.class_projet_tableau__actuel thead tr td {
+  border-top: 1px solid #ddd;
+  font-weight: bold;
+  background-color: #f9f9f9;
+  padding-left: 15px;
+}
+
+.class_projet_tableau__actuel td {
+  border-top: 1px solid #ddd;
+  padding-left: 15px;
+}
+
+.class_projet_tableau__actuel h3 {
+  color: #2aa34b;
+}
+
+
+tr.projet_expand h4:hover {
+  cursor: pointer;
+}
+
+tr.projet_expand h5:hover {
+  cursor: pointer;
+}
+
+td.projet_desc {
+  display: none;
+  border: none;
+  padding-bottom: 10px;
+  padding-left: 30px;
+  text-align: justify;
+}
+
+/* Positionnement plus stable des flèches */
+tr.projet_expand h4,
+tr.projet_expand h5 {
+  position: relative;
+  padding-right: 25px !important;
+  /* Espace pour la flèche */
+}
+
+tr.projet_expand h4:after,
+tr.projet_expand h5:after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: all 0.2s ease;
+}
+
+/* Flèche vers le bas */
+tr.projet_expand.down h4:after,
+tr.projet_expand.down h5:after {
+  transform: translateY(-50%);
+  border-top: 8px solid #2aa34b;
+  border-right: 8px solid transparent;
+  border-bottom: none;
+  border-left: 8px solid transparent;
+}
+
+/* Flèche vers la droite */
+tr.projet_expand.right h4:after,
+tr.projet_expand.right h5:after {
+  transform: translateY(-50%);
+  border-top: 8px solid transparent;
+  border-right: none;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid #2aa34b;
+}
+
+.down h4:after {
+  content: '';
+  display: inline;
+  position: absolute;
+  margin-top: 8px;
+  margin-left: 10px;
+  border-top: 8px solid #2aa34b;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid transparent;
+}
+
+.down h5:after {
+  content: '';
+  display: inline;
+  position: absolute;
+  margin-top: 8px;
+  margin-left: 10px;
+  border-top: 8px solid #2aa34b;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid transparent;
+}
+
+.right h4:after {
+  content: '';
+  display: inline;
+  position: absolute;
+  margin-top: 2px;
+  margin-left: 10px;
+  border-top: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid #2aa34b;
+}
+
+.right h5:after {
+  content: '';
+  display: inline;
+  position: absolute;
+  margin-top: 2px;
+  margin-left: 10px;
+  border-top: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid #2aa34b;
+}
+
+@media (max-width:430px) {
+
+  tr.projet_expand.right td,
+  table.class_projet_tableau__actuel thead td,
+  table.class_projet_tableau__actuel thead tr td h4,
+  table.class_projet_tableau thead td,
+  table.class_projet_tableau thead tr td h4,
+  tr.projet_expand.right h5,
+  tr.projet_expand.right h3 {
+    padding: 0 !important;
+    margin: 0 -20 0 0
+  }
+
+  tr.projet_expand.right td {
+    font-size: 70%;
+    margin: -20px !important;
+  }
+
+  table.class_projet_tableau__actuel thead tr td h4,
+  table.class_projet_tableau thead tr td h4 {
+    font-size: 90% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  table.class_projet_tableau__actuel thead tr td {
+    padding-left: 0 !important;
+    width: 10em !important;
+  }
+
+  tr.projet_expand.right h3,
+  .class_projet_tableau tbody tr td h3 {
+    font-size: 105% !important;
+    width: 89% !important;
+    white-space: nowrap !important;
+  }
+
+  .accordion-inner .content {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: auto;
+  }
+
+  .accordion-inner {
+    max-width: 100% !important;
+    padding: 2 !important;
+    margin: auto;
+  }
+
+  a.accordion-toggle {
+    font-size: 90% !important;
+  }
+}
+
+
+/***************************************************/
+/* Page Projets  V2 sans tableau          */
+/***************************************************/
+
+/* Correction globale pour le tableau */
+.class_projet_tableau__actuel {
+  /*florian colle mieux les choses border-collapse: separate;*/
+  border-spacing: 0 15px;
+  /* Espacement vertical entre les lignes */
+}
+
+/* Style des lignes principales */
+.class_projet_tableau__actuel tr.projet_expand {
+  /*background-color: #f9f9f9;*/
+  transition: all 0.3s ease;
+}
+
+/* Cellules standards */
+.class_projet_tableau__actuel tbody td {
+  padding: 15px;
+  /*florian alignement titre date vertical-align: top;*/
+  border-top: 1px solid #ddd;
+}
+
+/* Cellule de description (masquée par défaut) */
+.class_projet_tableau__actuel td.projet_desc {
+  padding: 20px 30px !important;
+  background-color: #f5f5f5;
+  border-top: none;
+}
+
+/* Alignement spécifique pour la colonne "Porteur scientifique" */
+.class_projet_tableau__actuel tbody td:nth-child(4) {
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* Style pour les mentions d'axes (TAM/Paysage) */
+.class_projet_tableau__actuel tbody td:nth-child(4) p {
+  margin: 8px 0 0 0;
+  font-style: italic;
+  color: #666;
+}
+
+/* Amélioration du hover */
+.class_projet_tableau__actuel tr.projet_expand:hover {
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+/* Flèches d'expansion */
+.down h4:after,
+.down h5:after,
+.right h4:after,
+.right h5:after {
+  margin-top: 10px;
+}
+
+élément {
+  text-align: justify;
+
+  display: table-cell;
+
+}
+
+@media (min-width: 980px) {
+
+  /* Version ultra-spécifique qui surpassera tout */
+  body main .class_projet_tableau__actuel tbody tr td.projet_desc {
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+    padding: 8px 20px !important;
+    text-align: justify !important;
+  }
+}
+
+/* ==================================================================
+   CARTES CONTACTS (ANNUAIRE)
+   ================================================================== */
+
+table.category thead {
+  display: none !important;
+}
+
+table.category,
+table.category tbody {
+  display: block;
+  border: none !important;
+  width: 100%;
+  background-color: transparent !important;
+}
+
+/* La carte globale */
+table.category tbody tr {
+  display: block !important;
+  position: relative;
+  background-color: #f5f5f5 !important;
+  background-image: none !important;
+  border: 1px solid #ddd !important;
+  border-radius: 6px;
+  border-left: 5px solid #2aa34b !important;
+  padding: 15px 70px 15px 160px !important;
+
+  width: 75% !important;
+  /* Réduit la taille de la carte */
+  margin-bottom: 15px !important;
+
+  min-height: 160px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* L'image */
+table.category tr th.list-title img {
+  position: absolute;
+  left: 15px;
+  top: 15px;
+  width: 127px !important;
+  height: 127px !important;
+  object-fit: cover;
+  border-radius: 4px;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid #ccc !important;
+  background-color: #fff !important;
+}
+
+/* On force l'annulation de l'ombre interne de Bootstrap */
+table.category tbody tr th,
+table.category tbody tr td {
+  display: block;
+  border: none !important;
+  padding: 0 !important;
+  text-align: left;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* Le texte (Répartition verticale avec Flexbox) */
+table.category tr th.list-title {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  /* Pousse les éléments aux extrémités */
+  min-height: 127px;
+  /* Aligné sur la taille de ton image */
+  padding-top: 2px !important;
+  padding-bottom: 2px !important;
+  margin-bottom: 5px !important;
+}
+
+table.category tr th.list-title a {
+  display: block;
+  line-height: 1.2;
+  font-size: 18px;
+  font-weight: bold;
+  color: #2aa34b !important;
+  text-decoration: none;
+}
+
+/* Flexbox avec espace constant pour tout le monde */
+.contact-fields-custom {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-start;
+  /* Tout le monde part du haut */
+  gap: 14px;
+  /* ESPACE FIXE ET IDENTIQUE POUR 2 OU 3 LIGNES */
+  flex-grow: 1;
+  margin-top: 8px !important;
+}
+
+/* On nettoie les marges de Joomla et on annule le tour de magie précédent */
+.contact-fields-custom>div {
+  margin: 0 !important;
+}
+
+/* ==================================================================
+   GESTION DES CHAMPS PERSONNALISÉS (EMPILÉS + LIGNE PARTAGÉE)
+   ================================================================== */
+
+/* 1. Le conteneur parent */
+table.category tr td ul.fields-container {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* 2. Par défaut, tous les champs s'empilent et sont en texte normal */
+table.category tr td ul.fields-container li {
+  display: block !important;
+  font-size: 15px;
+  color: #333;
+  font-weight: normal !important;
+  list-style: none !important;
+  margin-bottom: 2px;
+}
+
+/* 3. On met en gras UNIQUEMENT la fonction (et on lui donne sa marge) */
+table.category tr td ul.fields-container li.fonction,
+table.category tr td ul.fields-container li.fonction-fr,
+table.category tr td ul.fields-container li.fonction span.field-value,
+table.category tr td ul.fields-container li.fonction-fr span.field-value {
+  font-weight: bold !important;
+  display: block !important;
+  margin-bottom: 6px;
+}
+
+/* 4. Statut, Affiliation (UMLP) et Ville fusionnent sur la même ligne */
+table.category tr td ul.fields-container li.statut,
+table.category tr td ul.fields-container li.affiliation,
+table.category tr td ul.fields-container li.sitegeographique {
+  display: inline !important;
+}
+
+/* SÉCURITÉ : On force aussi les 'span' à l'intérieur à rester en ligne ! */
+table.category tr td ul.fields-container li.statut span.field-value,
+table.category tr td ul.fields-container li.affiliation span.field-value,
+table.category tr td ul.fields-container li.sitegeographique span.field-value {
+  display: inline !important;
+  font-weight: normal !important;
+}
+
+/* 5. Ajout automatique du tiret après Statut */
+table.category tr td ul.fields-container li.statut::after {
+  content: " - ";
+  white-space: pre;
+}
+
+/* 6. Ajout automatique d'un espace après Affiliation */
+table.category tr td ul.fields-container li.affiliation::after {
+  content: " ";
+  white-space: pre;
+}
+
+/* 7. Les éléments suivants (Territoires...) sont forcés de retourner à la ligne */
+table.category tr td ul.fields-container li.sitegeographique~li {
+  display: block !important;
+  margin-top: 6px;
+}
+
+/* Le bouton */
+table.category tr td joomla-hidden-mail {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(to bottom, #ffffff, #e6e6e6) !important;
+  border: 1px solid #bbb !important;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+  /* Ombre sous le bouton */
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+table.category tr td joomla-hidden-mail a {
+  font-size: 0 !important;
+  color: transparent !important;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: transparent !important;
+}
+
+table.category tr td joomla-hidden-mail a::before {
+  content: "\f0e0";
+  font-family: "Font Awesome 6 Free", "Font Awesome 5 Free", sans-serif;
+  font-weight: 400;
+  font-size: 18px !important;
+  color: #555 !important;
+}
+
+table.category tr td joomla-hidden-mail:hover {
+  background: linear-gradient(to bottom, #f0f0f0, #d4d4d4) !important;
+  cursor: pointer;
+}
+
+/* ==================================================================
+   PAGE PROFIL DU CONTACT (VUE DÉTAILLÉE) - ALIGNEMENT MATHÉMATIQUE
+   ================================================================== */
+
+/* 1. Le conteneur principal */
+.com-contact.contact {
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 0 260px 0 30px !important;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+
+  /* Hauteur fixe pour forcer le centrage */
+  height: 280px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  box-sizing: border-box;
+}
+
+/* 2. La Photo (Centrée verticalement en absolu à 50% exact de 280px) */
+.com-contact.contact .com-contact__thumbnail {
+  position: absolute !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  right: 30px !important;
+  margin: 0 !important;
+  border: none !important;
+  z-index: 10;
+}
+
+.com-contact.contact .com-contact__thumbnail img {
+  width: 210px !important;
+  height: auto !important;
+  border: 1px solid #ccc;
+  padding: 4px;
+  background-color: #fff;
+  display: block;
+}
+
+/* 3. Le Titre (Moitié supérieure exacte = 140px) */
+.com-contact.contact .page-header {
+  height: 50% !important;
+  /* Prend exactement 140px */
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  /* Pousse le texte H1 en bas, contre la ligne des 50% */
+  align-items: flex-start;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  box-sizing: border-box;
+}
+
+.com-contact.contact .page-header h1 {
+  display: inline-block !important;
+  /* Force la ligne à faire la taille EXACTE du texte */
+  font-size: 30px !important;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0 !important;
+  padding: 0 0 6px 0 !important;
+  /* Espace entre le texte et la ligne verte */
+  border-bottom: 3px solid #2aa34b !important;
+}
+
+.com-contact.contact .page-header h1::after {
+  display: none !important;
+}
+
+/* 4. L'espace SOUS la ligne verte */
+.com-contact.contact .page-header+ul,
+.com-contact.contact .page-header+div {
+  margin-top: 15px !important;
+  /* Décale les infos pour respirer sous la ligne */
+}
+
+/* 5. Les champs personnalisés (Statut) */
+.com-contact.contact ul.fields-container {
+  margin-bottom: 2px !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+.com-contact.contact ul.fields-container li {
+  display: none !important;
+}
+
+.com-contact.contact ul.fields-container li.statut {
+  display: block !important;
+  list-style: none !important;
+  font-size: 16px !important;
+  color: #333 !important;
+  margin-bottom: 2px !important;
+  font-weight: normal !important;
+}
+
+/* 6. Nettoyage de l'e-mail et du téléphone */
+.com-contact.contact .com-contact__info dl {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.com-contact.contact .com-contact__info dt {
+  display: none !important;
+}
+
+.com-contact.contact .com-contact__info dd {
+  margin: 0 0 2px 0 !important;
+  padding: 0 !important;
+  font-size: 16px !important;
+  color: #333 !important;
+}
+
+.com-contact.contact .com-contact__info dd a {
+  font-size: 16px !important;
+  color: #333 !important;
+  text-decoration: none !important;
+}
+
+.com-contact.contact .com-contact__info dd a:hover {
+  color: #2aa34b !important;
+  text-decoration: underline !important;
+}
+
+/* 1. Mettre TOUS les labels (noms des champs) en gras */
+#adminForm .control-label label {
+  font-weight: bold !important;
+}
+
+/* 2. Forcer l'alignement horizontal (Titre à gauche, Éditeur à droite) sur ordinateur */
+@media (min-width: 768px) {
+  #adminForm .control-group {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-start !important;
+    margin-bottom: 2rem !important;
+    /* Espace entre chaque champ/éditeur */
+  }
+
+  /* Le bloc contenant le titre (ex: "Présentation") */
+  #adminForm .control-group .control-label {
+    flex: 0 0 200px !important;
+    /* Largeur de la colonne de gauche (ajustez à 250px si les titres sont longs) */
+    margin-right: 20px !important;
+    margin-bottom: 0 !important;
+    padding-top: 10px !important;
+    /* Aligne le texte avec le haut de l'éditeur */
+  }
+
+  /* Le bloc contenant l'éditeur */
+  #adminForm .control-group .controls {
+    flex: 1 1 auto !important;
+    /* L'éditeur prend tout l'espace restant */
+    min-width: 0 !important;
+    /* Règle vitale pour empêcher l'éditeur de déborder */
+    width: 100% !important;
+  }
+}
+
+#adminForm label {
+  font-weight: bold !important;
+}
+
+/* Bouton HAL Personnalisé */
+
+/* État normal du bouton */
+.btn-hal-custom {
+  background-color: #f8f9fa !important;
+  color: #2aa34b !important;
+  border: 1px solid #ced4da !important;
+  padding: 10px 20px !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* État au passage de la souris (hover) */
+.btn-hal-custom:hover,
+.btn-hal-custom:focus {
+  background-color: #e2e6ea !important;
+  /* Un gris un peu plus sombre */
+  color: #1e7e34 !important;
+  /* Un vert légèrement plus foncé pour le contraste */
+  border-color: #dae0e5 !important;
+}
+
+/* Cacher le sélecteur de langue sur les pages d'édition du Front-end */
+body.layout-edit .mod-languages,
+body.view-form .mod-languages {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+
+  /* Sécurité globale : empêche la page de dépasser l'écran */
+  html,
+  body {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
+  /* Annuaire (Liste) : On annule les paddings géants et on réaligne */
+  table.category tbody tr {
+    padding: 15px 15px 50px 15px !important;
+    /* Laisse de la place en bas pour le bouton mail */
+  }
+
+  table.category tr th.list-title img {
+    position: relative !important;
+    left: 0 !important;
+    top: 0 !important;
+    margin-bottom: 10px !important;
+    display: block;
+  }
+
+  /* Fiche Contact : On annule les 50% et la hauteur fixe sur mobile */
+  .com-contact.contact {
+    padding: 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: auto !important;
+    /* Annule la hauteur de 280px */
+  }
+
+  .com-contact.contact .page-header {
+    height: auto !important;
+    /* Annule la séparation à 50% */
+    padding: 0 !important;
+  }
+
+  .com-contact.contact .page-header h1 {
+    width: 100%;
+    /* Le titre peut reprendre toute la place */
+  }
+
+  /* Fiche Contact : On remet la photo en haut */
+  .com-contact.contact .com-contact__thumbnail {
+    position: relative !important;
+    top: 0 !important;
+    right: 0 !important;
+    transform: none !important;
+    /* Annule le centrage absolu */
+    margin-bottom: 20px !important;
+    order: -1;
+    align-self: center;
+  }
+
+  /* On empêche les adresses emails très longues de casser l'écran */
+  .com-contact__info dd a,
+  .user-email {
+    word-wrap: break-word;
+    word-break: break-all;
+  }
+}
+
+/* 
+   CORRECTION LOGO LINKEDIN MOBILE (FOOTER)
+    */
+@media (max-width: 738px) {
+
+  /* On annule le 180% de largeur qui casse la grille */
+  .piedPage3 .mod-custom .flex-container {
+    width: 100% !important;
+    align-items: center !important;
+  }
+
+  /* On annule la position absolue à 170px et on replace proprement */
+  .piedPage3Accueil .mod-custom .flex-container img {
+    position: static !important;
+    left: auto !important;
+    margin-left: 10px !important;
+  }
+
+  /* On s'assure que le conteneur gère bien l'espace */
+  .piedPage3Accueil .mod-custom .flex-container,
+  .piedPage3 .mod-custom .flex-container {
+    display: flex !important;
+    justify-content: flex-start !important;
+    /* Aligne le texte et le logo à gauche */
+    gap: 15px;
+    /* Espace propre entre le texte et le logo */
+  }
+}
+
+/* 
+   ESPACE ENTRE LE TEXTE ET LE BOUTON MAIL (CARTES ANNUAIRE)
+    */
+@media (max-width: 768px) {
+
+  /* On force le nom et le texte à s'arrêter 60 pixels avant le bord droit */
+  table.category tr th.list-title,
+  table.category tr td ul.fields-container {
+    padding-right: 60px !important;
+  }
+}
+
+/* 
+   CORRECTION LOGO LINKEDIN MOBILE (FOOTER)
+    */
+@media (max-width: 738px) {
+
+  /* On annule la largeur qui casse la grille */
+  .piedPage3 .mod-custom .flex-container {
+    width: 100% !important;
+  }
+
+  /* On annule la position absolue à 170px et on replace proprement */
+  .piedPage3Accueil .mod-custom .flex-container img {
+    position: static !important;
+    left: auto !important;
+    margin-left: 0 !important;
+  }
+
+  /* On empêche formellement le logo de se faire écraser (40px minimum) */
+  .piedPage3Accueil .mod-custom .flex-container img,
+  .piedPage3 .mod-custom .flex-container img {
+    flex-shrink: 0 !important;
+    min-width: 40px !important;
+    height: auto !important;
+  }
+
+  /* 4On gère la disposition : si l'écran est trop petit, ça passe à la ligne auto ! */
+  .piedPage3Accueil .mod-custom .flex-container,
+  .piedPage3 .mod-custom .flex-container {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 15px;
+  }
+}
+
+/* Rend le texte de la page active en blanc */
+.pagination .page-item.active .page-link,
+.pagination .active>span,
+.pagination .active>a {
+  color: #ffffff !important;
+}
+
+/* Permet aux boutons de pagination de passer à la ligne sans déborder */
+.pagination {
+  flex-wrap: wrap !important;
+  row-gap: 5px;
+}
+
+/* S'assure que le conteneur principal gère bien l'espace sur grand écran */
+.pagination-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Comportement sur mobile (écrans de moins de 768px) */
+@media (max-width: 768px) {
+
+  /* Centre la zone de pagination */
+  .pagination-wrapper {
+    justify-content: center;
+  }
+
+  /* Centre les boutons de pagination */
+  .pagination-wrapper .pagination {
+    justify-content: center;
+    margin-bottom: 0;
+  }
+
+  /* Fait disparaître complètement le texte "Page X sur 8" */
+  .pagination-wrapper .counter,
+  .counter {
+    display: none !important;
+  }
+}
+
+/* Force l'annulation du gras par défaut des balises th dans la liste */
+th.list-title {
+  font-weight: 400 !important;
+}
+
+/* S'assure que tes sous-titres (ex: Enseignant-chercheur) restent bien en gras */
+th.list-title .fw-bold {
+  font-weight: 700 !important;
+}
+
+/* AJUSTEMENT DE L'ESPACE EN BAS DES CARTES */
+
+/* On retire la marge sous le bloc de texte */
+table.category tr th.list-title {
+  margin-bottom: 0 !important;
+}
+
+/* On écrase la hauteur de la zone invisible (qui contient le bouton mail absolu) */
+table.category tbody tr td {
+  height: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* On ajuste la hauteur minimum de la carte au pixel près 
+   (15px padding haut + 127px image + 15px padding bas = 157px) */
+table.category tbody tr {
+  min-height: 157px !important;
+}
+
+/* Rétablir le gras pour les fiches de contact (et le site en général) */
+strong,
+b {
+  font-weight: 700;
+  /* ou "bold" */
+}

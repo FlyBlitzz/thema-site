@@ -1,0 +1,617 @@
+/*FOR NAV BAR*/
+.mo_ldap_nav-tab-wrapper {
+	overflow: hidden;	
+}
+.mo_ldap_nav-tab, .mo_ldap_nav-tab  a {
+	float: left;
+	color: #f2f2f2;
+	text-align: center;
+	padding: 15px 9px;
+	text-decoration: none;
+	font-size: 15px;
+	border: 0.01px solid #000000;
+	background-color: #001b4c;
+	text-wrap: nowrap;
+}
+.mo_ldap_nav-tab:hover, .mo_ldap_nav-tab:hover ,.mo_nav_tab_active{
+	background-color: #ffffff;
+	color:#000000;
+	border: 1px solid #000000;
+}
+
+.mo_ldap_heading{
+	font-size:20px;
+	color:var(--body-color);
+}
+.mo_ldap_heading::after{
+	height:4px;
+	display:block;
+	background-color:var(--body-color);
+	content:" ";
+	width:325px;
+	margin-top:11px
+}
+.mo_ldap_sub_heading{
+	font-size:20px
+}
+.mo_ldap_sub_heading::after{
+	height:2px;
+	display:block;
+	background-color:var(--body-color);
+	content:" ";
+	width:300px;
+	margin-top:11px
+}
+.mo_ldap_details_tag{
+	padding:5px;
+	border:none!important;
+	color:var(--body-color);
+	border:1px solid var(--body-color) !important;
+}
+.mo_ldap_summary_tag{
+	color:var(--body-color)!important;
+	padding:5px;
+	font-size:16px; 
+	font-weight:bold;
+}
+.mo_ldap_possible_search_bases{
+	border:1px solid var(--body-color);
+	border-radius: 3px;
+	padding:2%;
+	color:var(--body-color);
+}
+.mo_ldap_possible_search_bases:hover i {
+    transform: scale(1.1);
+}
+.mo_ldap_possible_search_bases .searchbase-text {
+    transition: color 0.3s;
+}
+@media (max-width: 1011px) {
+    .mo_ldap_possible_search_bases .searchbase-text {
+        display: none;
+    }
+}
+
+.mo_ldap_no_cursor{
+	cursor: not-allowed;
+}
+.mo_ldap_blue_buttons{
+	background-color:var(--template-bg-dark);
+	color: #fff;
+	border:1px solid var(--body-color);
+}
+.mo_ldap_blue_buttons:hover{
+	background-color: #001b4c;
+	color: #fff;
+}
+.mo_ldap_tab_theme{
+	color:var(--body-color);
+	border:1px solid var(--body-color);
+}
+/* for license page */
+.mo_ldap_works-step div{
+    color:var(--body-color);
+	border: 2px solid var(--body-color);
+	border-radius: 50%;
+	width: 30px;
+    height: 30px;
+	text-align: center;
+	padding: 8px;
+	float: left;
+	font-size: 15px;
+	margin-right: 25px;
+	margin-bottom: 27px;
+}
+.mo_ldap_works-step p{
+    font-size:15px;
+	text-align: left;
+	font-family:Inter,sans-serif;
+}
+#mo_ldap_ot_tourconfig{
+    float: right;
+}
+#mo_ldap_export_configuration{
+	float:right;margin-right: 10px;
+}
+.mo_ldap_highlight{
+    color: red;
+}
+.mo_ldap_cursor-type{
+	cursor: pointer;
+}
+#mo_ldap_ot_tourattr{
+	float: right;  
+	margin-right: 10px;
+}
+.mo_ldap_hide_contend{
+	display: none;	
+}
+
+.mo_ldap_logo{
+    height:50px !important;
+	width:50px !important; 
+	background-image: url("../images/miniorange_i.ico");
+	line-height: 50px !important;
+	vertical-align: middle;
+}
+
+html * {-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale;}
+h1 {margin: .67em 0;font-size: 2em;}
+ul {list-style: none;padding: 0;margin: 0;}	
+li {list-style: none;padding: 0;margin: 0;}
+
+/* FOR SLIDER*/
+.mo_ldap_dir_search_switch{position:relative;display:inline-block;width:56px;height:26px}
+.mo_ldap_dir_search_switch input{opacity:0;width:0;height:0}
+.mo_ldap_dir_search_slider{position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background-color:var(--body-bg);border:1px solid var(--body-color);-webkit-transition:.4s;transition:.4s}
+.mo_ldap_dir_search_slider:before{position:absolute;content:"";height:20px;width:21px;left:4px;bottom:3px;background-color:var(--body-color);-webkit-transition:.4s;transition:.4s}
+
+input:checked+.mo_ldap_dir_search_slider{background-color:var(--body-color);color:var(--body-color);border: 1px solid var(--body-bg);}
+input:focus+.mo_ldap_dir_search_slider{box-shadow:0 0 1px var(--template-bg-dark);}
+input:checked+.mo_ldap_dir_search_slider:before{-webkit-transform:translateX(26px);-ms-transform:translateX(26px);transform:translateX(26px);background-color:var(--body-bg);}
+
+.mo_ldap_dir_search_slider.round{border-radius:34px}
+.mo_ldap_dir_search_slider.round:before{border-radius:50%}
+.mo_ldap_premium_features{font-size:14px;}
+
+/* FAQ */
+.mo_ldap_faq_page {
+	margin : 0;font-size: 15px;cursor: pointer;border: none;outline: none;
+    transition: 0.4s;padding: 0.5em;line-height: 34px;letter-spacing: 0.2px;font-family:Inter,sans-serif;
+}
+.mo_ldap_faq_page:hover {
+	background-color: #ffffff;
+    color: #000000;
+}
+.mo_ldap_faq_page.mo_ldap_active {
+    color: #000000;
+}
+.mo_ldap_faq_body {
+    font-size: 14px;line-height: 1.5;padding: 2em 2em 0em 2em;display: none;overflow: hidden;
+}
+.mo_ldap_faq_page:hover {
+    background-color: #F2F2F2;
+}
+.mo_ldap_faq_page.mo_ldap_active {
+    background-color: #F2F2F2;
+}
+.mo_ldap_faq_page:after {
+    content: '\02795';font-size: 15px;color: #777; float: right;margin-left: 5px;
+}
+.mo_ldap_faq_page.mo_ldap_active:after {
+    content: "\2796";
+}
+.mo_ldap_hr_line{
+	display:block;content:" ";border: 1px solid var(--body-color);margin-top:11px
+}
+
+.mo_ldap_description{font-size:14px}
+.mo_ldap_feature_snippet{margin:0;gap:1rem;padding-top:.25rem;padding-bottom:.25rem}
+
+/*PRICING TAB*/
+.mo_ldap_pricing_card{border-right:1px solid;display:flex;flex-direction:column;--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity));padding:1.5rem;color:var(--body-color)}
+.mo_ldap_pricing_card:hover {
+    background-color: rgba(203, 213, 225, 0.3); /* Light hover effect */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+.mo_ldap_pricing_card.premium{--tw-bg-opacity:1;background-color:#263C59;--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity))}
+.mo_ldap_pricing_snippet_grid{--tw-bg-opacity:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));}
+.mo-button{
+	height:40px;align-items:center;justify-content:center;padding-left:1.5rem;padding-right:1.5rem;font-size:14px;font-weight:550;
+	width:100%;gap:.75rem;border-radius:.375rem;border-style:none;cursor:pointer;display:flex;text-align:center;text-decoration-line:none}
+.mo-button.premium{color:black;background-color: white;}
+.mo-button.primary,.text-white{color:rgb(255 255 255 / var(--tw-text-opacity));--tw-text-opacity:1}.grow{flex-grow:1}
+.mo-button.primary{--tw-bg-opacity:1;background-color:#263C59}.mo-button.primary:hover, .mo-button.premium:hover{--tw-bg-opacity:1;background-color:#3b5f90;color:white}
+.mo_ldap_pricing_page h1{font-size:1.5rem;font-weight:600;line-height:1.75rem}
+.mo_ldap_pricing_page h5{font-size:1.15rem;font-weight:500;line-height:1.75rem}
+.mo_ldap_pricing_card.premium h5{color:#ffffff}
+.mo-button:hover{text-decoration-line:none}
+.mo-button:disabled{--tw-bg-opacity:0.5;background-color:rgb(199 210 254 / var(--tw-bg-opacity))}
+@media (min-width:640px){.mo-button{width:auto}}
+
+/*DEFAULT JOOMLA CSS */
+.subhead{min-height: 2px !important;}
+/*STICKY SUPPORT*/
+.mo_sticky_support {width: 60px;height: 60px;background: linear-gradient(to bottom right, #0f151d, #0f151d);border-radius: 30px;position: relative;text-decoration:none;}
+.mo_contact-us-container{position:fixed;right:2rem;bottom:2.5rem}
+.gap-mo-4{gap:1rem}
+.flex{display:flex}
+.mo_contact_us_box{
+	position:relative;display:flex;height:60px;flex:1 1 0%;align-items:center;background-image:linear-gradient(to right,var(--tw-gradient-stops));
+	--tw-gradient-from:#0f151d;--tw-gradient-to:rgb(37 99 235 / 0);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to);--tw-gradient-to:#0f151d;
+	padding-left:1rem;padding-right:1rem
+}
+
+/*ADD-ONS*/
+/* @media screen and (max-width:1420px) {
+    .vaddons {display: none;}
+} */
+.mo_addon_tab {
+    justify-content: flex-start;
+	margin-bottom: 3em;
+	height: 350px;
+	overflow-y: scroll;
+}
+
+.mo_addon_tab::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px var(--body-color);
+	border-radius: 10px;
+}
+.mo_addon_tab::-webkit-scrollbar {
+    width: 7px;
+}
+
+.mo_addon_tab::-webkit-scrollbar-thumb {
+    border-radius: 10px; 
+}
+
+.addon_tab-box {
+    height: 250px; 
+	justify-content: center;	
+}
+
+.mo_addon_tab_btn {
+	font-family: "Poppins", sans-serif;
+    font-size: 1.1em; 
+	font-weight: 400;
+	border: 1px solid #FFFFFF; 
+	border-radius: 0;
+	text-align: left;
+	transition: all 0.3s;
+	width:-webkit-fill-available; 
+	background-color:#001b4c;
+   	color:#fff;
+}
+
+.mo_addon_tab_btn.active {
+   width: -webkit-fill-available;
+   background-color: #FFFFFF;
+   color: #000000;
+}
+
+.mo_addon_tab_btn:hover{
+	background-color: #FFFFFF;
+	color: #000000;
+}
+.addon_tab_content {
+    line-height: 1.5;
+	height: 100%;
+}
+.addon_tab_content h4 {
+    font-size: 1.7em;
+	margin-bottom: 0.5em;
+	color:var(--body-color);
+}
+.addon_tab_content p {
+    margin-bottom: 1em;
+	color:var(--body-color);
+}
+
+/* FOR COMPATIBILITY */
+.mo_ldap_first_tab{
+	border-left:0.01px solid var(--body-color);
+}
+
+.mo_ldap_user_details{
+    border-left:1px solid var(--body-color);
+	max-height:1164px;
+	overflow-y: scroll;
+}
+
+.mo_ldap_user_details_styles{
+	word-wrap: break-word;
+	padding: 10px;
+	border: 1px solid var(--body-color); 
+}
+
+.mo_ldap_red_button {
+	color: #fff;
+	background-color: #bd362f !important;
+	border-color: var(--body-color);
+}
+  
+.mo_ldap_red_button:hover,
+.mo_ldap_red_button:disabled {
+	color: #fff;
+	background-color: #802420;
+	border-color: #bd362f;
+    cursor: not-allowed;
+}
+
+/* new css */ 
+.mo_ldap_blue_buttons:disabled{
+	color: #ffffff;
+	background-color: #001b4c;
+    cursor: not-allowed;
+}
+
+.mo_ldap_heading_btn{
+	float:right;
+	margin-right:10px;
+	font-weight:500;
+	border-radius:18px;
+	color:white;
+}
+
+.mo_ldap_heading_btn2, .mo_ldap_heading_btn2:hover{
+	float:right; 
+	margin-right:10px;
+	font-weight:500;
+	border-radius:18px;
+	background-color:#001b4c;
+	border:1px solid black;
+	color: #FFFFFF;
+	text-decoration:none;
+}
+
+.mo_ldap_white_color{
+	text-decoration:none;
+	color:white;
+}
+
+.mo_ldap_z-index{
+	z-index:1;
+}
+
+.mo_ldap_user_css{
+	border: 2px solid #949090;
+	word-wrap: break-word;
+}
+
+.mo_ldap_font_weight{
+	font-size:14px;
+	font-weight:bold;
+}
+
+.mo_ldap_float_right{
+	float:right;
+}
+
+.mo_ldap_price_heading{
+	font-size:1rem; 
+	margin-top:5%
+}
+
+.mo_ldap_price_content{
+	font-size:14px;
+	line-height:1.75rem;
+}
+
+.mo_ldap_premium_content{
+	margin-top: 0.2rem; 
+	margin-left: -8px;
+}
+
+.mo_ldap_premium_content{
+	font-weight:bold;
+	color:#263C59;
+	padding:2px;
+}
+
+.mo_ldap_display-block{
+	display: block;
+}
+
+.mo_ldap_bg_blue{
+	background-color:#001b4c;
+}
+
+.mo_ldap_color_red{
+	color: red;
+}
+
+.mo_ldap_height{
+	height:150px !important;
+}
+
+.crown_img_small {
+    width: 20px!important;
+    margin-right:10px;
+}
+
+select.mo-form-control[size], select.mo-form-control[multiple] {
+	height: auto;
+  }
+
+.mo-form-control {
+	display: block;
+	width: 100%;
+	height: calc(2.4rem)!important;
+	padding: 0.375rem 0.75rem;
+	font-size: 1rem;
+	font-weight: 400;
+	line-height: 1.5;
+	color: #000000;
+	background-color: #fff;
+	background-clip: padding-box;
+	border: 0.1px solid #ced4da;
+	border-radius: 0.25rem;
+	transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.mo_ldap_disabled_input {
+    color: #6c757d !important;
+    border: 1px solid #ced4da !important;
+    opacity: 0.7 !important;
+    cursor: not-allowed !important;
+}
+
+.mo-form-control-select {
+height: calc(2.25rem + 2px);
+}
+
+input.form-control:disabled, input.form-control:read-only{
+	background-color: #FFFFFF;
+}
+:root[data-color-scheme=dark]
+{
+	.mo_ldap_heading_btn2{
+		background-color:#0f151d;;
+		border:1px solid #ffffff;
+	}
+
+	.mo-form-control {
+		background-color: #0f151d;
+		color: #FFFFFF;
+	}
+	.mo-form-control-select {
+		height: calc(2.25rem + 2px);
+		color: #FFFFFF;
+	}
+
+	.mo_ldap_blue_buttons{
+		background-color:#0f151d;;
+		border:1px solid #ffffff;
+	}
+
+	.mo_sticky_support,
+	.mo_contact_us_box{
+		background-color:#0f151d;;
+		border:1px solid #ffffff;
+	}
+
+	.mo-button.primary{
+		background-color:#0f151d;;
+		border:1px solid #ffffff;
+	}
+	.mo-button.primary:hover, 
+	.mo-button.premium:hover{
+		background-color:#0f151d;
+		color:white
+	}
+	
+	.mo_addon_tab_btn {
+		background-color:#0f151d;
+		color:#fff;
+	}
+
+	.mo_addon_tab_btn.active:hover {
+		width: -webkit-fill-available;
+		background-color:#ffffff;
+		color:#000000;
+	}
+    .mo_addon_tab_btn.active {
+        width: -webkit-fill-available;
+        background-color: #FFFFFF;
+        color: #000000;
+    }
+
+	.mo_ldap_nav-tab{
+		background-color: #000000;
+		color: #ffffff;
+		border: 0.01px solid #FFFFFF;
+	}
+
+	.mo_ldap_nav-tab:hover, .mo_ldap_nav-tab:hover, .mo_nav_tab_active{
+		background-color: #ffffff;
+		color:#000000;
+		text-decoration:none;
+		border: 1px solid #ffffff;
+	}
+	input.form-control:disabled, input.form-control:read-only{
+		background-color: #0f151d;
+	}
+	
+}
+
+
+@media(max-width: 768px){
+
+
+    .mo_ldap_nav-tab .tab-label {
+        display: none;
+    }
+
+    .mo_ldap_nav-tab {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mo_ldap_nav-tab:hover .tab-label {
+        display: inline;
+        margin-left: 8px;
+    }
+
+    .mo_ldap_nav-tab:hover i {
+        transform: scale(1.2);
+        transition: transform 0.3s ease;
+    }
+
+}
+
+/* export tab css */
+
+.mo_heading_export_btn, .mo_heading_export_btn:hover{
+	float:right; 
+	margin-right:10px;
+	font-weight:500;
+	border-radius:18px;
+	background-color:#001b4c;
+	border:1px solid black;
+	color: #FFFFFF;
+	text-decoration:none;
+}
+
+.mo_export_heading{
+	font-size:20px;
+	color:var(--body-color);
+}
+.mo_export_heading::after{
+	height:4px;
+	display:block;
+	background-color:var(--body-color);
+	content:" ";
+	width:325px;
+	margin-top:11px
+}
+
+.mo_export_blue_buttons {
+    background-color: var(--template-bg-dark);
+    color: #fff;
+    border: 1px solid var(--body-color);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.mo_export_blue_buttons:hover {
+    background-color: #001b4c;
+    color: #fff;
+}
+
+.mo_export_blue_buttons:disabled {
+    opacity: 0.8;
+    cursor: not-allowed; 
+    background-color: var(--template-bg-dark);
+    color: #fff;
+    border: 1px solid var(--body-color); 
+}
+
+/*logger message customer css*/
+.mo_log_message {
+    max-height: 3em; /* Approx 2 lines */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.mo_log_message:hover {
+    text-decoration: underline;
+}
+
+
+:root[data-color-scheme=dark]
+{
+	.mo_heading_export_btn,.mo_heading_export_btn:hover{
+		background-color:#0f151d;;
+		border:1px solid #ffffff;
+	}
+
+	.mo_export_blue_buttons{
+		background-color:#0f151d;;
+		border:1px solid #ffffff;
+	}
+}

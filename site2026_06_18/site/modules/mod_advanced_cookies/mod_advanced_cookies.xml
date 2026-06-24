@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension type="module" version="1.6.0" method="upgrade" client="site">
+    <name>Advanced Cookies</name>
+    <author>HOB France Services</author>
+    <creationDate>June 2020</creationDate>
+    <copyright>(C) 2018-2020 HOB France Services</copyright>
+    <authorUrl>http://www.hob-france.com/</authorUrl>
+    <license>http://www.gnu.org/licenses GNU/GPL</license>
+    <version>1.5.9</version>
+
+    <description>
+        <![CDATA[
+        <link rel="stylesheet" type="text/css" href="../media/mod_hob_rgpd/css/style_back_end.css" />
+        <script src="../media/mod_advanced_cookies/js/admin.js" type="text/javascript"></script>
+
+
+<div class="hob_cookie_advanced">
+<div id="description" class="tab-pane active">
+
+        <link rel="stylesheet" type="text/css" href="../media/mod_advanced_cookies/css/style_back_end.css">
+        <script src="../media/mod_advanced_cookies/js/admin.js" type="text/javascript"></script>
+ 		<h1><img class="hob_cookie_logo" src="https://www.hob-france.com/images/logo-cookies.png" alt="hob_cookie_logo">Advanced Cookies for Joomla</h1>
+         <p>Pour mettre votre site en conformité avec le RGPD, demandez l'autorisation de vos utilisateurs pour déposer des cookies.</p>
+       <p><strong>HOB France Services</strong> - <a href="https://www.hob-france.com/">www.hob-france.com</a></p>
+
+	</div>
+
+
+     <div class="hobrgpd">
+
+        <h3>Qu'est-ce que le RGPD ?</h3>
+        <p>Le Règlement général de la protection des données (RGPD) est une directive européenne valable dans toute l'Union européenne et portant sur la manière dont les entreprises et autres organisations doivent se comporter vis-à-vis des données personnelles. Il s'agit de la plus importante initiative pour la protection des données depuis 20 ans ; elle a d'importantes répercussions pour toute organisation qui propose ses services aux citoyens de l'Union européenne, où qu'elle se trouve dans le monde.</p>
+    </div>
+
+<div>
+    <h2>Utilisation</h2>
+
+<table class="hobrgpd_table">
+<tbody>
+ <tr style="background-color: #e6e6e6">
+    <td><h3>Le Module</h3></td>
+</tr>
+    <tr><td>Dans l’onglet Module, il faut le statut -&gt; "Publié", et pour la Position de bas de page</td>
+</tr>
+<tr>
+<td>Dans l’onglet Assignation des menus, il faut sélectionner -&gt; "Sur toutes les pages"</td>
+</tr>
+<tr>
+<td>Dans l’onglet Configuration, vous pouvez personnaliser les textes des boutons, les couleurs, la position de la barre de cookie et la durée du consentement (en jours).</td>
+</tr>
+<tr>
+<td>Dans l’onglet Gestion des services, il faut activer les services. Ensuite, vous pouvez écrire une description pour chaque service.</td>
+</tr>
+<tr style="background-color: #e6e6e6">
+    <td><h3>Les Plugins</h3></td>
+</tr>
+<tr>
+<td><strong>Plugin du système</strong></td>
+</tr>
+<tr>
+<td>Il permet aux utilisateurs de bloquer des services sur le site entier. Les services qui sont dans les modules et dans les composants.</td>
+</tr>
+</tbody></table>
+</div>
+
+<div class="licence">
+    <p>
+    Vous souhaitez enlever le copyright HOB France Services présent sur bandeau de cookies de votre site internet ? Allez dans l'onglet "Licence" du module, et connectez vous au serveur de licences pour remplir le formulaire d'obtention d'une clé de licence.
+    </p>
+    </div>
+
+<div class="hob_propos">
+<h2>A propos de HOB France Services</h2>
+<p><a href="https://www.hob-france.com/"><img class="hob_cookie_logohob" src="https://www.hob-france.com/images/logo/logo_hob_72x72.png"></a> HOB France Services est une agence de communication numérique, basée sur Sophia Antipolis et Paris. Nos équipes sont de véritables experts des projets Joomla. Création de sites internet, maintenance, développement d’extensions et formation, nous accompagnons nos clients dans toutes les phases de la réalisation de leurs projets digitaux.</p>
+</div>
+
+</div>
+<div class="hob_cookie_advanced">
+<div id="description" class="tab-pane active">
+<br/>
+<h1>English version</h1>
+<br/>
+        <link rel="stylesheet" type="text/css" href="../media/mod_advanced_cookies/css/style_back_end.css">
+        <script src="../media/mod_advanced_cookies/js/admin.js" type="text/javascript"></script>
+ 		<h1><img class="hob_cookie_logo" src="https://www.hob-france.com/images/logo-cookies.png" alt="hob_cookie_logo">Advanced Cookies for Joomla</h1>
+         <p>To bring your site into compliance with the GDPR, ask your users to submit cookies.</p>
+       <p><strong>HOB France Services</strong> - <a href="https://www.hob-france.com/">www.hob-france.com</a></p>
+
+	</div>
+
+
+     <div class="hobrgpd">
+
+        <h3>What is GDPR?</h3>
+        <p>The General Data Protection Regulation 2016/679 is a regulation in EU law on data protection and privacy for all individuals within the European Union and the European Economic Area. It also addresses the export of personal data outside the EU and EEA areas.</p>
+    </div>
+
+<div>
+    <h2>Usage</h2>
+
+<table class="hobrgpd_table">
+<tbody>
+ <tr style="background-color: #e6e6e6">
+    <td><h3>Module</h3></td>
+</tr>
+    <tr><td>In the Module tab, you need the status -&gt; "Published", and for the Position select one at the end of the page</td>
+</tr>
+<tr>
+<td>In the menu Assignment tab, select -&gt; "On all pages"</td>
+</tr>
+<tr>
+<td>In the Configuration tab, you can customize button text, colors, cookie bar position, and duration of consent (in days).</td>
+</tr>
+<tr>
+<td>In the Service Management tab, activate the services. Then you can write a description for each service.</td>
+</tr>
+<tr style="background-color: #e6e6e6">
+    <td><h3>Plugin</h3></td>
+</tr>
+<tr>
+<td><strong>System Plugin</strong></td>
+</tr>
+<tr>
+<td>It allows users to block services on the entire site. The services that are in the modules and in the components.</td>
+</tr>
+</tbody></table>
+</div>
+
+<div class="licence">
+    <p>
+Do you want to remove the copyright HOB France Services from the cookie setting? Go to the "License" tab of the module administration, and connect to the license server to complete the registration form to get a license key.</p>
+    </div>
+
+<div class="hob_propos">
+<h2>About HOB France Services</h2>
+<p><a href="https://www.hob-france.com/"><img class="hob_cookie_logohob" src="https://www.hob-france.com/images/logo/logo_hob_72x72.png"></a> HOB France Services is a digital communication agency based in Sophia Antipolis and Paris. Our teams are true experts of Joomla projects. Website creation, maintenance, extension development and training, we support our customers in all phases of the realization of their digital projects.</p>
+</div>
+
+</div>
+        ]]>
+    </description>
+    <install> <!-- Runs on install -->
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall> <!-- Runs on uninstall -->
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+        </sql>
+    </uninstall>
+
+    <update> <!-- Runs on update; New since J2.5 -->
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+        </schemas>
+    </update>
+
+    <files>
+        <filename module="mod_advanced_cookies">mod_advanced_cookies.php</filename>
+        <filename>index.html</filename>
+        <filename>helper.php</filename>
+        <folder>tmpl</folder>
+        <!-- SQL files section -->
+        <folder>sql</folder>
+    </files>
+    <media destination="mod_advanced_cookies" folder="media">
+        <filename>index.html</filename>
+        <folder>css</folder>
+        <folder>js</folder>
+        <folder>img</folder>
+    </media>
+    <languages folder="language">
+        <language tag="fr-FR">fr-FR/fr-FR.mod_advanced_cookies.ini</language>
+        <language tag="en-GB">en-GB/en-GB.mod_advanced_cookies.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="configuration" label="MOD_HOB_RGPD_FIELD_CONFIGURATION">
+
+                <!-- Configuration du module -->
+                <field type="radio" name="service_session" default="0"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_SERVICE_SESSION_LABEL"
+                       description="MOD_HOB_RGPD_FIELD_SERVICE_SESSION_DESCRIPTION">
+                    <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+
+
+                <field name="position" type="list" default="bottom" label="MOD_HOB_RGPD_FIELD_MODORIENTATION_LABEL">
+                    <option value="top">MOD_HOB_RGPD_FIELD_MODORIENTATION_TOP</option>
+                    <option value="bottom">MOD_HOB_RGPD_FIELD_MODORIENTATION_BOTTOM</option>
+                </field>
+
+                <field name="expiration"
+                       type="number"
+                       min="7"
+                       default="30"
+                       max="395"
+                       label="MOD_HOB_RGPD_FIELD_EXPIRATION_LABEL"
+                       description=""/>
+
+                <field name="banner_text"
+                       type="editor"
+                       default="Notre site [SITENAME] utilise des cookies pour réaliser des statistiques de visites, partager des contenus sur les réseaux sociaux et améliorer votre expérience. En refusant les cookies, certains services seront amenés à ne pas fonctionner correctement. Nous conservons votre choix pendant [COOKIE_DURATION] jours. Vous pouvez changer d'avis en cliquant sur le bouton 'Cookies' en bas à gauche de chaque page de notre site."
+                       label="MOD_HOB_RGPD_FIELD_TEXT_LABEL"
+                       description=""/>
+
+                <field name="readmore_text" label="MOD_HOB_RGPD_FIELD_READMORE_TEXT_LABEL"
+                       type="text"
+                       default="En savoir plus"/>
+
+                <field name="button_accept" label="MOD_HOB_RGPD_FIELD_BUTTON_ACCEPT_TEXT_LABEL"
+                       type="text"
+                       default="TOUT ACCEPTER"/>
+
+                <field name="button_refuse" label="MOD_HOB_RGPD_FIELD_BUTTON_REFUSE_TEXT_LABEL"
+                       type="text"
+                       default="TOUT REFUSER"/>
+
+                <field name="button_settings" label="MOD_HOB_RGPD_FIELD_BUTTON_SETTINGS_TEXT_LABEL"
+                       type="text"
+                       default="PARAMETRAGE"/>
+
+                <field name="url_link_banner" label="MOD_HOB_RGPD_FIELD_URL_LINK_BANNER_TEXT_LABEL"
+                       type="text"
+                       default="#"/>
+
+                <!-- Personalisation of module -->
+                <field type="spacer" name="spacer1" hr="true" />
+                <field type="spacer" name="spacer_label1" class="bold_text"  label="MOD_HOB_RGPD_FIELD_COOKIE_BUTTON_SETTING_SPACER_LABEL" />
+
+                <field type="radio" name="cookie_button_show_hide" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_COOKIE_BUTTON_SHOW_HIDE_LABEL"
+                       description="MOD_HOB_RGPD_FIELD_COOKIE_BUTTON_SHOW_HIDE_DESCRIPTION">
+                    <option value="0">MOD_HOB_RGPD_FIELD_COOKIE_BUTTON_HIDE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_COOKIE_BUTTON_SHOW_LABEL</option>
+                </field>
+
+                <field name="cookie_button_position" showon="cookie_button_show_hide:1" type="list" default="left" label="MOD_HOB_RGPD_FIELD_MODORIENTATION_COOKIE_BUTTON_LABEL">
+                    <option value="left">MOD_HOB_RGPD_FIELD_MODORIENTATION_COOKIE_BUTTON_LEFT</option>
+                    <option value="right">MOD_HOB_RGPD_FIELD_MODORIENTATION_COOKIE_BUTTON_RIGHT</option>
+                </field>
+                <field name="cookie_button_position_style" showon="cookie_button_show_hide:1" type="list" default="fixed" label="MOD_HOB_RGPD_FIELD_MODORIENTATION_STYLE_COOKIE_BUTTON_LABEL">
+                    <option value="absolute">MOD_HOB_RGPD_FIELD_MODORIENTATION_COOKIE_BUTTON_ABSOLUTE</option>
+                    <option value="fixed">MOD_HOB_RGPD_FIELD_MODORIENTATION_COOKIE_BUTTON_FIX</option>
+                    <option value="relative">MOD_HOB_RGPD_FIELD_MODORIENTATION_COOKIE_BUTTON_RELATIVE</option>
+                </field>
+                <field name="cookie_button_text" showon="cookie_button_show_hide:1" label="MOD_HOB_RGPD_FIELD_COOKIE_BUTTON_TEXT_LABEL"
+                       type="text"
+                       default="COOKIES"/>
+
+                <!-- Personalisation of module -->
+                <field type="spacer" name="spacer2" hr="true" />
+                
+                <field name="modbgbar"
+                       type="color"
+                       default="#27323d"
+                       label="MOD_HOB_RGPD_FIELD_MODBGBAR_LABEL"
+                       description="" />
+
+                <field name="modcolortext"
+                       type="color"
+                       default="#acb8c1"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORTEXT_LABEL"
+                       description="" />
+
+                <field name="modcolorlinktext"
+                       type="color"
+                       default="#0065af"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORLINKTEXT_LABEL"
+                       description="" />
+
+                <field name="url_link_banner" label="MOD_HOB_RGPD_FIELD_URL_LINK_BANNER_TEXT_LABEL"
+                       type="text"
+                       default="#"/>
+
+                <field name="modcolorbtnaccept"
+                       type="color"
+                       default="#0065af"    label="MOD_HOB_RGPD_FIELD_MODCOLORBTNACCEPT_LABEL"
+                       description="" />
+
+                <field name="modcolortextbtnaccept"
+                       type="color"
+                       default="#ffffff" label="MOD_HOB_RGPD_FIELD_MODCOLORTEXTBTNACCEPT_LABEL"
+                       description="" />
+
+                <field name="modcolorbtnacceptborder"
+                       type="color"
+                       default="#0065af"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORBTNBORDERACCEPT_LABEL"
+                       description="" />
+
+                <field name="modcolorbtndeny"
+                       type="color"
+                       default="#0065af"    label="MOD_HOB_RGPD_FIELD_MODCOLORBTNDENY_LABEL"
+                       description="" />
+
+                <field name="modcolortextbtndeny"
+                       type="color"
+                       default="#ffffff" label="MOD_HOB_RGPD_FIELD_MODCOLORTEXTBTNDENY_LABEL"
+                       description="" />
+
+                <field name="modcolorbtndenyborder"
+                       type="color"
+                       default="#0065af"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORBTNBORDERDENY_LABEL"
+                       description="" />
+
+                <field name="modcolorbtncustom"
+                       type="color"
+                       default="#27323d"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORBTNCUSTOM_LABEL"
+                       description="" />
+
+                <field name="modcolortextbtncustom"
+                       type="color"
+                       default="#ffffff"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORTEXTBTNCUSTOM_LABEL"
+                       description="" />
+
+                <field name="modcolorbtncustomborder"
+                       type="color"
+                       default="#ffffff"
+                       label="MOD_HOB_RGPD_FIELD_MODCOLORBTNBORDERCUSTOM_LABEL"
+                       description="" />
+
+                <!-- Personnalisation du module -->
+                <field type="spacer" name="spacer3" hr="true" />
+
+                <field name="cat1_description"
+                       type="editor"
+                       default="Ce site utilise des cookies pour assurer son bon fonctionnement et ne peuvent pas être désactivés de nos systèmes. Nous ne les utilisons pas à des fins publicitaires. Si ces cookies sont bloqués, certaines parties du site ne pourront pas fonctionner."
+                       label="MOD_HOB_RGPD_CATEGORY_1_DESC_TEXT_LABEL"
+                       description=""
+                       filter="safehtml"/>
+
+                <field name="cat2_description"
+                       type="editor"
+                       default="Ce site utilise des cookies de mesure et d’analyse d’audience, tels que Google Analytics et Google Ads, afin d’évaluer et d’améliorer notre site internet. "
+                       label="MOD_HOB_RGPD_CATEGORY_2_DESC_TEXT_LABEL"
+                       description=""
+                       filter="safehtml"/>
+
+                <field name="cat3_description"
+                       type="editor"
+                       default="Ce site utilise des composants tiers, tels que ReCAPTCHA, Google Maps, MailChimp ou Calameo, qui peuvent déposer des cookies sur votre machine. Si vous décider de bloquer un composant, le contenu ne s’affichera pas"
+                       label="MOD_HOB_RGPD_CATEGORY_3_DESC_TEXT_LABEL"
+                       description=""
+                       filter="safehtml"/>
+
+                <field name="cat4_description"
+                       type="editor"
+                       default="Des plug-ins de réseaux sociaux et de vidéos, qui exploitent des cookies, sont présents sur ce site web. Ils permettent d’améliorer la convivialité et la promotion du site grâce à différentes interactions sociales."
+                       label="MOD_HOB_RGPD_CATEGORY_4_DESC_TEXT_LABEL"
+                       description=""
+                       filter="safehtml"/>
+
+                <field name="cat5_description"
+                       type="editor"
+                       default="Ce site web utilise un certain nombre de cookies pour gérer, par exemple, les sessions utilisateurs."
+                       label="MOD_HOB_RGPD_CATEGORY_5_DESC_TEXT_LABEL"
+                       description=""
+                       filter="safehtml"/>
+
+            </fieldset>
+
+            <fieldset name="services" label="MOD_HOB_RGPD_FIELD_SERVICES">
+
+                <field type="radio" name="all_service" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_ALL_SERVICES_LABEL"
+                       onclick="MyOnclickEvent()"
+                       onchange="MyOnchangeEvent()">
+                    <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+
+                <field type="spacer" name="spacer1" class="text"
+                       label="MOD_HOB_RGPD_FIELD_MESURE_LABEL"
+                />
+
+                <!-- GOOGLE ANALYTICS -->
+                <field type="radio" name="service_google_analytics" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_ANALYTICS_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_google_analytics_collapse"
+                       showon="service_google_analytics:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Pour en savoir plus, cliquez sur le lien."
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_ANALYTICS_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+
+                <!-- GOOGLE ADS -->
+                <field type="radio" name="service_google_ads" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_ADS_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_google_ads_collapse"
+                       showon="service_google_ads:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Pour en savoir plus, cliquez sur le lien."
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_ADS_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+
+
+                <field type="spacer" name="spacerhr1" hr="true" />
+
+                <field type="spacer" name="spacer6" class="text"
+                       label="MOD_HOB_RGPD_FIELD_INTERACTIFS_LABEL"
+                />
+
+                <!--GOOGLE MAPS -->
+                <field type="radio" name="service_google_maps" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_MAPS_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_google_maps_collapse"
+                       showon="service_google_maps:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Pour en savoir plus, cliquez sur le lien."
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_MAPS_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+
+                <!-- CALAMEO -->
+                <field type="radio" name="service_calameo" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_CALAMEO_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_calameo_collapse"
+                       showon="service_calameo:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Pour en savoir plus, cliquez sur le lien."
+                       label="MOD_HOB_RGPD_FIELD_CALAMEO_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+
+                <!-- RECAPTCHA V2-->
+                <field type="radio" name="service_recaptcha_v2" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_RECAPTCHA2_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_recaptcha_v2_collapse"
+                       showon="service_recaptcha_v2:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Pour en savoir plus, cliquez sur le lien."
+                       label="MOD_HOB_RGPD_FIELD_RECAPTCHA_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+
+                <!-- RECAPTCHA V3-->
+                <field type="radio" name="service_recaptcha_v3" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_RECAPTCHA3_LABEL">
+                    <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_recaptcha_v3_collapse"
+                       showon="service_recaptcha_v3:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Pour en savoir plus, cliquez sur le lien."
+                       label="MOD_HOB_RGPD_FIELD_RECAPTCHA_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+
+                <!-- CHATBOT -->
+                <field type="radio" name="service_chatbot" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_CHATBOT_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_chatbot_collapse"
+                       showon="service_chatbot:1"
+                       type="textarea"
+                       filter="safehtml"
+                       default="Texte de description ChatBot"
+                       label="MOD_HOB_RGPD_FIELD_CHATBOT_DESCRIPTION_LABEL"
+                       description="Texte de description"
+                       />
+                <!-- MAIL CHIMP -->
+                <field type="radio" name="service_mailchimp" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_MAILCHIMP_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field name="service_mailchimp_collapse" showon="service_mailchimp:1" type="textarea" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_MAILCHIMP_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <field type="spacer" name="spacerhr2" hr="true" />
+
+                <field type="spacer" name="spacer12" class="text"
+                       label="MOD_HOB_RGPD_FIELD_SOCIAL_VIDEO_LABEL"
+                />
+                <!-- FACEBOOK -->
+                <field type="radio" name="service_facebook" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_FACEBOOK_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_facebook_collapse" showon="service_facebook:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien."  label="MOD_HOB_RGPD_FIELD_FACEBOOK_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- TWITTER -->
+                <field type="radio" name="service_twitter" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_TWITTER_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_twitter_collapse" showon="service_twitter:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_TWITTER_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- GOOGLE PLUS -->
+                <field type="radio" name="service_google_plus" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_GOOGLE_PLUS_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_google_plus_collapse" showon="service_google_plus:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_GOOGLE_PLUS_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- LINKEDIN -->
+                <field type="radio" name="service_linkedin" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_LINKEDIN_LABEL">
+                    <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_linkedin_collapse" showon="service_linkedin:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_LINKEDIN_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- PINTEREST -->
+                <field type="radio" name="service_pinterest" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_PINTEREST_LABEL">
+                    <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_pinterest_collapse" showon="service_pinterest:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_PINTEREST_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- INSTAGRAM-->
+                <field type="radio" name="service_instagram" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_INSTAGRAM_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_instagram_collapse" showon="service_instagram:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_INSTAGRAM_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!--YOUTUBE -->
+                <field type="radio" name="service_youtube" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_YOUTUBE_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_youtube_collapse" showon="service_youtube:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_YOUTUBE_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- VIMEO -->
+                <field type="radio" name="service_vimeo" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_VIMEO_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_vimeo_collapse" showon="service_vimeo:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_VIMEO_DESCRIPTION_LABEL" description="Texte de description"/>
+
+                <!-- DAILYMOTION -->
+                <field type="radio" name="service_dailymotion" default="1"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_FIELD_DAYLIMOTION_LABEL">
+                <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+                <field type="textarea" name="service_dailymotion_collapse" showon="service_dailymotion:1" filter="safehtml" default="Pour en savoir plus, cliquez sur le lien." label="MOD_HOB_RGPD_FIELD_DAYLIMOTION_DESCRIPTION_LABEL" description="Texte de description"/>
+
+            </fieldset>
+            <!-- License Section -->
+            <fieldset name="licence" label="MOD_HOB_RGPD_FIELD_LICENCE">
+<!--                 <field type="radio" name="license_activation" default="0"
+                       class="btn-group"
+                       label="MOD_HOB_RGPD_LICENSE_ACTIVATION_LABEL"
+                       description="MOD_HOB_RGPD_LICENSE_ACTIVATION_DESC">
+                    <option value="0">MOD_HOB_RGPD_FIELD_DEACTIVE_LABEL</option>
+                    <option value="1">MOD_HOB_RGPD_FIELD_ACTIVE_LABEL</option>
+                </field>
+ -->                
+                <field type="spacer" name="licenseLink" label="MOD_HOB_RGPD_LICENSE_SPACER_LINK_TEXT" />
+                 <field type="spacer" showon="license_activation:1" name="license2" label="link" />
+                <field name="license_email" label="MOD_HOB_RGPD_LICENSE_KEY"
+                		description="MOD_HOB_RGPD_LICENSE_KEY_DESC"
+                       type="text" class="input-xlarge" hint="X958FRGV785......"/>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

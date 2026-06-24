@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="package" version="3.6" method="upgrade">
+	<name>pkg_hobrgpd</name>
+	<packagename>hobrgpd</packagename>
+	<creationDate>March 2021</creationDate>
+	<packager>HOB France Services</packager>
+	<packagerurl>https://www.hob-france.com</packagerurl>
+	<author>HOB France Services</author>
+    <copyright>(C) 2018-2020 HOB France Services</copyright>
+    <authorUrl>https://www.hob-france.com</authorUrl>
+    <license>http://www.gnu.org/licenses GNU/GPL</license>
+    <version>1.5.9</version>
+    
+    <updateservers>
+		<server type="extension" name="Advanced Cookies" priority="1">http://www.hob-france.com/downloads/advanced-cookies/pkg_advanced_cookies_update.xml</server>
+	</updateservers>
+	<description>
+	         <![CDATA[
+        <link rel="stylesheet" type="text/css" href="../media/mod_advanced_cookies/css/style_back_end.css" />
+        <script src="../media/mod_advanced_cookies/js/admin.js" type="text/javascript"></script>
+<div class="hob_cookie_advanced">
+<div id="description" class="tab-pane active">
+        <link rel="stylesheet" type="text/css" href="../media/mod_hob_rgpd/css/style_back_end.css">
+        <script src="../media/mod_hob_rgpd/js/admin.js" type="text/javascript"></script>
+ 		<h1><img class="hob_cookie_logo" src="https://www.hob-france.com/images/logo-cookies.png" alt="hob_cookie_logo">Advanced Cookies for Joomla</h1>
+         <p>Pour mettre votre site en conformité avec le RGPD, demandez l'autorisation de vos utilisateurs pour déposer des cookies.</p>
+       <p><strong>HOB France Services</strong> - <a href="https://www.hob-france.com/">www.hob-france.com</a></p>
+	</div>
+     <div class="hobrgpd">
+        <h3>Qu'est-ce que le RGPD ?</h3>
+        <p>Le Règlement général de la protection des données (RGPD) est une directive européenne valable dans toute l'Union européenne et portant sur la manière dont les entreprises et autres organisations doivent se comporter vis-à-vis des données personnelles. Il s'agit de la plus importante initiative pour la protection des données depuis 20 ans ; elle a d'importantes répercussions pour toute organisation qui propose ses services aux citoyens de l'Union européenne, où qu'elle se trouve dans le monde.</p>
+    </div>
+</div>
+        ]]>
+	</description>
+    
+    <scriptfile>pkg_script.php</scriptfile>
+	<files>
+		<!-- The id for each extension is the element stored in the DB -->		
+		<file type="module" client="site">mod_advanced_cookies.zip</file>
+		<file type="plugin" group="system">plg_system_advanced_cookies.zip</file>
+	</files>
+</extension>

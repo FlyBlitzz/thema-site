@@ -1,0 +1,13 @@
+<?php
+defined('_JEXEC') or die;
+
+function regularlabs_php_552b4fff527faf6a3e52c1fa661551b6($rl_variables, $article, $module){
+$app = $mainframe = \RegularLabs\Library\Php::getApplication();
+$document = $doc = \RegularLabs\Library\Php::getDocument();
+$database = $db = \RegularLabs\Library\DB::get();
+$user = \RegularLabs\Library\User::get();
+$Itemid = \RegularLabs\Library\Input::getInt('Itemid');
+if (is_array($rl_variables)) {foreach ($rl_variables as $rl_key => $rl_value) {${$rl_key} = $rl_value;}}
+$url="https://haltools.archives-ouvertes.fr/Public/afficheRequetePubli.php?annee_publideb=2026&annee_publifin=2026&collection_exp=THEMA&typdoc=('ART')&popularLevel=Non&peerReviewing=Oui&audience=2&CB_auteur=oui&CB_titre=oui&CB_article=oui&langue=Francais&tri_exp=typdoc&tri_exp2=date_depot&tri_exp3=auteur_exp&ordre_aff=AT&Fen=Aff&css=../css/VisuRubriqueEncadre.css" ; $http_page=file_get_contents($url,FILE_USE_INCLUDE_PATH); echo $http_page; ?> <?php $url2="https://haltools.archives-ouvertes.fr/Public/afficheRequetePubli.php?annee_publideb=2026&annee_publifin=2026&collection_exp=THEMA&typdoc=('COUV')&popularLevel=Non&CB_auteur=oui&CB_titre=oui&CB_article=oui&langue=Francais&tri_exp=typdoc&tri_exp2=date_depot&tri_exp3=auteur_exp&ordre_aff=AT&Fen=Aff&css=../css/VisuRubriqueEncadre.css" ; $http_page2=file_get_contents($url2,FILE_USE_INCLUDE_PATH); echo $http_page2; ?> <?php $url3="https://haltools.archives-ouvertes.fr/Public/afficheRequetePubli.php?annee_publideb=2026&annee_publifin=2026&collection_exp=THEMA&typdoc=('OUV','DOUV')&popularLevel=Non&CB_auteur=oui&CB_titre=oui&CB_article=oui&langue=Francais&tri_exp=typdoc&tri_exp2=date_depot&tri_exp3=auteur_exp&ordre_aff=AT&Fen=Aff&css=../css/VisuRubriqueEncadre.css" ; $http_page3=file_get_contents($url3,FILE_USE_INCLUDE_PATH); echo $http_page3;  ;;
+return get_defined_vars();
+;}

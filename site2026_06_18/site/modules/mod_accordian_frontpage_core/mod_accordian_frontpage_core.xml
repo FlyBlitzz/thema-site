@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension
+	type="module"
+	version="3.0"
+	client="site"
+	method="upgrade">
+	<name>Accordian FrontPage Core</name>
+	<author>RBO Team</author>
+	<creationDate>Oct 1st, 2014</creationDate>
+	<copyright>Copyright (C) 2008 - 2014 Open Source Matters. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>coretemplate@gmail.com</authorEmail>
+	<authorUrl>www.rumahbelanja.com</authorUrl>
+	<version>3.0</version>
+	<description>ACCFPCORE</description>
+	<files>
+		<filename module="mod_accordian_frontpage_core">mod_accordian_frontpage_core.php</filename>
+		<filename>index.html</filename>
+		<filename>helper.php</filename>
+		<filename>tmpl/index.html</filename>
+		<filename>tmpl/default.php</filename>
+		<filename>css/index.html</filename>
+		<filename>css/style.css</filename>
+		<filename>mod_accordian_frontpage_core.xml</filename>
+	</files>
+	<languages>
+		<language tag="en-GB">language/en-GB/en-GB.mod_accordian_frontpage_core.ini</language>
+		<language tag="en-GB">language/en-GB/en-GB.mod_accordian_frontpage_core.sys.ini</language>
+	</languages>
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field name="count" type="text" default="5" label="AFC_COUNT" description="AFC_COUNT_DESC" />
+				<field name="totalskip" type="text" default="0" label="AFC_TOTALSKIP" description="AFC_TOTALSKIP_DESC" />
+				<field name="limit_word" type="text" default="400" label="AFC_LIMITWORD" description="AFC_LIMITWORD_DESC" />
+				<field name="catid" type="category" extension="com_content" multiple="true" default="" size="10"
+					label="AFC_CATEGORY" description="AFC_CATEGORY_DESC" >
+					<option value="">JOPTION_ALL_CATEGORIES</option>
+				</field>
+				<field name="image" type="radio" class="btn-group btn-group-yesno" default="1" label="AFC_IMAGES" description="AFC_IMAGES_DESC">
+					<option value="0">JNO</option>
+					<option value="1">JYES</option>
+				</field>
+				
+				<field name="readmore" type="radio" class="btn-group btn-group-yesno" default="1" label="AFC_READMORE" description="AFC_READMORE_DESC">
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+
+				<field name="ordering" type="list" default="a.publish_up" label="AFC_ORDERING" description="AFC_ORDERING_DESC">
+					<option value="a.publish_up">AFC_ORDERING_PUBLISHED_DATE</option>
+					<option value="a.created">AFC_ORDERING_CREATED_DATE</option>
+					<option value="a.ordering">AFC_ORDERING_ORDERING</option>
+					<option value="a.hits">AFC_ORDERING_HIT</option>
+					<option value="rand()">AFC_ORDERING_RANDOM</option>
+				</field>
+				<field
+					name="direction"
+					type="list"
+					default="1"
+					label="JGLOBAL_ORDER_DIRECTION_LABEL"
+					description="JGLOBAL_ORDER_DIRECTION_DESC">
+					<option
+						value="0">JGLOBAL_ORDER_ASCENDING</option>
+					<option
+						value="1">JGLOBAL_ORDER_DESCENDING</option>
+				</field>
+				<field name="show_featured" type="list" default="" label="AFC_FRONTPAGEITEMS" description="AFC_FRONTPAGEITEMS_DESC">
+					<option value="">JSHOW</option>
+					<option value="0">JHIDE</option>
+					<option value="1">AFC_VALUE_ONLY_SHOW_FEATURED</option>
+				</field>
+				<field name="user_id" type="list" default="0" label="AFC_AUTHORS" description="AFC_AUTHORS_DESC">
+					<option value="0">ANYONE</option>
+					<option value="by_me">ADD_OR_MODIF_ME</option>
+					<option value="not_me">NOT_ADD_OR_MODIF_ME</option>
+				</field>
+				
+				<field name="show_author" type="radio" class="btn-group btn-group-yesno" default="1" label="AFC_SHOWAUTHORS" description="AFC_SHOWAUTHORS_DESC">
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+				
+				<field name="show_date" type="radio" class="btn-group btn-group-yesno" default="1" label="AFC_SHOWDATE" description="AFC_SHOWDATE_DESC">
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+				
+				<field name="in_collapse" type="radio" class="btn-group btn-group-yesno" default="1" label="AFC_SHOW_FIRSTTAB" description="AFC_SHOW_FIRSTTAB_DESC">
+					<option value="0">JHIDE</option>
+					<option value="1">JSHOW</option>
+				</field>
+				
+				<field name="time_format" type="text" default="M dS Y H:i" label="AFC_TIMEFORMAT" description="AFC_TIMEFORMAT_DESC" />
+				<field name="modspacer1" type="spacer" default="" label="" description="" hr="true"/>
+				<field name="collapse_config" type="list" default="alias" label="AFC_COLLAPSE_LABEL" description="AFC_COLLAPSE_DESC">
+					<option value="alias">AFC_OPTION_ALIAS</option>
+					<option value="titlelink">AFC_OPTION_TITLELINK</option>
+				</field>
+				<field name="collapse_tag" type="text" default="Article" label="AFC_COLLAPSETAG_LABEL" description="AFC_COLLAPSETAG_DESC" />
+				<field name="modspacer2" type="spacer" default="" label="" description="" hr="true"/>
+				<field name="date_filtering" type="list" default="off" label="AFC_DATEFILTERING_LABEL" description="AFC_DATEFILTERING_DESC">
+					<option value="off">AFC_OPTION_OFF_VALUE</option>
+					<option value="range">AFC_OPTION_DATERANGE_VALUE</option>
+					<option value="relative">AFC_OPTION_RELATIVEDAY_VALUE</option>
+				</field>
+				<field name="start_date_range" type="calendar" format="%Y-%m-%d %H:%M:%S" label="AFC_STARTDATE_LABEL" description="AFC_STARTDATE_DESC" size="22" filter="user_utc" />
+				<field name="end_date_range" type="calendar" format="%Y-%m-%d %H:%M:%S" label="AFC_ENDDATE_LABEL" description="AFC_ENDDATE_DESC" size="22" filter="user_utc" />
+				<field name="relative_date" type="text" default="500" label="AFC_RELATIVEDATE_LABEL" description="AFC_RELATIVEDATE_DESC" />
+			</fieldset>
+			<fieldset name="customcss" label="AFC_CUSTOM_CSS_FIELDSET">
+				<field name="background_heading" type="color" default="transparent" label="AFC_BACKGROUND_HEAD" description="AFC_BACKGROUND_HEAD_DESC" />
+				<field name="background_inner" type="color" default="transparent" label="AFC_BACKGROUND_INNER" description="AFC_BACKGROUND_INNER_DESC" />
+				<field name="border_color_group" type="color" default="#e5e5e5" label="AFC_BORDER_GROUP" description="AFC_BORDER_GROUP_DESC" />
+				<field name="border_color_inner" type="color" default="#e5e5e5" label="AFC_BORDER_INNER" description="AFC_BORDER_INNER_DESC" />
+				<field name="text_align" type="list" default="left" label="AFC_TITLE_ALIGN" description="AFC_TITLE_ALIGN_DESC" >
+					<option value="left">AFC_TITLE_LEFT</option>
+					<option value="center">AFC_TITLE_CENTER</option>
+					<option value="right">AFC_TITLE_RIGHT</option>
+				</field>
+				<field name="text_shadow" type="color" default="#ddd" label="AFC_TITLE_SHADOW" description="AFC_TITLE_SHADOW_DESC" />
+				<field name="text_title_size" type="text" default="110%" label="AFC_TITLE_SIZE" description="AFC_TITLE_SIZE_DESC" />
+				<field name="text_title_color" type="color" default="" label="AFC_TITLE_COLOR" description="AFC_TITLE_COLOR_DESC" />
+				<field name="introtext_size" type="text" default="100%" label="AFC_INTROTEXT_SIZE" description="AFC_INTROTEXT_SIZE_DESC" />
+				<field name="introtext_color" type="color" default="" label="AFC_INTROTEXT_COLOR" description="AFC_INTROTEXT_COLOR_DESC" />
+			</fieldset>
+			<fieldset
+				name="advanced">
+				
+				<field
+					name="layout"
+					type="modulelayout"
+					label="JFIELD_ALT_LAYOUT_LABEL"
+					description="JFIELD_ALT_MODULE_LAYOUT_DESC" />
+
+				<field
+					name="moduleclass_sfx"
+					type="text"
+					label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+					description="COM_MODULES_FIELD_MODULECLASS_SFX_DESC" />
+
+				<field
+					name="cache"
+					type="list"
+					default="1"
+					label="COM_MODULES_FIELD_CACHING_LABEL"
+					description="COM_MODULES_FIELD_CACHING_DESC">
+					<option
+						value="1">JGLOBAL_USE_GLOBAL</option>
+					<option
+						value="0">COM_MODULES_FIELD_VALUE_NOCACHING</option>
+				</field>
+
+				<field
+					name="cache_time"
+					type="text"
+					default="900"
+					label="COM_MODULES_FIELD_CACHE_TIME_LABEL"
+					description="COM_MODULES_FIELD_CACHE_TIME_DESC" />
+				<field
+					name="cachemode"
+					type="hidden"
+					default="static">
+					<option
+						value="static"></option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

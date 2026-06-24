@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="package" version="4.0" method="upgrade">
+    <name>Remsearch Package</name>
+    <author>Martin Brampton</author>
+    <authorEmail>martin@remository.com</authorEmail>
+    <authorUrl>https://remository.com</authorUrl>
+    <copyright>(C) 2008 - 2025 Kunena Team, Martin Brampton. All rights reserved.</copyright>
+    <creationDate>May 2025</creationDate>
+    <packagename>remsearch</packagename>
+    <version>2.5</version>
+    <changelogurl>https://remository.com/changelogs/Remsearch/remsearch.changelog.xml</changelogurl>
+    <url>https://remository.com</url>
+    <packager>Martin Brampton</packager>
+    <packagerurl>https://remository.com</packagerurl>
+    <description>The standard Joomla 3.x and earlier search, updated for Joomla 4/5</description>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <update>http://www.updateurl.com/update</update>
+    <scriptfile>pkg_script.php</scriptfile>
+    <files folder="packages">
+        <file type="component" id="com_remsearch" >Remsearch.zip</file>
+        <file type="module" id="mod_remsearch" client="site">mod_remsearch.zip</file>
+        <file type="plugin" id="plg_remository" group="search">plg_remositorysearch.zip</file>
+        <file type="plugin" id="plg_content" group="search">content.zip</file>
+        <file type="plugin" id="plg_contacts" group="search">contacts.zip</file>
+        <file type="plugin" id="plg_categories" group="search">categories.zip</file>
+        <file type="plugin" id="plg_newsfeeds" group="search">newsfeeds.zip</file>
+        <file type="plugin" id="plg_kunena" group="search">kunena.zip</file>
+        <file type="plugin" id="plg_tags" group="search">tags.zip</file>
+    </files>
+    <updateservers>
+        <server type="collection" priority="1" name="Remsearch Updates">https://remository.com/updater/Remsearch/remsearch.update.xml</server>
+    </updateservers>
+</extension>

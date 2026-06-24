@@ -1,0 +1,7 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'MOD_SEARCH' => 'Search',
+  'MOD_SEARCH_XML_DESCRIPTION' => 'This module will display a search box.',
+  'MOD_SEARCH_LAYOUT_DEFAULT' => 'Default',
+);

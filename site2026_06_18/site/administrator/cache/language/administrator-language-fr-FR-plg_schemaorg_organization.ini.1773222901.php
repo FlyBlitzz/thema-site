@@ -1,0 +1,18 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_SCHEMAORG_ORGANIZATION' => 'Schema.org - Organisation',
+  'PLG_SCHEMAORG_ORGANIZATION_DESCRIPTION_LABEL' => 'Vous pouvez trouver plus d\'informations sur le type Organisation de Schema.org à l\'adresse <a href="https://schema.org/Organization" target="_blank" rel="noopener noreferrer">https://schema.org/Organization</a>',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_ADDRESS_LABEL' => 'Adresse',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_EMAIL_LABEL' => 'E-mail',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_GENERIC_FIELD_LABEL' => 'Champ générique',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_GENERIC_TITLE_LABEL' => 'Titre',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_GENERIC_VALUE_LABEL' => 'Valeur',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_LOCALITY_LABEL' => 'Localité',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_LOGO_LABEL' => 'Logo',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_NAME_LABEL' => 'Nom',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_POSTAL_CODE_LABEL' => 'Code postal',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_STREET_ADDRESS_LABEL' => 'Adresse',
+  'PLG_SCHEMAORG_ORGANIZATION_FIELD_URL_LABEL' => 'URL',
+  'PLG_SCHEMAORG_ORGANIZATION_XML_DESCRIPTION' => 'Ajoute l\'organisation en tant que nouveau type de schéma dans les schémas existants.',
+);

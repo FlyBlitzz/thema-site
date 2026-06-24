@@ -1,0 +1,6 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_EDITORS_NONE' => 'Éditeur - Non wysiwyg (Aucun)',
+  'PLG_NONE_XML_DESCRIPTION' => 'Intégration d\'un champ de saisie de texte standard, sans mode WYSIWYG (formatage).<br />Définition litérale de WYSIWYG : Ce que vous voyez est ce que vous obtenez.<br /><br />Pour être utilisé, l\'éditeur non WYSIWYG doit être déclaré comme \'Éditeur par défaut\' dans la configuration globale de Joomla! ou attribué au profil utilisateur souhaité.',
+);

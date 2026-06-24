@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- generator="Joomla! - Open Source Content Management" -->
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+	<channel>
+		<title>News</title>
+		<description><![CDATA[]]></description>
+		<link>https://www.joomlapolis.com/news</link>
+		<lastBuildDate>Wed, 24 Jun 2026 06:28:49 +0000</lastBuildDate>
+		<generator>Joomla! - Open Source Content Management</generator>
+		<atom:link rel="self" type="application/rss+xml" href="https://www.joomlapolis.com/news?format=feed&amp;type=rss"/>
+		<language>en-gb</language>
+		<item>
+			<title>CB Activity 7.0 Released!</title>
+			<link>https://www.joomlapolis.com/news/19102-cb-activity-7-0-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19102-cb-activity-7-0-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/products/cbactivity/2026/poll_new.webp" alt="activity post poll" width="999" height="514" loading="lazy"></p><p>We're happy to announce the release of <strong>CB Activity 7.0.0</strong>, bringing significant improvements to access checks, activity post polls, search by date, new activity module display modes, and so much more. This release is fully compatible with Joomla 4, Joomla 5, Joomla 6, and the latest Community Builder 2.11. CB Activity is without a doubt the best activity, comment, and notification solution for Joomla!</p>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Polls</h3>
+<ul>
+<li>User defined polls easily added to any activity post</li>
+<li>Full community voting with total votes display and percentage based voting results</li>
+<li>Easily add or remove voting options with customizable voting option limits</li>
+<li>Configurable voting time frame to limit votes to a specific window (e.g. 1 day)</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Filters</h3>
+<ul>
+<li>Now enhanced with a Search By Date for before, after, and between date filtering</li>
+<li>Improved filter clear button for enhanced UX</li>
+<li>Support for stacking multiple filters to drill down posts</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Module</h3>
+<ul>
+<li>New Posts mode for displaying any activity posts anywhere outside of streams</li>
+<li>Hashtag Cloud for displaying clickable hashtags sized based off popularity</li>
+<li>Hashtag Popular List for displaying clickable hashtags in a nice ordered list based off popularity</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Flair</h3>
+<ul>
+<li>Category support allowing for cleaner organization and selection of post flair</li>
+<li>Exclusive flair to allow categories to only permit selection of 1 of its flair</li>
+<li>Hidden flair for programmatically added flair without allowing user selection</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">More!</h3>
+<ul>
+<li>Comments now support sharing just like activity posts</li>
+<li>Automatic activity and comment post SEO metadata</li>
+<li>Improved post copy-paste behavior for inline mentions, hashtags, and link handling</li>
+<li>Improved hashtags and mentions dropdown responsiveness</li>
+<li>Post edit timeframe limits to restrict when a post can be edited</li>
+<li>Joomla Smart Search Indexer plugin for activity posts and comments</li>
+</ul>
+<p><span>For detailed information about <strong>CB Activity</strong> and its capabilities, visit our <a href="https://www.joomlapolis.com/addons/cb-activity">product page</a></span><span> or check out Kyle's detailed <a href="https://www.joomlapolis.com/blog/kyle/19101-cb-activity-7-0-0">blog post</a>, or explore a <a href="https://www.joomlapolis.com/memberships">Professional or Developer Membership</a> to get started with the full suite of community tools.</span></p>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 18 Jun 2026 14:41:45 +0000</pubDate>
+		</item>
+		<item>
+			<title>CB Gallery 4.0 Released!</title>
+			<link>https://www.joomlapolis.com/news/19100-cb-gallery-4-0-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19100-cb-gallery-4-0-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/stories/blogs/krileon/cbgallery/400/module_search.webp" alt="gallery module search and paging" width="1000" height="434" loading="lazy"></p><p>We're thrilled to announce the release of <strong>CB Gallery 4.0.0</strong>, bringing significant improvements to access checks, gallery display performance, new template, and substantially improved gallery module behavior. This release is fully compatible with Joomla 4, Joomla 5, Joomla 6, and the latest Community Builder 2.11. CB Gallery remains the best gallery extension you can have for your Joomla site!</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Major Features</h2>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Moving</h3>
+<ul>
+<li>Move media seamlessly from album to album</li>
+<li>Move all media within an album to another album</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Sharing</h3>
+<ul>
+<li>Share media and edit media title and description directly inside of article edit</li>
+<li>Share module media directly inside of module edit</li>
+<li>Fields can now directly have media shared into them from profile edit</li>
+<li>Gallery tab can have media shared directly into it from profile edit</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Moderation</h3>
+<ul>
+<li>Moderation hover previews for easy quick glance</li>
+<li>Moderation approval and rejection directly from modal windows</li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Display</h3>
+<ul>
+<li>Search directly in gallery modules using media mode</li>
+<li>Paginate directly within gallery modules using media mode</li>
+<li>Brand new "Shorts" template providing a 16/9 mobile focused display</li>
+</ul>
+<p><span>For detailed information about <strong>CB Gallery</strong> and its capabilities, visit our <a href="https://www.joomlapolis.com//addons/cb-gallery">product page</a></span><span> or check out Kyle's detailed <a href="https://www.joomlapolis.com//blog/kyle/19099-cb-gallery-4-0-0">blog post</a>, or explore a <a href="https://www.joomlapolis.com//memberships">Professional or Developer Membership</a> to get started with the full suite of community tools.</span></p>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 16 Apr 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Introducing CB ID Verify! Robust and Secure ID Verification for your Joomla site!</title>
+			<link>https://www.joomlapolis.com/news/19098-cb-id-verify-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19098-cb-id-verify-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/products/cbidverify/2026/verify_page.webp" alt="image depicting an example of full page id verification and its verify button" width="500" height="700" loading="lazy"></p><p>We’re excited to announce the release of <strong>CB ID Verify</strong>, a powerful new standalone Joomla extension that brings secure, modern ID Verification capabilities to your website. Designed to help you comply with ID and Age Verification requirements without compromising SEO, performance, or user experience, <strong>CB ID Verify</strong> integrates trusted third-party services like Stripe Identity and Persona to deliver reliable verification wherever you need it on your site.</p>
+<p>ID and age verification are becoming increasingly relevant online, and existing solutions often fall short by relying on CSS or JavaScript that can be easily bypassed. <strong>CB ID Verify</strong> addresses this head-on by replacing Joomla’s output buffer directly, ensuring that protected content is never delivered until verification has completed successfully.</p>
+<h3>Flexible Targeting Controls</h3>
+<p>Configure where and when verification is required using powerful include/exclude rules:</p>
+<ul>
+<li>Target by URL, menu item, Joomla extension, or individual articles</li>
+<li>Further refinement via IP ranges, country filtering, and even field-based criteria such as birthdate.</li>
+</ul>
+<h3>Customization and Seamless SEO</h3>
+<ul>
+<li>Tailor text, font sizes, buttons, layout, and backgrounds to match your site.</li>
+<li>SEO integrity maintained. Meta descriptions, keywords, Open Graph, and other metadata continue to be output correctly even on pages requiring verification.</li>
+<li>All layouts are Joomla override-ready for full design control.</li>
+</ul>
+<h3>Benefits for Your Joomla Website</h3>
+<ul>
+<li>Powered by industry-leading identity providers <strong>Stripe Identity</strong> and <strong>Persona</strong>, with sandbox mode for testing.</li>
+<li>Rock-solid protection against bypass techniques like CSS/JS tricks.</li>
+<li>Safe handling of verification. Personal data is processed by trusted services, and no sensitive ID data is stored on your server.</li>
+<li>Control exactly who must verify and when</li>
+</ul>
+<p><span>For detailed information about CB ID Verify and its capabilities, visit our <strong><a href="https://www.joomlapolis.com//addons/cb-id-verify">product page</a></strong></span><span> or check out Kyle's detailed <a href="https://www.joomlapolis.com//blog/kyle/19097-cb-id-verify-1-0">blog post</a>. Active Developer Members can download or web-install this new plugin for free, or it can be bought through a <a href="https://www.joomlapolis.com//memberships"><strong>Developer Membership</strong></a> or as a single add-on purchase. CB ID Verify is compatible with Joomla 5 and 6.</span></p>]]></description>
+			<category>News</category>
+			<pubDate>Fri, 13 Feb 2026 16:05:34 +0000</pubDate>
+		</item>
+		<item>
+			<title>Joomla Turns 20: Two Decades of Web Innovation and Joomla 6 coming!</title>
+			<link>https://www.joomlapolis.com/news/19091-joomla-20-years</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19091-joomla-20-years</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/jpnewsletter/jpn202509/joomla-20-years.webp" alt="Celebration graphic with text: Joomla! - 20 Years of Open Source Innovation" width="640" height="525" loading="lazy"></p><h3>Joomla at 20: Leading the Way in Website Development</h3>
+<p>Last August, Joomla hit an amazing milestone: 20 years of helping people build great websites! Since its start in 2005, Joomla has grown from a fresh open-source project into a trusted tool that millions of website owners rely on every day.</p>
+<h4>Growing Together as a Community</h4>
+<p>The story began when a group of developers chose to protect open-source values from Mambo's legacy. They named their project "Joomla!" meaning "all together" in Swahili. This name perfectly captures how our worldwide community works together to make the web better for everyone.</p>
+<p>Throughout its journey, Joomla has achieved numerous groundbreaking milestones:</p>
+<ul>
+<li><strong>Leading Innovation:</strong> Joomla 3 was the first major CMS to include mobile-friendly design as a standard feature</li>
+<li><strong>Setting Accessibility Standards:</strong> Since 2005, Joomla has made websites more usable for everyone with better HTML structure, WCAG 2.2 AA compliance, and great support for screen readers, making Joomla today the most universally accessible open-source CMS, both in front-end and for administration</li>
+<li><strong>Winning Recognition:</strong> Recently named Best Open Source CMS (2023-2025) by CMS Critic and won the 20i FOSS Awards for Best CMS (2025)</li>
+<li><strong>Building Community:</strong> Supported by thousands of friendly developers, designers, and users worldwide</li>
+</ul>
+<h4>Looking Forward to Joomla 6</h4>
+<p>As we celebrate 20 years, we're excited about Joomla 6, coming this month. Here's what's new:</p>
+<ul>
+<li><strong>Faster Websites:</strong> Updated code that makes your site run smoother and faster</li>
+<li><strong>Better Security:</strong> New features to keep your website safe from online threats</li>
+<li><strong>Easier to Use:</strong> Simpler controls for both website managers and visitors</li>
+<li><strong>Ready for Tomorrow:</strong> Built to work with the newest web technologies</li>
+</ul>
+<p>Stay tuned for more updates about Joomla 6 continuing two decades of web innovation, building the future of content management.</p>
+<h4>CB Gallery 3.0 arriving</h4>
+<p>We're also thrilled with the Beta 2 release of CB Gallery 3.0, reimagined for modern web experiences. This major update brings inline navigation, FFMPEG support for videos and audio, enhanced media management, and a completely redesigned interface. The new version focuses on speed, user experience, and seamless integration with your Joomla site. See Kyle's blogs for <a href="https://www.joomlapolis.com/blog/kyle/19090-cb-gallery-3-0-0-beta-1-released">CB Gallery 3.0 beta 1</a> and <a href="https://www.joomlapolis.com/blog/kyle/19092-cb-gallery-3-0-0-beta-2-released">CB Gallery 3.0 beta 2</a>.</p>
+<h4>Make Your Joomla Site Even Better</h4>
+<p>Try these powerful tools for your Joomla website (Joomla extensions, Community Builder not required):</p>
+<ul>
+<li><strong><a href="https://www.joomlapolis.com/addons/cb-seo">CB SEO</a>:</strong> Help more people find your website with smart search engine features and social media sharing tools</li>
+<li><strong><a href="https://www.joomlapolis.com/addons/cb-editor-assistant">CB Editor Assistant</a>:</strong> Write better content faster with AI help across your Joomla site</li>
+</ul>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 02 Oct 2025 10:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>CB Paid Subscriptions 4.8.1: Enhanced Payment Systems, Plan Options and Family Plans</title>
+			<link>https://www.joomlapolis.com/news/19089-cbsubs-4-8-1-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19089-cbsubs-4-8-1-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/stories/cbsubs.jpg" alt="A similing women points at the end of a graph in front of her, with Joomla, CB, CBSubs, users, a cash register and money all linked together" width="521" height="343" loading="lazy"></p><p><span>We are pleased to announce CB Paid Subscriptions 4.8.1, bringing significant improvements to payment processing reliability, enhanced family plan features, and expanded subscription management capabilities. This release is fully compatible with Joomla 4, Joomla 5, and the latest Community Builder 2.10.</span></p>
+<p><span>For Joomla website owners, CB Paid Subscriptions remains the top choice for managing memberships, handling payments, and controlling access to your site's content.</span></p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Major Enhancements</h2>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Enhanced Payment Gateway Reliability</h3>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span><strong>Stripe Integration Updates</strong>: Extended recurring plan durations to 3 years, improved webhook handling, and updated to the latest API <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9659" target="_blank" rel="nofollow noopener">[9659]</a></span></li>
+<li><span><strong>CCBill Processing</strong>: Significantly improved background post processing reliability <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9661" target="_blank" rel="nofollow noopener">[9661]</a></span></li>
+<li><span><strong>QuickPay Improvements</strong>: Enhanced handling of recurring payments and non-transient errors <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9643" target="_blank" rel="nofollow noopener">[9643]</a></span></li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">New Family Plans Feature</h3>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span><strong>Shared Subscriptions</strong>: Implement enhanced plan ID support for family sharing capabilities <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9670" target="_blank" rel="nofollow noopener">[9670]</a></span></li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Improved Plan Options and Pricing</h3>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span><strong>Flexible Pricing Options</strong>: New support for additive relative prices and improved price selection capabilities <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9527" target="_blank" rel="nofollow noopener">[9527]</a></span></li>
+<li><span><strong>Enhanced Basket Integration</strong>: Extended substitutions and conditions for checkout texts <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9558" target="_blank" rel="nofollow noopener">[9558]</a></span></li>
+<li><span><strong>Geographic Targeting</strong>: Improved promotion handling based on user location <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9658" target="_blank" rel="nofollow noopener">[9658]</a></span></li>
+</ul>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Technical Improvements</h2>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span>PHP 8.4 compatibility updates</span></li>
+<li><span>Modernized URL structure moving from task to view-based routing</span></li>
+<li><span>Enhanced settings editor interface</span></li>
+</ul>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Benefits for Your Membership Site</h2>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span><strong>Increased Reliability</strong>: More robust payment processing across all supported gateways</span></li>
+<li><span><strong>Extended Flexibility</strong>: Enhanced options for family plans and subscription sharing</span></li>
+<li><span><strong>Improved User Experience</strong>: Better checkout process with more informative messaging</span></li>
+<li><span><strong>Future-Proof</strong>: Updated compatibility with latest PHP versions and API standards</span></li>
+</ul>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Time To Upgrade to CBSubs 4.8.1!</h2>
+<p><span>This is a <strong>highly recommended upgrade</strong> for all CB Paid Subscriptions installations, particularly for sites using Stripe, CCBill, or QuickPay payment gateways.</span></p>
+<p><span><strong>Using Stripe? Important Step</strong>: After updating, go to your Stripe dashboard, click Developers (bottom left), and set your API version to 2025-05-28.basil or newer .basil version for ongoing compatibility.</span></p>
+<p><span>For detailed information about CB Paid Subscriptions and its capabilities, visit our <strong><a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="nofollow noopener">product page</a></strong>.</span></p>
+<p><span>Ready to upgrade? With an active CB Paid Subscriptions license or a <strong><a href="https://www.joomlapolis.com/memberships">Developer Membership</a></strong>, you can upgrade directly from your website's CB Plugin Management.</span></p>
+<p><span>Enhance your membership site today with these powerful new features and improvements!</span></p>]]></description>
+			<category>News</category>
+			<pubDate>Wed, 25 Jun 2025 20:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>CB GroupJive 3.7 released!</title>
+			<link>https://www.joomlapolis.com/news/19088-cb-groupjive-3-7-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19088-cb-groupjive-3-7-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/products/cbgroupjive/2024/activity.webp" alt="Screenshot of a CB GroupJive discussion wall" width="986" height="972" loading="lazy"></p><p>We're excited to announce <strong>CB GroupJive 3.7.0</strong>, our powerful social networking solution that transforms your Joomla website into a vibrant community hub. With CB GroupJive, your users can create and join interest groups, share photos and videos, organize events, and build meaningful connections while you maintain full control over your community's features and growth.</p>
+<h3>CB GroupJive Makes Your Community Thrive</h3>
+<p>Imagine running a website where sports enthusiasts, hobby groups, or school communities can easily organize themselves, share content, and stay connected. That's exactly what CB GroupJive delivers: a complete social networking toolkit that turns visitors into engaged community members.</p>
+<h3>Game-Changing New Features in 3.7.0</h3>
+<ul>
+<li><strong>Smart Category Controls</strong>: Now you can customize which features are available in different group categories. Want video sharing in your Sports category but not in Study Groups? You're in control! (<a href="https://forge.joomlapolis.com/issues/9635" target="_blank" rel="noopener">#9635</a>)</li>
+<li><strong>Enhanced Privacy with Access Levels</strong>: Protect your community with granular access controls for every group tab, from member lists to invites, using familiar Joomla access levels (<a href="https://forge.joomlapolis.com/issues/9666" target="_blank" rel="noopener">#9666</a>)</li>
+<li><strong>Flexible Group Appearance</strong>: Some groups need a simpler look? Toggle off logos or canvas images for both categories and groups to match your community's style (<a href="https://forge.joomlapolis.com/issues/9494" target="_blank" rel="noopener">#9494</a>)</li>
+<li><strong>Smarter Events Management</strong>: Make information-only events easier by turning off attendance tracking when it's not needed (<a href="https://forge.joomlapolis.com/issues/9575" target="_blank" rel="noopener">#9575</a>)</li>
+<li><strong>Custom Tab Organization</strong>: Arrange your group tabs in any order you prefer, creating the perfect layout for your community's needs (<a href="https://forge.joomlapolis.com/issues/9667" target="_blank" rel="noopener">#9667</a>)</li>
+</ul>
+<h3>Real-World Benefits</h3>
+<p>These updates make a real difference. School communities can now have different features for student and faculty groups. Sports clubs can customize their event management for games versus announcements. Business networks can maintain professional appearances with simplified group layouts.</p>
+<h3>Ready to Enhance Your Community?</h3>
+<p>Current Developer and Professional Members can update to CB GroupJive 3.7.0 right now through the <em>CB Install from Web</em> system. There are even more improvements in this release. Check out the complete <a href="https://forge.joomlapolis.com/projects/groupjive/issues?query_id=273" target="_blank" rel="noopener">list of updates</a>.</p>
+<p>New to CB GroupJive? Take a look at our <a href="https://www.joomlapolis.com/addons/cb-groupjive">complete feature overview</a>, read Kyle's detailed <a href="https://www.joomlapolis.com/blog/kyle/19087-cb-groupjive-3-7-0">blog post</a>, or explore a <a href="https://www.joomlapolis.com/memberships">Professional or Developer Membership</a> to get started with the full suite of community tools. Compatible with both Joomla 4 and 5, CB GroupJive is your key to building an engaging, active community.</p>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 05 Jun 2025 10:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Joomla 5.3.0 Released: Smart Improvements for Smarter Websites!</title>
+			<link>https://www.joomlapolis.com/news/19086-joomla-5-3-0-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19086-joomla-5-3-0-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/jpnewsletter/jpn202505/j530_640.webp" alt="Joomla 5.3 announcement banner highlighting new features like enhanced email templates, new files folder, and scheduled task history. Includes the tagline: &quot;Secure. Accessible. Fast. Extendable &amp; Yours." width="640" height="295" loading="lazy"></p><h3>Discover How Joomla 5.3.0 Makes Your Website Management Smarter!</h3>
+<p>The new <strong>Joomla 5.3.0</strong> release brings thoughtful improvements to streamline your website management and enhance user experience. This version introduces smart features that make content management more intuitive, communications more professional, and website maintenance more efficient.</p>
+<p>From improved email template customization to better file organization and enhanced task monitoring, Joomla 5.3.0 delivers practical solutions that address real-world needs of website administrators and developers.</p>
+<p>Let's explore how these new features can transform your website management:</p>
+<h4>Smart Improvements for Daily Operations:</h4>
+<ul>
+<li><strong>Enhanced Email Communications:</strong> Create professional, brand-aligned communications with new HTML email template parameters, offering unprecedented customization options for your messaging.</li>
+<li><strong>Organized File Management:</strong> Maximize efficiency with the new dedicated 'Files' folder in Media Manager, providing professional-grade organization between images and documents.</li>
+<li><strong>Transparent Task Management:</strong> Take control of your website's performance with detailed Scheduler execution history, offering comprehensive logs of all automated processes.</li>
+<li><strong>Improved Content Accessibility:</strong> Deliver professional-grade accessibility with enhanced contact icons and screen reader support, ensuring your content reaches all users effectively.</li>
+<li><strong>Smarter SEO Features:</strong> Drive better search performance with improved tag aliases, optimized SEF URLs, and sophisticated URL handling for maximum search engine visibility.</li>
+<li><strong>Future-Ready Architecture:</strong> Build with confidence using full PHP 8.4 compatibility and modernized plugin events through typed event classes.</li>
+<li><strong>Enhanced Read More Links:</strong> Fine-tune your content presentation with new article title display options in 'Read More' links.</li>
+</ul>
+<h4>Developer-Focused Enhancements:</h4>
+<ul>
+<li><strong>Modern Asset Management:</strong> Optimize performance with the professional-grade WebAsset API for superior resource handling.</li>
+<li><strong>Enhanced Plugin Development:</strong> Write better code with improved IDE support and new typed event classes in core plugins.</li>
+<li><strong>Robust Routing System:</strong> Build more reliable and SEO-optimized URLs with advanced routing capabilities.</li>
+</ul>
+<p>We've thoroughly tested Joomla 5.3.0 on our production environments, and the upgrade process has been seamless, confirming the stability and reliability of this professional release.</p>
+<p>Ready to upgrade? Remember to back up your website, and if upgrading from Joomla 4.x, to check your extensions compatibility.</p>
+<p>This significant update, detailed in the <a href="https://www.joomla.org/announcements/release-news/5927-joomla-5-3-is-here.html" target="_blank" rel="noopener">Joomla 5.3.0 release announcement</a>, demonstrates Joomla's ongoing commitment to professional web development.</p>
+<h4>Enhance Your Joomla Experience Further</h4>
+<p>Take your Joomla website to the next level with our pure Joomla plugin extensions:</p>
+<ul>
+<li><strong><a href="https://www.joomlapolis.com/cb-seo">CB SEO</a>:</strong> Enhance your site's visibility with advanced schema.org integration, featuring 149 additional schema types and sophisticated OpenGraph support for social media.</li>
+<li><strong><a href="https://www.joomlapolis.com/cb-editor-assistant">CB Editor Assistant</a>:</strong> Create compelling content faster with AI-powered writing assistance, offering instant improvements and translations directly within your Joomla editor, in articles, modules, categories and any extension using standard Joomla settings.</li>
+</ul>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 22 May 2025 10:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Already 40 releases this year! CB SEO with 149 schemas, Smarter CB Invites and CB Package builder, CB 2.10 and much more!</title>
+			<link>https://www.joomlapolis.com/news/19085-major-q1-2025-update-news</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19085-major-q1-2025-update-news</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/jpnewsletter/jpn202504/2025-Q1-40-releases-952.webp" alt="Vivid graphic celebrating already 40 Community Builder releases in 2025, featuring the yellow CB helmet, highlighting CB SEO with 149 schemas, smarter CB invites, CB Package Builder, and version Community Builder 2.10 releases on a blue background with icons" width="952" height="635" loading="lazy"></p><p>The CB Team has kicked off 2025 with incredible momentum! We're thrilled to share the remarkable progress we've made in enhancing your community management experience with multiple major releases and continuous improvements across our product line, with <strong>already 40 releases this year</strong>.</p>
+<p><strong>Community Builder 2.10: Dark Mode and Enhanced Performance</strong></p>
+<p>Our flagship free release introduces an elegant Dark Mode interface in the admin area, reducing eye strain while working long hours. We've also achieved a 75% reduction in CSS load times through FontAwesome optimization, making your site more responsive than ever. The administration interface now offers flexible compatibility modes for Bootstrap v5 and FontAwesome v6, alongside improved multilingual support and advanced image handling capabilities.</p>
+<p><strong>CB SEO 2.0: Revolutionary SEO Enhancement</strong></p>
+<p>We've completely transformed <a href="https://www.joomlapolis.com/addons/cb-seo" target="_blank" rel="noopener">CB SEO</a> with an expansion from 4 to 149 Schema types! This comprehensive update includes specialized schemas for various business types, enhanced Person schema support, and improved OpenGraph integration. These improvements help your community content rank better in search results and appear more attractive on social media platforms. Read the detailed <a href="https://www.joomlapolis.com/blog/kyle/19082-cb-seo-2-0-0" target="_blank" rel="noopener">release announcement</a>.</p>
+<p><strong>CB Invites 5.1: Simplified Community Growth</strong></p>
+<p>Managing invite-only communities is now seamless with <a href="https://www.joomlapolis.com/addons/cb-invites" target="_blank" rel="noopener">CB Invites 5.1</a>. The new release introduces smart cookie-based tracking, custom redirect options, and simplified invite-only registration controls. Perfect for exclusive communities or staged membership growth! Learn more in the <a href="https://www.joomlapolis.com/blog/kyle/19084-cb-invites-5-1-0" target="_blank" rel="noopener">release announcement</a>.</p>
+<p><strong>CB Package Builder 8.1: Enhanced Download Management</strong></p>
+<p>Your file distribution gets even better with comprehensive download history tracking and an engaging carousel gallery mode for showcasing your downloadable content. <a href="https://www.joomlapolis.com/addons/cb-package-builder" target="_blank" rel="noopener">Explore CB Package Builder</a>.</p>
+<p><strong>Continuous Improvement Across All Add-ons</strong></p>
+<p>We've released 31 nightly builds this year, continuously enhancing your favorite CB extensions:</p>
+<ul>
+<li><a href="https://www.joomlapolis.com/addons/cb-core-fields-ajax" target="_blank" rel="noopener">CB Core Fields Ajax 5.1.0</a>: Enhanced inline editing capabilities</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-privacy" target="_blank" rel="noopener">CB Privacy 7.0.3</a>: Strengthened data protection controls</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-auto-actions" target="_blank" rel="noopener">CB Auto Actions 9.3.0</a>: Expanded automation features</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-antispam" target="_blank" rel="noopener">CB AntiSpam 6.1.0</a>: Updated protection against evolving threats</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-connect" target="_blank" rel="noopener">CB Connect 8.0.2</a>: Improved social network integration</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-groupjive" target="_blank" rel="noopener">CB GroupJive 3.6.0</a>: Enhanced group management features</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-quickstart" target="_blank" rel="noopener">CB Quickstart 1.1.0</a>: Streamlined setup process</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-activity" target="_blank" rel="noopener">CB Activity 6.1.1</a>: Improved social engagement features</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-query-field" target="_blank" rel="noopener">CB Query Fields 6.2.2</a>: Enhanced database integration</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-last-views-tab" target="_blank" rel="noopener">CB Last Views Tab 3.3.3</a>: Improved profile tracking</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-profilebook" target="_blank" rel="noopener">CB ProfileBook 3.2.3</a>: Enhanced profile interactions</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-auto-welcome" target="_blank" rel="noopener">CB Auto Welcome 2.0.5</a>: Improved user onboarding</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-footer-removal" target="_blank" rel="noopener">CB Footer Removal 2.0.3</a>: Greater customization options</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-field-groups" target="_blank" rel="noopener">CB Field Groups 2.1.2</a>: Enhanced field management</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-author-bot" target="_blank" rel="noopener">CB Author Bot 2.0.3</a>: Improved author integration</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-gravatar-field" target="_blank" rel="noopener">CB Gravatar Field 2.2.3</a>: Enhanced avatar support</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-reconfirm-email" target="_blank" rel="noopener">CB Reconfirm Email 4.2.3</a>: Strengthened email verification</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="noopener">CB Paid Subscriptions 4.8.0</a>: Enhanced payment processing</li>
+<li><a href="https://www.joomlapolis.com/addons/cb-user-search" target="_blank" rel="noopener">CB User Search 1.0.1</a>: Improved user discovery</li>
+</ul>
+<p><strong>Full Joomla Compatibility</strong></p>
+<p>All our releases are fully tested and compatible with the latest Joomla versions, including the recent Joomla 5.2.5 and 4.4.13 security releases and preparing for the upcoming Joomla 5.3.0.</p>
+<p><strong>Stay Updated with an Active Membership</strong></p>
+<p>Don't miss out on these powerful updates! <a href="https://www.joomlapolis.com/memberships">Active subscribers</a> get immediate access to all releases, ensuring their communities benefit from the latest features and security updates. <a href="https://www.joomlapolis.com/subscriptions">Your subscription</a> supports our continuous development and helps shape the future of Community Builder.</p>
+<p><strong>Get Started Today</strong></p>
+<p>Ready to enhance your community? <a href="https://www.joomlapolis.com/memberships">Subscribe now</a> to access all these amazing features and our professional support team. Join the thousands of website owners who trust Community Builder for their online communities!</p>]]></description>
+			<category>News</category>
+			<pubDate>Tue, 15 Apr 2025 12:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Important Release: Community Builder 2.10 Now Fully Compatible with Joomla 5.2.3 – Dark Mode and More!</title>
+			<link>https://www.joomlapolis.com/news/19083-community-builder-2-10-0-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19083-community-builder-2-10-0-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/jpnewsletter/jpn202502/CB_2.10_released_952.webp" alt="Community Builder 2.10 firework: A crowd of people looking at a firework at a lake. In the fireworks, CB 2.10 is written with the firework sparkles" width="952" height="544" loading="lazy"></p><p>We are excited to unveil <strong>Community Builder 2.10.0</strong>, a major update packed with essential fixes, new features, and an important <strong>Joomla 5.2.3 compatibility improvement</strong> to enhance your Community Management.</p>
+<p>The highlight of this release is the addition of <strong>Dark Mode Support</strong> for Joomla 5, offering a sleek and visually comfortable interface for your administration users. For a detailed explanation of Dark Mode implementation, visit <a href="https://www.joomlapolis.com/blog/kyle/19081-dark-mode" target="_new" rel="noreferrer">Kyle's latest blog post about Dark Mode in CB admin area</a>.</p>
+<p>Importantly, this update addresses a significant issue caused by a password reset API break in Joomla 5.2.3, which previously prevented users from resetting their passwords. With <strong>Community Builder 2.10.0</strong>, password resets are fully functional again, ensuring seamless account recovery for your community members.</p>
+<p>Here is an overview of the key compatibility enhancements, new features, and bug fixes included in this update:</p>
+<p><strong>Important Compatibility Enhancement for Joomla 5.2.3:</strong></p>
+<ul>
+<li><strong>Reset Password Fix:</strong> Resolved a Joomla compatibility issue preventing password resets in Joomla 5.2.3, ensuring users can recover their accounts when needed.  <a href="https://forge.joomlapolis.com/issues/9583" target="_blank" rel="noopener">#9583</a>.</li>
+</ul>
+<p><strong>Main New Features:</strong></p>
+<ol>
+<li><strong>Dark Mode Support in Backend:</strong> Enhance user experience with a sleek dark interface, reducing eye strain and improving usability in low-light environments.  <a href="https://forge.joomlapolis.com/issues/9413" target="_blank" rel="noopener">#9413</a>.</li>
+<li><strong>Performance Optimizations:</strong> Implemented treeshaking for FontAwesome v6 shim, decreasing CSS load by approximately 75% and boosting site performance.  <a href="https://forge.joomlapolis.com/issues/9593" target="_blank" rel="noopener">#9593</a>.</li>
+<li><strong>Enhanced Compatibility Modes:</strong> Added optional compatibility modes for Bootstrap v5 and FontAwesome v6, providing greater flexibility in customizing the backend interface.  <a href="https://forge.joomlapolis.com/issues/9592" target="_blank" rel="noopener">#9592</a>.</li>
+<li><strong>Advanced Article Filtering:</strong> Introduced support for filtering CB Articles by language, streamlining content management for multilingual sites.  <a href="https://forge.joomlapolis.com/issues/9589" target="_blank" rel="noopener">#9589</a>.</li>
+<li><strong>Image Compression Control:</strong> Enabled the ability to override default image compression quality, allowing for optimized visuals and faster loading times.  <a href="https://forge.joomlapolis.com/issues/9580" target="_blank" rel="noopener">#9580</a>.</li>
+<li><strong>WebP Image Support:</strong> Added support for WebP format in image fields, improving image quality and reducing file sizes.  <a href="https://forge.joomlapolis.com/issues/9538" target="_blank" rel="noopener">#9538</a>.</li>
+<li><strong>Search Field Management by Title:</strong> Facilitated better management of search fields by allowing searches based on field titles.  <a href="https://forge.joomlapolis.com/issues/9499" target="_blank" rel="noopener">#9499</a>.</li>
+</ol>
+<p><strong>Important Bug Fixes:</strong></p>
+<ul>
+<li>Fixed the reset password failure issue in Joomla 5.2.3 to ensure seamless account management.  <a href="https://forge.joomlapolis.com/issues/9583" target="_blank" rel="noopener">#9583</a>.</li>
+<li>Resolved client-side image resizing problems that were passing incorrect images to BLOB files.  <a href="https://forge.joomlapolis.com/issues/9581" target="_blank" rel="noopener">#9581</a>.</li>
+<li>Corrected XML table filter errors caused by single value inputs, preventing query issues.  <a href="https://forge.joomlapolis.com/issues/9602" target="_blank" rel="noopener">#9602</a>.</li>
+<li>Ensured the Code Mirror editor saves properly in Joomla 5.2.3, enhancing the editing experience.  <a href="https://forge.joomlapolis.com/issues/9590" target="_blank" rel="noopener">#9590</a>.</li>
+<li>Improved CB Blogs storage for Joomla articles, ensuring complete and accurate article management.  <a href="https://forge.joomlapolis.com/issues/9497" target="_blank" rel="noopener">#9497</a>.</li>
+<li>Addressed mass mailer formatting issues in email bodies, ensuring consistent and professional communications.  <a href="https://forge.joomlapolis.com/issues/9482" target="_blank" rel="noopener">#9482</a>.</li>
+</ul>
+<p>For a comprehensive list of all 13 new feature enhancements and 11 bug fixes, please refer to the <a href="https://forge.joomlapolis.com/projects/cb/issues?query_id=256" target="_blank" rel="noopener">full changelog</a>.</p>
+<p>Community Builder 2.10.0 has been thoroughly tested and is fully compatible with Joomla versions 3.10, 4.4, and 5.2. Upgrade now to benefit from a more secure, efficient, and user-friendly community management system.</p>
+<p>Ensure your <strong><a href="https://www.joomlapolis.com/memberships">membership</a> remains active</strong> to access the latest <strong><a href="https://www.joomlapolis.com/addons">CB Add-Ons</a></strong>, guaranteeing optimal performance and security for your site.</p>
+<p>This is a highly recommended upgrade for all Joomla 5 sites to ensure full functionality and enhanced performance.</p>
+<p> </p>]]></description>
+			<category>News</category>
+			<pubDate>Mon, 17 Feb 2025 13:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>2025: Driving Innovation for Joomla Communities</title>
+			<link>https://www.joomlapolis.com/news/19080-2025-outlook</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19080-2025-outlook</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/jpnewsletter/jpn202501/2025-outlook.webp" alt="A group of people, seen from behind, gazes up at a starry night sky with the year &quot;2025&quot; formed by stars dust. A man wearing a yellow jacket is just behind them. In the background, snowy mountains and a colorful aurora borealis create a serene, festive atmosphere.  Image generated by AI." width="952" height="544" loading="lazy"></p><p>Welcome to 2025! At Joomlapolis, we're thrilled to embark on another year dedicated to innovation, growth, and outstanding support for our community of Joomla developers and community managers. <a href="https://www.joomlapolis.com/news/19079-2024-recap">Looking back at last year's accomplishments</a> only heightens our anticipation for the exciting developments ahead in 2025.</p>
+<p>This year, we've already released <strong>9 new versions</strong> of our flagship products: <strong><a href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener">Community Builder</a></strong> (3 releases already!), <strong><a href="https://www.joomlapolis.com/addons/cb-package-builder" target="_blank" rel="noopener">CB Package Builder</a></strong>, <a href="https://www.joomlapolis.com/addons/cb-paid-subscriptions"><strong>CB Paid Subscriptions</strong></a>, <strong><a href="https://www.joomlapolis.com/addons/cb-groupjive" target="_blank" rel="noopener">CB GroupJive</a></strong>, <strong><a href="https://www.joomlapolis.com/addons/cb-core-fields-ajax" target="_blank" rel="noopener">CB Core Ajax Fields</a></strong>, <strong><a href="https://www.joomlapolis.com/addons/cb-activity" target="_blank" rel="noopener">CB Activity</a></strong>, and <strong><a href="https://www.joomlapolis.com/addons/cb-antispam" target="_blank" rel="noopener">CB AntiSpam</a></strong>! These updates bring enhanced features, improved performance, and greater flexibility, empowering you to build and manage thriving Joomla communities.</p>
+<p>Our dedicated <a href="https://www.joomlapolis.com/memberships">paid subscribers</a> consistently enjoy exclusive access to the latest releases, ensuring you're always equipped with the most advanced tools and features to improve your Joomla sites. If you're not a paid subscriber, <strong><a href="https://www.joomlapolis.com/memberships" target="_blank" rel="noopener">Join our paid membership</a></strong> today and start enjoying these exclusive benefits!</p>
+<h2>What's on the Horizon for 2025</h2>
+<p>In our recent blog post, Kyle outlined our exciting plans for the year ahead. You can read more about it in <a href="https://www.joomlapolis.com/blog/kyle/19077-in-the-works" target="_blank" rel="noopener"><strong>his 2025 kickoff blog</strong></a>. These are already our plans for the first months of 2025, with more to come later, of course!</p>
+<p><strong><a href="https://www.joomlapolis.com/addons/cb-seo" target="_blank" rel="noopener">CB SEO</a></strong> is gearing up for a new stable release packed with groundbreaking SEO features. We're enhancing core schemas, adding new Joomla events to extend schema and OpenGraph, and expanding support to over 130 schema types! These enhancements will automate SEO processes, simplifying site optimisation like never before.</p>
+<p>Next on our roadmap is a major release of <strong><a href="https://www.joomlapolis.com/addons/cb-gallery" target="_blank" rel="noopener">CB Gallery</a></strong>. Building upon CB Activity's success, this update will introduce <strong>stored galleries</strong> that centralise configuration and management, significantly <strong>improving access controls</strong> and <strong>user experience</strong>.</p>
+<p>We're also preparing to unveil our <strong>CB 3.0</strong> development plans. After extensive testing and refining, we've charted an optimal path forward to enhance the core CB platform and all our plugins. Our goal is to make CB 3.0 an outstanding release, with improved capabilities, aesthetics, and user experience.</p>
+<p>And we are continuing to improve<strong> <a href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener">Community Builder</a></strong> (e.g. we just <a href="https://www.joomlapolis.com/blog/kyle/19081-dark-mode">added support for Joomla 5 dark mode</a>) and <a href="https://www.joomlapolis.com/addons/cb-editor-assistant"><strong>CB Editor Assistant</strong></a>.</p>
+<h2>Engage with Us</h2>
+<p>Enhance your Joomla experience by upgrading to a <a href="https://www.joomlapolis.com/memberships">Pro or Developer membership</a>! Your contributions help us deliver even more innovation and stellar support. <a href="https://www.joomlapolis.com/memberships">Explore our membership benefits</a> and help us exceed together our ambitious 2025 innovation goals.</p>
+<p>If you're already a paid member and wish to support even more our initiatives for 2025, consider <a href="https://www.joomlapolis.com/subscriptions" target="_blank" rel="noopener">upgrade or renew your membership today</a> and help us further enhance our offerings for the Joomla community.</p>
+<p>We're dedicated to building the best tools for our community, and your feedback is invaluable. What would you like to see from Joomlapolis in 2025? Are there new plugins or features you'd like to suggest for our existing tools? Share your ideas and goals with us, and let's make 2025 a year of collaborative success!</p>
+<p>Thank you for your continued support and enthusiasm. Together, let's make 2025 an extraordinary year for the Joomla ecosystem!</p>]]></description>
+			<category>News</category>
+			<pubDate>Fri, 31 Jan 2025 14:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>2024: A Year of Solid Innovation and Growth</title>
+			<link>https://www.joomlapolis.com/news/19079-2024-recap</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19079-2024-recap</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/jpnewsletter/jpn202412/2024-recap.webp" alt="A vibrant alpine scene at twilight features a diverse crowd of people in winter clothing, watching fireworks illuminate the sky above snow-capped mountains. The fireworks create the numbers &quot;2024&quot; in sparkling colors, symbolizing celebration and new beginnings. The atmosphere is festive, with glowing lanterns adding to the magical ambiance of the evening." width="952" height="544" loading="lazy"></p><p>Wow, what an active 2024 we've had at Joomlapolis! We counted a total of <strong>112 releases</strong> — averaging a release every second workday! — across all of our now <strong>34 CB Add-ons</strong>. This year has been packed with innovations, enhancements, and improvements, all aimed at empowering Joomla webmasters and community managers like you. Among these, we've rolled out <strong>6 major releases</strong> and introduced <strong>3 new Joomla extensions</strong>: <a href="https://www.joomlapolis.com/addons/cb-seo">CB SEO</a>, <a href="https://www.joomlapolis.com/addons/cb-user-search">CB User Search</a> and <a href="https://www.joomlapolis.com/addons/cb-editor-assistant">CB Editor Assistant</a>, significantly expanding our toolkit to better serve your needs.</p>
+<p>Our incredible community has been the backbone of our success. We have grown our user base to <strong>555,000 registered community builders</strong>. Wow! Your support, feedback, and enthusiasm have driven us to push boundaries and deliver top-notch solutions. We are deeply grateful for each and every one of you.</p>
+<p>Let's review the key milestones of 2024, giving you the opportunity to catch up on our <strong>15 most significant releases</strong> and Joomla's 3 important minor releases:</p>
+<h2>Winter 2024: Kicking Off with a Bang!</h2>
+<div class="row mb-4">
+<div class="col-12">
+<h3>1. CB Activity 6.0 Launched: Revolutionizing Community Engagement!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-activity" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202401/cb_activity_6_0_gallery_640.jpg" alt="CB Activity 6.0"> </a></div>
+<div class="col-md-8">
+<p>We began the year with a bang by launching <strong><a title="" href="https://www.joomlapolis.com/addons/cb-activity" target="_blank" rel="noopener">CB Activity 6.0</a></strong>, a comprehensive rewrite featuring over 30 innovative enhancements. This major update introduced a sleek, modern UI that aligns with the latest social media designs, making your community space more intuitive and visually appealing.</p>
+<p>Enhanced post creation tools, including live previews, quick mentions, and hashtags, foster more dynamic and engaging discussions. Additionally, the revamped location features support built-in maps and automatic location selection, enabling members to share their whereabouts seamlessly and create more meaningful connections within your community.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>2. CB QuickStart 1.1.0 &amp; CB Activity 6.0.1 Released: Smooth Beginnings for New Communities!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-quickstart" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/stories/blogs/krileon/cbactivity/600/post_location.jpg" alt="CB QuickStart 1.1.0"> </a></div>
+<div class="col-md-8">
+<p>Shortly after, we unveiled <strong><a title="" href="https://www.joomlapolis.com/addons/cb-quickstart" target="_blank" rel="noopener">CB QuickStart 1.1.0</a></strong>, seamlessly integrating the latest <strong><a title="" href="https://www.joomlapolis.com/addons/cb-activity" target="_blank" rel="noopener">CB Activity 6.0.1</a></strong>. This update ensures a hassle-free setup for new community sites, streamlining the installation process with pre-configured settings and the freshest features for immediate impact.</p>
+<p>Whether you're launching a new social networking platform or enhancing an existing Community Builder site, CB QuickStart 1.1.0 provides a solid foundation that saves you time and effort, allowing you to focus on building a thriving community from day one.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>3. Joomla 5.0.3, 4.4.3, and 3.10.15-ELTS Released: Strengthening Our Foundation!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202402/j503_640.jpg" alt="Community Builder 2.9.2"> </a></div>
+<div class="col-md-8">
+<p>In late February, <a href="https://www.joomlapolis.com/news/19040-joomla-5-0-3-joomla-4-4-3-joomla-3-10-15-elts"><strong>Joomla 5.0.3</strong>, <strong>4.4.3</strong>, and <strong>3.10.15-ELTS</strong></a> were released, focusing on enhancing security and performance. These updates ensure compatibility with our CB Add-Ons and provide a robust foundation for your websites, safeguarding them against potential threats and ensuring they run smoothly and efficiently.</p>
+<p>Staying up-to-date with these Joomla releases demonstrates our commitment to maintaining a secure and high-performing ecosystem for all our users.</p>
+</div>
+</div>
+<h2>Spring 2024: Blossoming Innovations!</h2>
+<div class="row mb-4">
+<div class="col-12">
+<h3>4. Joomla 5.1.0 and 4.4.4 Released: Enhancing User Experience!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/news/19042-joomla-5-1-joomla-4-4-4-released" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202404/j510_640.jpg" alt="Joomla 5.1.0"> </a></div>
+<div class="col-md-8">
+<p>In April, <a href="https://www.joomlapolis.com/news/19042-joomla-5-1-joomla-4-4-4-released"><strong>Joomla 5.1.0</strong> and <strong>4.4.4</strong></a> were released, bringing significant enhancements to user experience and site management. Joomla 5.1.0 introduced guided tour enhancements, improved multilingual menu management, and customizable email templates, making content management more intuitive and effective.</p>
+<p>These updates focus on streamlining your workflow, enhancing SEO capabilities, and improving overall site performance. Ensuring our CB Add-Ons remain fully compatible, we continue to provide a seamless experience for your Joomla sites.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>5. CB Package Builder 7.0.0 - Major Release: Mastering Digital Distribution!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-package-builder" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202405/cb-packager-7.0.0-downloads-screenshot-640.jpg" alt="CB Package Builder 7.0.0"> </a></div>
+<div class="col-md-8">
+<p>May saw the release of <strong><a title="" href="https://www.joomlapolis.com/addons/cb-package-builder" target="_blank" rel="noopener">CB Package Builder 7.0.0</a></strong>, the ultimate solution for presenting, managing, and distributing digital packages on Joomla. This major update introduced a host of new features, including smart authentication with Joomla download keys, tailored update management, and seamless integration with Joomla's XML versioning and checksums.</p>
+<p>Developers and administrators now enjoy unparalleled flexibility and control, allowing them to manage files and extensions with ease. The new Presets feature dynamically zips multiple packages into a single download, simplifying installations and updates for clients and users alike.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>6. CB AntiSpam 6.0.0 Launched: Defending Your Community with Style!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-antispam" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202405/cb-antispam-6.0.0-550.webp" alt="CB AntiSpam 6.0.0"> </a></div>
+<div class="col-md-8">
+<p>On May 30th, we introduced <strong><a title="" href="https://www.joomlapolis.com/addons/cb-antispam" target="_blank" rel="noopener">CB AntiSpam 6.0.0</a></strong>, a robust and privacy-compliant alternative to traditional CAPTCHA systems. This release not only enhances spam protection with advanced bot detection and HoneyPot methods but also aligns with stringent data privacy laws like GDPR.</p>
+<p>By integrating with providers such as hCaptcha and Cloudflare Turnstile, CB AntiSpam 6.0.0 ensures your users' data remains secure while maintaining a user-friendly experience. Say goodbye to intrusive CAPTCHAs and hello to seamless, secure interactions on your site!</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>7. CB 2.9.2 Released: Enhancing Compatibility and Performance!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202406/cb-2.9.2.webp" alt="Community Builder 2.9.2"> </a></div>
+<div class="col-md-8">
+<p>On June 12th, we rolled out <strong><a title="" href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener">Community Builder 2.9.2</a></strong>, bringing Bootstrap 5 &amp; FontAwesome 6 compatibility along with several new features and bug fixes. This update introduced advanced user management search, improved template loading toggles, and enhanced database checker accuracy.</p>
+<p>With these enhancements, Community Builder 2.9.2 ensures a more robust and visually appealing user experience across all supported Joomla versions, making it easier for administrators to manage their communities effectively.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>8. CB Paid Subscriptions 4.7.1 Released: Elevate Your Membership Experience!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/stories/cbsubs.jpg" alt="CB Paid Subscriptions 4.7.1"> </a></div>
+<div class="col-md-8">
+<p>By the end of June, <strong><a title="" href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="noopener">CB Paid Subscriptions 4.7.1</a></strong> was live, featuring 18 improvements including enhanced plan options, flexible pricing displays, and updated payment gateway integrations. This update introduced dynamic option changes, allowing plan modifications without requiring renewals, and expanded email customization with new substitution options.</p>
+<p>These enhancements provide greater flexibility and a smoother user experience for managing subscriptions, enabling site owners to offer more tailored membership plans and engage more effectively with their user base.</p>
+</div>
+</div>
+<h2>Summer 2024: Sizzling Releases!</h2>
+<div class="row mb-4">
+<div class="col-12">
+<h3>9. CB SEO 1.0 for Joomla Launched: Boost Your Visibility with Ease!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-seo" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/products/cbseo/2024/opengraph_twitter_example.webp" alt="CB SEO 1.0"> </a></div>
+<div class="col-md-8">
+<p>August was marked by the launch of <strong><a title="" href="https://www.joomlapolis.com/addons/cb-seo" target="_blank" rel="noopener">CB SEO 1.0</a></strong>, a powerful plugin designed to enhance your site's visibility on search engines and social media. With automated metadata management, the plugin simplifies SEO tasks, allowing you to focus on creating great content.</p>
+<p>Key features include support for schema types like Product, SoftwareApplication, WebApplication, and MobileApplication, as well as enhanced social media sharing with OpenGraph tags and Twitter Cards. CB SEO 1.0 makes optimizing your Joomla site easier than ever, driving more traffic and engagement without the hassle.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>10. CB 2.9.3 Released: Bringing Even More Features!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202408/cb-2.9.3.webp" alt="CB 2.9.3"> </a></div>
+<div class="col-md-8">
+<p>On August 28th, we released <strong><a title="" href="https://www.joomlapolis.com/community-builder" target="_blank" rel="noopener">CB 2.9.3</a></strong>, introducing new functionalities and improvements to further enhance your Community Builder experience. This update includes advanced security features, improved plugin integrations, and user interface enhancements that make managing your community more intuitive and efficient.</p>
+<p>With CB 2.9.3, administrators can expect a more streamlined workflow, enhanced security protocols, and a host of new tools designed to foster better user engagement and community growth.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>11. CB AntiSpam 6.1.0 Released: Next-Level Protection for Your Site!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-antispam" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/products/cbantispam/2024/captcha_modes.webp" alt="CB AntiSpam 6.1.0"> </a></div>
+<div class="col-md-8">
+<p>September welcomed <strong><a title="" href="https://www.joomlapolis.com/addons/cb-antispam" target="_blank" rel="noopener">CB AntiSpam 6.1.0</a></strong>, enhancing our spam protection capabilities with advanced bot detection and improved user-friendly experiences. This release introduced optional integrations with AbuseIPDB and CrowdSecCTI, providing robust defenses against malicious IPs.</p>
+<p>Additionally, the update improved forum security by preventing replies to outdated topics, maintaining a spam-free environment and enhancing your site's SEO by keeping relevant discussions at the forefront.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>12. CB User Search 1.0 for Joomla 4 and 5 Launched: Find Users Faster and Smarter!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-user-search" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/products/cbsearchbot/2024/showcase.webp" alt="CB User Search 1.0"> </a></div>
+<div class="col-md-8">
+<p>Also in September, <strong><a title="" href="https://www.joomlapolis.com/addons/cb-user-search" target="_blank" rel="noopener">CB User Search 1.0</a></strong> was introduced, offering advanced search features for user profiles. Leveraging Joomla's latest Smart Search capabilities, this plugin provides blazing-fast, indexed search results that enhance user engagement and site navigability.</p>
+<p>Features include customizable search criteria, personalized search outputs, and efficient user profile management. CB User Search 1.0 operates independently on Joomla 4 and 5, making it a valuable addition for any Joomla website seeking advanced user search capabilities.</p>
+</div>
+</div>
+<h2>Autumn 2024: Harvesting Achievements!</h2>
+<div class="row mb-4">
+<div class="col-12">
+<h3>13. CB GroupJive 3.6.0 Launched: Bringing Groups to Life!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-groupjive" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/products/cbgroupjive/gjbanner2.gif" alt="CB GroupJive 3.6.0"> </a></div>
+<div class="col-md-8">
+<p>October featured the release of <strong><a title="" href="https://www.joomlapolis.com/addons/cb-groupjive" target="_blank" rel="noopener">CB GroupJive 3.6.0</a></strong>, enhancing user interaction and community organization with new events management and advanced search integrations. This update introduced a comprehensive Events Page, allowing users to browse and search events effortlessly, and the new GroupJive Module for a global view of events.</p>
+<p>Dynamic default logos and canvas features added a personal touch to each group, while the centralized group join approval system streamlined user management. These features foster greater participation and streamline group management, making your Joomla site more interactive and engaging.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>14. Joomla 5.2.0 and 4.4.9 Released: Enhancing User Experience and Maintenance!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/news/19066-joomla-5-2-0-joomla-4-4-9-released" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202410/j520_640.webp" alt="Joomla 5.2.0"> </a></div>
+<div class="col-md-8">
+<p>On October 17th, <a href="https://www.joomlapolis.com/news/19066-joomla-5-2-0-joomla-4-4-9-released"><strong>Joomla 5.2.0</strong> and <strong>4.4.9</strong></a> were released, bringing significant user experience improvements and maintenance updates. Joomla 5.2.0 introduced guided tour enhancements, enhanced multilingual menu management, and customizable email templates, making content management more intuitive and effective.</p>
+<p>These releases focus on streamlining your workflow, enhancing SEO capabilities, and improving overall site performance. Ensuring our CB Add-Ons remain fully compatible, we continue to provide a seamless experience for your Joomla sites.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>15. CB Package Builder 8.0 Released: Revolutionize Your Joomla Downloads!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-package-builder" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/stories/blogs/krileon/cbpkb/800/history_cms_statistics.webp" alt="CB Package Builder 8.0"> </a></div>
+<div class="col-md-8">
+<p>December marked the release of <strong><a title="" href="https://www.joomlapolis.com/addons/cb-package-builder" target="_blank" rel="noopener">CB Package Builder 8.0</a></strong>, the latest evolution in digital file management for Joomla. This major update introduced new smart authentication features, user-friendly file management interfaces, and enhanced security protocols to ensure your digital packages are both accessible and protected.</p>
+<p>With CB Package Builder 8.0, developers and administrators can effortlessly manage and distribute digital content, ensuring a smooth and efficient user experience. The enhanced features provide greater control over file access and streamline the distribution process, making it easier than ever to manage your digital assets.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>16. CB Auto Actions 9.3.0 Released: Automate and Elevate Your Workflows!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-auto-actions" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/jpnewsletter/jpn202410/cb-auto-actions-9-3-0-example-email-action.webp" alt="CB Auto Actions 9.3.0"> </a></div>
+<div class="col-md-8">
+<p>Later in October, <strong><a title="" href="https://www.joomlapolis.com/addons/cb-auto-actions" target="_blank" rel="noopener">CB Auto Actions 9.3.0</a></strong> was launched, simplifying Joomla tasks and workflows with enhanced automation tools. This update introduced the Trigger Helper for easy setup, seamless action chaining for multi-step processes, and simple condition checks for precision user updates.</p>
+<p>Additionally, effortless image management and secure data sharing with Joomla API Tokens were added, along with improved alias management and better JSON handling. CB Auto Actions 9.3.0 enables you to automate repetitive tasks efficiently, allowing you to focus on growing your community.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>17. CB Paid Subscriptions 4.8.0 Released: Customize and Promote with Ease!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/stories/cbsubs.jpg" alt="CB Paid Subscriptions 4.8.0"> </a></div>
+<div class="col-md-8">
+<p>November saw the release of <strong><a title="" href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="noopener">CB Paid Subscriptions 4.8.0</a></strong>, offering expanded email customization and enhanced promotion support. This update introduced enhanced plan options with flexible pricing, advanced selection methods, and diverse field types for more detailed subscription configurations.</p>
+<p>Improved promotions now support automatic recurring payments, and expanded email substitutions allow for more personalized communication. These updates provide site owners with greater flexibility in managing subscriptions and engaging with their user base, ensuring a more tailored and effective membership experience.</p>
+</div>
+</div>
+<div class="row mb-4">
+<div class="col-12">
+<h3>18. CB Editor Assistant 1.0 and 1.1: Your New Writing Assistant, integrated in Joomla!</h3>
+</div>
+<div class="col-md-4"><a title="" href="https://www.joomlapolis.com/addons/cb-editor-assistant" target="_blank" rel="noopener"> <img class="img-fluid w-100" src="https://www.joomlapolis.com/images/products/cbeditorassistant/2024/examples-small/creative-reinvent-article-garden-gloves.png" alt="CB Editor Assistant 1.0 and 1.1"> </a></div>
+<div class="col-md-8">
+<p>Concluding the year, <strong><a title="" href="https://www.joomlapolis.com/addons/cb-editor-assistant" target="_blank" rel="noopener">CB Editor Assistant 1.0 and 1.1</a></strong> were launched, revolutionizing content creation across Joomla versions 3, 4, and 5. This AI-powered writing companion makes it easier than ever to produce compelling and professional-grade content, introducing universal Joomla compatibility, multi-platform content conversion, and enhanced user-friendly features.</p>
+<p>Whether you're a busy marketer, a content writer, or a business owner, this tool transforms content creation from a challenge into a delightful, efficient experience. With features like automated metadata management and improved social media sharing, CB Editor Assistant 1.1 helps you communicate more effectively across multiple channels.</p>
+</div>
+</div>
+<h2>A Proud Year Together</h2>
+<p>As we reflect on 2024, we're proud of the strides we've made in enhancing the Joomla ecosystem. From robust security updates and advanced user management tools to innovative SEO solutions and seamless automation, our releases have been designed to support and boost your community-building efforts.</p>
+<p>A heartfelt thank you to our amazing community for your unwavering support. We would especially like to extend our gratitude to our Pro, Dev, and Business Members and Donators for your financial support, which has been instrumental in driving our innovations forward. <a title="" href="https://www.joomlapolis.com/memberships" target="_blank" rel="noopener">Join our Memberships</a> to continue benefiting from our latest tools and support our ongoing work.</p>
+<p>Here's to a successful year and an even more exciting 2025 ahead!</p>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 23 Jan 2025 14:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>CB Editor Assistant 1.1: Your Universal AI Writing Companion for Joomla 3, 4, and 5!</title>
+			<link>https://www.joomlapolis.com/news/19076-cb-editor-assistant-1-1-now-for-joomla-3-4-and-5</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19076-cb-editor-assistant-1-1-now-for-joomla-3-4-and-5</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/products/cbeditorassistant/2024/examples-small/creative-reinvent-article-garden-gloves.png" alt="User Interface of CB Editor Assistant showing a proposal for a creative rewrite of a product description for gardening gloves, emphasizing comfort and protection for hands while gardening, with options to improve or rewrite the text." width="564" height="469" loading="lazy"></p><p>Introducing <strong>CB Editor Assistant 1.1</strong> – your ultimate AI-powered writing ally that transforms content creation from a challenge into a delightful, efficient experience across <strong>all Joomla versions!</strong></p>
+<p>Imagine having a smart assistant that understands your content needs, helping you craft compelling text with just a click. Whether you're a busy marketer, a content writer struggling with writer's block, or a business owner seeking professional-grade content, CB Editor Assistant is designed to supercharge your digital storytelling.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Why CB Editor Assistant is a Game-Changer</h2>
+<p>Content creation can be time-consuming and challenging. CB Editor Assistant eliminates these barriers by providing powerful, intuitive AI-driven tools that work seamlessly within your Joomla environment.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Universal Joomla Compatibility: Joomla 3, 4, and 5!</h2>
+<p>Breaking barriers! CB Editor Assistant now offers native support for <strong>Joomla 3, 4, and 5</strong>. No matter which Joomla version you're running, our AI writing tool operates smoothly, ensuring you can upgrade your content strategy without compatibility concerns.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Multi-Platform Content Conversion</h2>
+<p>Transform your content effortlessly across different platforms. Convert a single piece of text into ready-to-post formats for Twitter, Facebook, LinkedIn, Email, Letters, and more – all with one click!</p>
+<p>These enhancements make CB Editor Assistant more versatile and powerful than ever, helping you communicate more effectively across multiple channels.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Real-World Impact</h2>
+<p>Imagine writing an article and instantly creating variations for social media, email newsletters, and blog posts. Or transform technical documentation into reader-friendly content without hours of manual editing. That's the power of CB Editor Assistant.</p>
+<p>In release 1.1, we've introduced Joomla 3 and 4 native compatibility (no CB required), added platform content conversion capabilities, and resolved minor cosmetic bugs, ensuring a smoother, more refined user experience. Our commitment is to provide a tool that not only works perfectly but feels intuitive and enjoyable to use.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Your Content, Transformed</h2>
+<p>Ready to experience the future of content creation? Upgrade to CB Editor Assistant 1.1 and unlock a world of AI-powered writing possibilities.</p>
+<p>Visit our <strong><a href="https://www.joomlapolis.com/addons/cb-editor-assistant">AI Writing Assistant for Joomla</a></strong> to explore the full range of features that make CB Editor Assistant an indispensable tool for modern content creators. Try it out for free on our <a href="https://www.joomlapolis.com/addons/cb-editor-assistant">Live Demo</a>, or directly on your own site. Or read its own self-made initial announcement: <a href="https://www.joomlapolis.com/news/19073-cb-editor-assistant-1-0-0-released-ai-joomla-plugin-writes-its-own-announcement"><em>Unveiling CB Editor Assistant 1.0.0 — The Joomla AI Plugin That Writes Its Own Story!</em></a>. Even this article was written 95% by CB Editor Assistant!</p>
+<p>🎄 Holiday Special: <strong>✍️ 5-Day Free Trial</strong> + <strong>🎯 Save up to 30%</strong>! Hurry, this offer ends very soon and is limited to the first 50 users! Don't miss this chance to revolutionize your content creation.</p>]]></description>
+			<category>News</category>
+			<pubDate>Mon, 23 Dec 2024 14:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Revolutionize Your Joomla Downloads with CB Package Builder 8.0!</title>
+			<link>https://www.joomlapolis.com/news/19075-cb-package-builder-8-0-joomla-downloads</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19075-cb-package-builder-8-0-joomla-downloads</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/stories/blogs/krileon/cbpkb/800/history_cms_statistics.webp" alt="A pie chart titled &quot;CMS Usage&quot; shows the distribution of different versions of Joomla. The chart is divided into four segments: a large red segment representing Joomla 5.0 with 51 users, a blue segment for Joomla 4.0 with 21 users, a small green segment for Joomla 3.0 with 3 users, and an orange segment for Unknown with 1 user." width="415" height="253" loading="lazy"></p><p>We are thrilled to introduce <strong>CB Package Builder 8.0</strong>, the ultimate solution for <strong>presenting, managing, and distributing your digital packages on Joomla</strong>. Designed to streamline the process of managing files and Joomla extensions, CB Package Builder provides unmatched flexibility and control, making it indispensable for developers and administrators managing multiple files downloads, client sites or custom extensions.</p>
+<p>Imagine simplifying your life by having complete control over what files, packages, or Joomla extensions each client site can access and update. Additionally, CB Package Builder's robust site key authentication ensures that your digital assets are securely managed, delivering peace of mind when rolling out updates or distributing components.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">What Makes CB Package Builder Indispensable?</h2>
+<p>CB Package Builder transforms your digital files into well-presented, secure, manageable packages. Each package can be finely tailored with user CB field-based conditions, honoring Joomla's ACL restrictions and integrating seamlessly with CBSubs for subscription-based access.</p>
+<p>Need to deploy multiple files, packages, or extensions together? No problem! The Presets feature dynamically zips multiple packages into a single download, simplifying installations and updates.</p>
+<p>As a great example, <strong>all our product pages</strong> are entirely made and rendered by CB Package Builder, including our <a href="https://www.joomlapolis.com/addons">CB Add-Ons overview page</a>, all our product pages, including our newest Joomla extension, <a href="https://www.joomlapolis.com/addons/cb-editor-assistant">CB Editor Assistant</a>, as well as our <a href="https://www.joomlapolis.com/downloads">Downloads page</a>.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Key New Features in Version 8.0</h2>
+<p><strong>1. Smart Authentication with Joomla Download Keys</strong>: Automate the delivery of updates and downloads confidently to the right users, minimizing manual work while enhancing security through site key authentication. <a href="https://forge.joomlapolis.com/issues/9508">[9508]</a></p>
+<p><strong>2. Tailored Update Management</strong>: Enjoy the flexibility to choose software versions that meet your clients' site or needs, reducing complexity. <a href="https://forge.joomlapolis.com/issues/9526">[9526]</a></p>
+<p><strong>3. Seamless Integration with Joomla</strong>: Achieve a smoother operation with improved Joomla XML versioning and checksums, ensuring updates happen automatically, resulting in less downtime and simplified administration. <a href="https://forge.joomlapolis.com/issues/9536">[9536]</a></p>
+<p><strong>4. User Empowerment</strong>: Empower clients by letting them manage their own site keys activations, reducing your workload and allowing them more control over their setups. <a href="https://forge.joomlapolis.com/issues/9507">[9507]</a></p>
+<p><strong>5. Comprehensive Joomla major version Insights</strong>: Obtain valuable data about how your extensions are used across major Joomla versions, enabling more informed decisions and strategic planning. <a href="https://forge.joomlapolis.com/issues/9542">[9542]</a></p>
+<p>These updates, along with numerous enhancements, ensure CB Package Builder remains the most efficient tool for Joomla package management.</p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Explore the Full Potential</h2>
+<p>Upgrade to CB Package Builder 8.0 today and experience unparalleled control and efficiency in managing your Joomla extensions. For detailed insights, consult <strong><a href="https://www.joomlapolis.com/blog/kyle/19074-cb-package-builder-8-0-0">Kyle's Blog</a></strong> to explore the latest features and how they can benefit your workflow.</p>
+<p>Visit our <strong><a href="https://www.joomlapolis.com/addons/cb-package-builder">product page</a></strong> for comprehensive details about all the new functionalities that CB Package Builder offers. Ready to maximize your management capabilities? Secure your upgrade with a Developer Membership or existing subscription, and enjoy direct updates via your CMS's Plugin Management.</p>
+<p>Don't miss out on these powerful new capabilities—reinforce your Joomla site's functionality today! Visit our <strong><a href="https://www.joomlapolis.com/memberships">memberships page</a></strong> to upgrade and access these cutting-edge features.</p>]]></description>
+			<category>News</category>
+			<pubDate>Tue, 17 Dec 2024 14:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Unveiling CB Editor Assistant 1.0.0 — The Joomla AI Plugin That Writes Its Own Story!</title>
+			<link>https://www.joomlapolis.com/news/19073-cb-editor-assistant-1-0-0-released-ai-joomla-plugin-writes-its-own-announcement</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19073-cb-editor-assistant-1-0-0-released-ai-joomla-plugin-writes-its-own-announcement</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/products/cbeditorassistant/2024/Screenshot-CB-Editor-Self-Announcement.webp" alt="Screenshot of CB Editor Assistant writing its own front-page announcement article, based on CB SEO 1.0 announcement and the product page, with first an analysis and structure planning" width="1135" height="905" loading="lazy"></p><p>Welcome to a landmark moment in content assistance history — the release of <strong>CB Editor Assistant 1.0.0</strong>! This is not just any launch; it's the unveiling of a tool so advanced, it has actually crafted this announcement itself. Step into a world where your content practically writes itself, and let's explore this groundbreaking addition to your Joomla toolbox.</p>
+<h3>Meet the "Meta-Scribe": A Tool Announcing Itself</h3>
+<p><strong>CB Editor Assistant 1.0.0</strong> brings a touch of sci-fi to your everyday content creation. Imagine a tool that can draft, refine, and enhance any text across your Joomla site in minutes. With the press of a button, witness your content elevate to professional standards effortlessly. This smart assistant is about empowering YOU — ensuring every word you publish resonates with clarity and impact.</p>
+<h3>Boost Efficiency and Creativity</h3>
+<p>Let’s talk productivity: <strong>CB Editor Assistant</strong> triples your writing speed, allowing you to finish drafts in mere minutes. Need instant enhancement? Explore dozens of automatic improvements tailored to elevate your message. And with the <strong>Bulk Processing</strong> feature, enhance multiple sections simultaneously, bringing consistency and polish to your entire site.</p>
+<h3>Enhance SEO and Audience Engagement</h3>
+<p>Drive traffic like never before! <strong>CB Editor Assistant</strong> crafts content that search engines and audiences adore. With AI-enhanced meta descriptions and SEO-optimized text, your site climbs the ranks while captivating readers with engaging, high-quality articles. Watch your click-through rates soar with compelling titles and descriptions that invite exploration.</p>
+<h3>Professional-level Content at Your Fingertips</h3>
+<p>Transform your content from mundane to magnificent with our <strong>Smart Chat Assistant</strong>. Get expert refinements through natural conversation, maintaining your brand's voice across all material. Enjoy flawless grammar, consistent style, and persuasive calls-to-action that turn visitors into loyal customers.</p>
+<h3>Seamless Integration for Every User</h3>
+<p>Installing <strong>CB Editor Assistant</strong> is a breeze. Once integrated, it feels like a natural extension of Joomla 4 and 5 — no additional Community Builder required. Improve every page element seamlessly with the one-click "Improve All" mode, all without leaving your Joomla environment.</p>
+<h3>Act Now: Exclusive Black Friday Offer</h3>
+<p>Excited to try it? Join our vibrant community by checking out our <a href="https://www.joomlapolis.com/addons/cb-editor-assistant">product page</a> and discover the special Black Friday deal. Don’t miss this chance to lock in life-long savings on subscription rates by purchasing directly <a href="https://www.joomlapolis.com/profile/pluginclass/cbpaidsubscriptions?do=displayplans&amp;plans=1s-67s"><strong>here</strong></a>. Embrace the future of content creation with CB Editor Assistant 1.0.0.</p>
+<p>In a fascinating twist, this very narrative has been self-generated by CB Editor Assistant, showcasing the marvel of automation improving our Joomla experience. Dive into what feels like the dawn of a new era with this innovative tool. Experience the blend of creativity and technology, exclusively tailored for Joomla users.</p>]]></description>
+			<category>News</category>
+			<pubDate>Tue, 26 Nov 2024 11:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>CB Paid Subscriptions 4.8.0: Enhanced Flexibility and User Experience</title>
+			<link>https://www.joomlapolis.com/news/19071-cbsubs-4-8-0-released</link>
+			<guid isPermaLink="true">https://www.joomlapolis.com/news/19071-cbsubs-4-8-0-released</guid>
+			<description><![CDATA[<p><img src="https://www.joomlapolis.com//images/stories/cbsubs.jpg" alt="A similing women points at the end of a graph in front of her, with Joomla, CB, CBSubs, users, a cash register and money all linked together" width="521" height="343" loading="lazy"></p><p><span>We're excited to announce the release of CB Paid Subscriptions 4.8.0, a significant update that brings enhanced flexibility and improved user experience to our popular Joomla membership extension.</span><span class="mt-md block"></span></p>
+<p><span>CB Paid Subscriptions is the go-to solution for transforming your Joomla website into a subscription-based platform. Whether you're offering premium content, services, or products, this extension provides comprehensive control over user access, payment processing, and subscription management.</span></p>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Key New Features</h2>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Enhanced Plan Options</h3>
+<p><span>The star of this release is the revamped <strong>Plan Options</strong> system, offering <strong>unprecedented flexibility</strong> in <strong>subscription customization</strong>:</span></p>
+<ol class="marker:text-textOff list-decimal pl-8">
+<li><span> </span><span><strong>Flexible Option Pricing</strong>: Implement pricing options that only apply to the initial price, giving you more control over promotional offers and introductory rates <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9067" target="_blank" rel="nofollow noopener">[9067]</a>.</span><span> </span></li>
+<li><span> </span><span><strong>Advanced Selection Methods</strong>: Utilize radio buttons and radio grids for price selection, providing a more intuitive user interface for complex pricing structures <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9056" target="_blank" rel="nofollow noopener">[9056]</a>.</span><span> </span></li>
+<li><span> </span><span><strong>Diverse Field Types</strong>: New support for <strong>text</strong> fields <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9510" target="_blank" rel="nofollow noopener">[9510]</a>, <strong>dropdown multi-select</strong> <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9511" target="_blank" rel="nofollow noopener">[9511]</a>, and <strong>number</strong> fields <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9512" target="_blank" rel="nofollow noopener">[9512]</a> allows for more detailed and varied option configurations.</span><span> </span></li>
+<li><span><strong>Collect additional information</strong>: Add non-price-modifying options, perfect for <strong>gathering user details or preferences</strong> <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9513" target="_blank" rel="nofollow noopener">[9513]</a>.</span><span> </span></li>
+<li><span> </span><span><strong>Dynamic Option Changes</strong>: Change plan options without requiring a renewal, offering more flexibility to your subscribers <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9514" target="_blank" rel="nofollow noopener">[9514]</a>.</span><span> </span></li>
+</ol>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Improved Promotions and Language Support</h3>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span> </span><span><strong>Automatic Recurring Payments</strong>: Promotions can now imply auto-recurring payment types, streamlining the subscription process and rewarding loyalty <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/9455" target="_blank" rel="nofollow noopener">[9455]</a>.</span><span> </span></li>
+<li><span> </span><span><strong>Enhanced Language Support</strong>: Implement option-specific language keys for value strings, allowing for more precise localization <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/8992" target="_blank" rel="nofollow noopener">[8992]</a>.</span><span> </span></li>
+</ul>
+<h3 class="mb-2 mt-6 text-lg first:mt-3">Expanded Email Customization</h3>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span><strong>Additional Email Substitutions</strong></span><span>: Enjoy greater flexibility in customizing emails with new substitution options for presentation emails, CBSubs mailer, and CBSubs emails</span><span> <a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://forge.joomlapolis.com/issues/3654" target="_blank" rel="nofollow noopener">[3654]</a></span><span>.</span></li>
+</ul>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Benefits for Site Owners and Subscribers</h2>
+<p><span>These new features bring several advantages:</span></p>
+<ul class="marker:text-textOff list-disc pl-8">
+<li><span><strong>Increased Flexibility</strong></span><span>: Tailor your subscription plans with more precision to meet diverse user needs.</span></li>
+<li><span><strong>Improved User Experience</strong></span><span>: Offer a more intuitive selection process for complex subscription options.</span></li>
+<li><span><strong>Enhanced Communication</strong></span><span>: Customize your emails more effectively to engage with your subscribers.</span></li>
+<li><span><strong>Streamlined Management</strong></span><span>: Make changes to subscription options without disrupting existing memberships.</span></li>
+</ul>
+<h2 class="mb-2 mt-6 text-lg first:mt-3">Upgrading and Learning More</h2>
+<p><span></span><span>To take advantage of these new features and improvements, we strongly recommend upgrading to CB Paid Subscriptions 4.8.0.<span class="mt-md block"></span></span></p>
+<p><span>For an in-depth look at the new Options integration features, be sure to check out <strong>Kyle's blog</strong> post: <strong><a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://www.joomlapolis.com/blog/kyle/19070-cbsubs-options-new-fields" target="_blank" rel="nofollow noopener">CBSubs Options: New Fields</a></strong>.</span></p>
+<p><span><span class="mt-md block"></span>For more details about CB Paid Subscriptions and how it can transform your Joomla site, visit our <strong><a class="break-word hover:text-super hover:decoration-super dark:hover:text-superDark dark:hover:decoration-superDark underline decoration-from-font underline-offset-1 transition-all duration-300" href="https://www.joomlapolis.com/addons/cb-paid-subscriptions" target="_blank" rel="nofollow noopener">product page</a></strong>.</span></p>
+<p><span>Ready to upgrade? With a CB Paid Subscriptions or a <strong><a href="https://www.joomlapolis.com/memberships">Developer Membership</a></strong> you can upgrade or install CB Paid Subscriptions 4.8.0 directly from your website in CB Plugin Management today.</span></p>
+<p><span>Empower your membership site with these new capabilities and offer your subscribers a more tailored experience!</span></p>]]></description>
+			<category>News</category>
+			<pubDate>Thu, 14 Nov 2024 14:00:00 +0000</pubDate>
+		</item>
+	</channel>
+</rss>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 5.3.2 -->
+<form>
+    <fields addpath="administrator/components/com_schuweb_sitemap/elements">
+        <field
+            id="id"
+            name="id"
+            type="hidden"
+            label="SCHUWEB_SITEMAP_ID_LABEL"
+            size="10"
+            default="0"
+            required="true"
+            readonly="true"/>
+
+        <field
+            id="title"
+            name="title"
+            type="text"
+            label="JGLOBAL_TITLE"
+            description="JFIELD_TITLE_DESC"
+            class="inputbox input-xlarge"
+            labelclass="control-label"
+            size="30"
+            required="true" />
+
+        <field
+            id="alias"
+            name="alias"
+            type="text"
+            label="JFIELD_ALIAS_LABEL"
+            description="JFIELD_ALIAS_DESC"
+            class="inputbox"
+            labelclass="control-label"
+            size="30"
+            default=""/>
+
+        <field
+            id="introtext"
+            name="introtext"
+            type="editor"
+            class="inputbox"
+            labelclass="control-label"
+            label="SCHUWEB_SITEMAP_INTROTEXT_LABEL"
+            description="SCHUWEB_SITEMAP_INTROTEXT_DESC"
+            filter="safehtml"
+            default=""/>
+
+        <field
+            id="is_default"
+            name="is_default"
+            type="hidden"
+            class="inputbox"
+            size="1"
+            default="0" />
+
+        <field
+            id="state"
+            name="state"
+            type="list"
+            label="JSTATUS"
+            description="JFIELD_PUBLISHED_DESC"
+            class="inputbox"
+            labelclass="control-label"
+            size="1"
+            default="1">
+            <option
+                value="1">
+                JPUBLISHED</option>
+            <option
+                value="0">
+                JUNPUBLISHED</option>
+        </field>
+
+        <field
+            id="created"
+            name="created"
+            type="calendar"
+            label="SCHUWEB_SITEMAP__CREATED_LABEL"
+            description="SCHUWEB_SITEMAP__CREATED_DESC"
+            class="inputbox"
+            labelclass="control-label"
+            size="16"
+            format="%Y-%m-%d %H-%M-%S" />
+
+        <field
+            id="access"
+            name="access"
+            type="accesslevel"
+            label="JFIELD_ACCESS_LABEL"
+            description="JFIELD_ACCESS_DESC"
+            class="inputbox"
+            labelclass="control-label"
+            size="1" />
+
+        <field
+            name="selections"
+            type="list"
+            label="SCHUWEB_SITEMAP__MENUASSIGMENT_LABEL"
+            description="SCHUWEB_SITEMAP__MENUASSIGMENT_DESC"
+            class="inputbox"
+            multiple="multiple"/>
+
+        <field
+            id="selections_priority"
+            name="selections_priority"
+            type="hidden"
+            class="inputbox"
+            labelclass="control-label"
+            multiple="multiple"
+            size="5"/>
+
+        <field
+            id="selections_changefreq"
+            name="selections_changefreq"
+            type="hidden"
+            class="inputbox"
+            labelclass="control-label"
+            multiple="multiple"
+            size="5"/>
+    </fields>
+
+    <fields name="attribs">
+        <fieldset name="general" label="SCHUWEB_SITEMAP_FIELDSET_OPTIONS">
+
+            <field
+                name="showintro"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                labelclass="control-label"
+                label="SCHUWEB_SITEMAP_ATTRIBS_SHOW_INTRO_LABEL"
+                description="SCHUWEB_SITEMAP_ATTRIBS_SHOW_INTRO_DESC"
+                default="1">
+                <option
+                    value="0">No</option>
+                <option
+                    value="1">Yes</option>
+            </field>
+
+            <field
+                name="show_menutitle"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                label="SCHUWEB_SITEMAP_ATTRIBS_SHOW_MENU_TITLE_LABEL"
+                description="SCHUWEB_SITEMAP_ATTRIBS_SHOW_MENU_TITLE_DESC"
+                labelclass="control-label"
+                default="1">
+                <option
+                    value="0">No</option>
+                <option
+                    value="1">Yes</option>
+            </field>
+
+            <field
+                name="classname"
+                type="text"
+                default=""
+                label="SCHUWEB_SITEMAP_ATTRIBS_CLASSNAME_LABEL"
+                labelclass="control-label"
+                description="SCHUWEB_SITEMAP_ATTRIBS_CLASSNAME_DESC" />
+
+            <field
+                name="columns"
+                type="text"
+                default=""
+                labelclass="control-label"
+                label="SCHUWEB_SITEMAP_ATTRIBS_COLUMNS_LABEL"
+                description="SCHUWEB_SITEMAP_ATTRIBS_COLUMNS_DESC" />
+
+            <field 
+                name="remove_duplicate" 
+                type="radio" 
+                class="btn-group btn-group-yesno" 
+                label="SCHUWEB_SITEMAP_REMOVE_DUPLICATE" 
+                description="SCHUWEB_SITEMAP_REMOVE_DUPLICATE_DESC" 
+                default="0"
+                >
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </field>
+
+            <field 
+                name="remove_duplicate_menu" 
+                type="radio" 
+                showon="remove_duplicate:1"
+                class="btn-group btn-group-yesno" 
+                label="SCHUWEB_SITEMAP_REMOVE_DUPLICATE_MENU" 
+                description="SCHUWEB_SITEMAP_REMOVE_DUPLICATE_MENU_DESC" 
+                default="0"
+                >
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </field>
+
+            <field
+                name="include_link"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                label="SCHUWEB_SITEMAP_ATTRIBS_INCLUDE_LINK_LABEL"
+                description="SCHUWEB_SITEMAP_ATTRIBS_INCLUDE_LINK_DESC"
+                labelclass="control-label"
+                default="1">
+                <option
+                    value="0">No</option>
+                <option
+                    value="1">Yes</option>
+            </field>
+        </fieldset>
+
+        <fieldset name="xmlOptions" label="SCHUWEB_SITEMAP_FIELDSET_XML_OPTIONS">
+            <field
+                name="compress_xml"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                label="SCHUWEB_SITEMAP_ATTRIBS_COMPRESS_XML_LABEL"
+                description="SCHUWEB_SITEMAP_ATTRIBS_COMPRESS_XML_DESC"
+                labelclass="control-label"
+                default="1">
+                <option
+                    value="0">No</option>
+                <option
+                    value="1">Yes</option>
+            </field>
+            <field
+                name="xmlLastMod"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                label="SCHUWEB_SITEMAP_XML_LAST_MOD"
+                description="SCHUWEB_SITEMAP_XML_LAST_MOD_DESC"
+                labelclass="control-label"
+                default="1">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </field>
+            <field
+                name="xmlInsertChangeFreq"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                label="SCHUWEB_SITEMAP_CHANGE_FREQUENCY"
+                description="SCHUWEB_SITEMAP_CHANGE_FREQUENCY_DESC"
+                labelclass="control-label"
+                default="1">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </field>
+            <field
+                name="xmlInsertPriority"
+                type="radio"
+                class="btn-group btn-group-yesno"
+                label="SCHUWEB_SITEMAP_PRIORITY"
+                description="SCHUWEB_SITEMAP_PRIORITY_DESC"
+                labelclass="control-label"
+                default="1">
+                <option value="0">No</option>
+                <option value="1">Yes</option>
+            </field>
+        </fieldset>
+
+        <fieldset name="news" label="SCHUWEB_SITEMAP_FIELDSET_NEWS_OPTIONS">
+          <field
+              name="news_publication_name"
+              type="text"
+              default=""
+              labelclass="control-label"
+              label="SCHUWEB_SITEMAP_ATTRIBS_NEWS_PUBLICATION_NAME_LABEL"
+              description="SCHUWEB_SITEMAP_ATTRIBS_NEWS_PUBLICATION_NAME_DESC" />
+        </fieldset>
+    </fields>
+
+</form>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="Organigramme du Laboratoire" option="Organigramme">
+		<message>Affiche l'organigramme dynamique basé sur les contacts.</message>
+	</layout>
+
+	<fields name="request">
+		<fieldset name="request" addfieldpath="/administrator/components/com_categories/models/fields">
+			<field
+				name="id"
+				type="category"
+				extension="com_contact"
+				label="JCATEGORY"
+				description="JGLOBAL_CHOOSE_CATEGORY_DESC"
+				required="true"
+			/>
+		</fieldset>
+	</fields>
+</metadata>

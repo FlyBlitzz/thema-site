@@ -1,0 +1,6 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_FIELDS_URL' => 'Champs - URL',
+  'PLG_FIELDS_URL_XML_DESCRIPTION' => 'Ce plugin permet de créer de nouveaux champs de type \'URL\' dans les extensions où les champs personnalisés sont implémentés.',
+);

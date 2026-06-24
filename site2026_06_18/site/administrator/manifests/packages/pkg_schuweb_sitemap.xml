@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<extension type="package" method="upgrade">
+    <name>SchuWeb Sitemap Package</name>
+    <packagename>schuweb_sitemap</packagename>
+    <creationDate>09. November 2025</creationDate>
+    <author>Sven Schultschik</author>
+    <copyright>Copyright (C) 2019 - 2025 Sven Schultschik. All rights reserved</copyright>
+    <authorEmail>extensions@schultschik.de</authorEmail>
+    <authorUrl>extensions.schultschik.de</authorUrl>
+    <version>5.3.2</version>
+    <url>https://extensions.schultschik.com/</url>
+    <packager>SchuWeb Sitemap</packager>
+    <packagerurl>https://extensions.schultschik.com/</packagerurl>
+    <license>https://www.gnu.org/licenses/gpl-3.0.html GNU/GPLv3</license>
+    <description>The Site Map generator for Joomla!</description>
+    <scriptfile>install.script.php</scriptfile>
+    <files folder="packages">
+        <file type="component" id="com_schuweb_sitemap">com_schuweb_sitemap_5.3.2_20251109.zip</file>
+        <file type="plugin" id="content" group="schuweb_sitemap">plg_content_5.3.2_20251109.zip</file>
+        <file type="plugin" id="newsfeeds" group="schuweb_sitemap">plg_newsfeeds_5.3.2_20251109.zip</file>
+        <file type="plugin" id="schuwebsitemap" group="task">plg_task_schuwebsitemap_5.3.2_20251109.zip</file>
+        <file type="library" id="schuweb_sitemap">lib_schuweb_sitemap_5.3.2_20251109.zip</file>
+    </files>
+    <updateservers>
+        <server type="extension" priority="1" name="SchuWeb Sitemap Update Site">
+            https://raw.githubusercontent.com/svanschu/SchuWeb-Sitemap/main/update.xml
+        </server>
+    </updateservers>
+    <changelogurl>https://raw.githubusercontent.com/svanschu/SchuWeb-Sitemap/main/changelog.xml</changelogurl>
+</extension>

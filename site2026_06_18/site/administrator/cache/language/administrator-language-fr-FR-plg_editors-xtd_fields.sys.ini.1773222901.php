@@ -1,0 +1,6 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_EDITORS-XTD_FIELDS' => 'Bouton - Champ',
+  'PLG_EDITORS-XTD_FIELDS_XML_DESCRIPTION' => '<p>Affiche un bouton pour insérer un champ personnalisé dans une zone de l\'éditeur. Le bouton ouvre une fenêtre modale pour sélectionner le champ.</p><p><strong>Attention </strong>: le champ personnalisé aura un rendu incorrecte si le plugin <a href="index.php?option=com_plugins&view=plugins&filter[folder]=content">Contenu - Champs</a> n\'est pas activé.</p>',
+);

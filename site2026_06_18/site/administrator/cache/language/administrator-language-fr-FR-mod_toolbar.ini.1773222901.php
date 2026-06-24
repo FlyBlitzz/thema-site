@@ -1,0 +1,8 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'MOD_TOOLBAR' => 'Barre d\'outils',
+  'MOD_TOOLBAR_FIELD_TOOLBAR_LABEL' => 'Identifiant de la barre d\'outils',
+  'MOD_TOOLBAR_FIELD_TOOLBAR_DESCRIPTION' => 'La barre d\'outils par défaut dans l\'administration est appelée \'toolbar\', si vous avez une extension qui génère ses propres barres d\'outils, vous pouvez créer un module avec son propre identifiant de barre d\'outils. La barre d’outils par défaut ne doit jamais être supprimée&#160;!',
+  'MOD_TOOLBAR_XML_DESCRIPTION' => 'Ce module affiche une barre d\'outils avec des icônes d\'actions comme \'Nouveau\', \'Publier\', \'Supprimer\', etc.',
+);

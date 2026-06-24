@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="1.0" method="upgrade">
+    <name>com_remsearch</name>
+    <author>Martin Brampton</author>
+    <creationDate>May 2025</creationDate>
+    <copyright>(C) 2023-4 Martin Brampton, Open Source Matters, Inc.</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorEmail>martin@remository.com</authorEmail>
+    <authorUrl>https://remository.com</authorUrl>
+    <version>2.5</version>
+    <changelogurl>https://remository.com/changelogs/Remsearch/remsearch.changelog.xml</changelogurl>
+    <description>COM_REMSEARCH_XML_DESCRIPTION</description>
+    <install> <!-- Runs on install -->
+        <sql>
+            <file driver="mysql" charset="utf8">sql/remsearch.mysql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+        </sql>
+    </uninstall>
+    <files folder="site">
+        <filename>controller.php</filename>
+        <filename>router.php</filename>
+        <filename>remsearch.php</filename>
+        <folder>models</folder>
+        <folder>views</folder>
+    </files>
+    <languages folder="site">
+        <language tag="en-GB">language/en-GB/com_remsearch.ini</language>
+        <language tag="fr-FR">language/fr-FR/com_remsearch.ini</language>
+    </languages>
+    <administration>
+        <menu link="option=com_remsearch" img="class:search">Remsearch</menu>
+        <files folder="admin">
+            <filename>config.xml</filename>
+            <filename>controller.php</filename>
+            <filename>remsearch.php</filename>
+            <filename>access.xml</filename>
+            <folder>controllers</folder>
+            <folder>helpers</folder>
+            <folder>models</folder>
+            <folder>views</folder>
+            <folder>sql</folder>
+        </files>
+        <languages folder="admin">
+            <language tag="en-GB">language/en-GB/com_remsearch.ini</language>
+            <language tag="en-GB">language/en-GB/com_remsearch.sys.ini</language>
+            <language tag="fr-FR">language/fr-FR/com_remsearch.ini</language>
+            <language tag="fr-FR">language/fr-FR/com_remsearch.sys.ini</language>
+        </languages>
+    </administration>
+</extension>

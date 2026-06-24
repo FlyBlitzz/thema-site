@@ -1,0 +1,305 @@
+##
+# @package		Joomla
+# @copyright	Copyright (C) 2005 - 2014 Open Source Matters. All rights reserved.
+# @license		GNU General Public License version 2 or later; see LICENSE.txt
+##
+
+##
+# READ THIS COMPLETELY IF YOU CHOOSE TO USE THIS FILE!
+#
+# The line just below this section: 'Options +FollowSymLinks' may cause problems
+# with some server configurations.  It is required for use of mod_rewrite, but may already
+# be set by your server administrator in a way that dissallows changing it in
+# your .htaccess file.  If using it causes your server to error out, comment it out (add # to
+# beginning of line), reload your site in your browser and test your sef url's.  If they work,
+# it has been set by your server administrator and you do not need it set here.
+##
+
+## Can be commented out if causes errors, see notes above.
+Options +FollowSymLinks
+
+## Mod_rewrite in use.
+
+RewriteEngine On
+
+
+#Ajout Florian
+RewriteRule ^2012.asrdlf_com/(.*)$ http://thema.univ-fcomte.fr/erreur [R=301,L]
+
+RedirectPermanent /le-laboratoire-thema/24-categories-en-francais/cat-actualites-fr/cat-diffusion-fr/82-act-nouveau-master-it-isa /master-isa
+
+RedirectMatch /master-geographie-amenagement$ http://thema.univ-fcomte.fr/master-geographie-amenagement/formation-besancon/objectifs-du-master 
+RedirectMatch /master-geographie-amenagement/$ http://thema.univ-fcomte.fr/master-geographie-amenagement/formation-besancon/objectifs-du-master
+
+
+RedirectMatch /master-geographie-amenagement/formation-besancon$ http://thema.univ-fcomte.fr/master-geographie-amenagement/formation-besancon/objectifs-du-master
+RedirectMatch /master-geographie-amenagement/formation-besancon/$ http://thema.univ-fcomte.fr/master-geographie-amenagement/formation-besancon/objectifs-du-master
+
+
+
+RedirectMatch /licence-geographie-amenagement$ http://thema.univ-fcomte.fr/licence-geographie-amenagement/formation-besancon/objectifs
+RedirectMatch /licence-geographie-amenagement/$ http://thema.univ-fcomte.fr/licence-geographie-amenagement/formation-besancon/objectifs
+
+
+RedirectMatch /licence-geographie-amenagement/formation-besancon$ http://thema.univ-fcomte.fr/licence-geographie-amenagement/formation-besancon/objectifs
+RedirectMatch /licence-geographie-amenagement/formation-besancon/$ http://thema.univ-fcomte.fr/licence-geographie-amenagament/formation-besancon/objectifs
+
+RedirectMatch /licence-geographie-amenagement/formation$ http://thema.univ-fcomte.fr/licence-geographie-amenagement/formation-besancon/objectifs
+RedirectMatch /licence-geographie-amenagement/formation/$ http://thema.univ-fcomte.fr/licence-geographie-amenagament/formation-besancon/objectifs
+
+
+
+RedirectMatch /actualites/diffusion/201-cmi-sigit http://thema.univ-fcomte.fr/master-geographie-amenagement/cmi-sigit
+ 
+
+
+## Begin - Rewrite rules to block out some common exploits.
+# If you experience problems on your site block out the operations listed below
+# This attempts to block the most common type of exploit `attempts` to Joomla!
+#
+# Block out any script trying to base64_encode data within the URL.
+RewriteCond %{QUERY_STRING} base64_encode[^(]*\([^)]*\) [OR]
+# Block out any script that includes a <script> tag in URL.
+RewriteCond %{QUERY_STRING} (<|%3C)([^s]*s)+cript.*(>|%3E) [NC,OR]
+# Block out any script trying to set a PHP GLOBALS variable via URL.
+RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+# Block out any script trying to modify a _REQUEST variable via URL.
+RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2})
+# Return 403 Forbidden header and show the content of the root homepage
+RewriteRule .* index.php [F]
+#
+## End - Rewrite rules to block out some common exploits.
+
+## Begin - Custom redirects
+#
+# If you need to redirect some pages, or set a canonical non-www to
+# www redirect (or vice versa), place that code here. Ensure those
+# redirects use the correct RewriteRule syntax and the [R=301,L] flags.
+#
+## End - Custom redirects
+
+##
+# Uncomment following line if your webserver's URL
+# is not directly related to physical file paths.
+# Update Your Joomla! Directory (just / for root).
+##
+
+RewriteBase /site2026_06_18/site/
+
+## Begin - Joomla! core SEF Section.
+#
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+#
+# If the requested path and file is not /index.php and the request
+# has not already been internally rewritten to the index.php script
+RewriteCond %{REQUEST_URI} !^/index\.php
+# and the request is for something within the component folder,
+# or for the site root, or for an extensionless URL, or the
+# requested URL ends with one of the listed extensions
+RewriteCond %{REQUEST_URI} /component/|(/[^.]*|\.(php|html?|feed|pdf|vcf|raw))$ [NC]
+# and the requested path and file doesn't directly match a physical file
+RewriteCond %{REQUEST_FILENAME} !-f
+# and the requested path and file doesn't directly match a physical folder
+RewriteCond %{REQUEST_FILENAME} !-d
+# internally rewrite the request to the index.php script
+RewriteRule .* index.php [L]
+#
+## End - Joomla! core SEF Section.
+
+
+########## Begin - ETag Optimization
+## This rule will create an ETag for files based only on the modification
+## timestamp and their size. This works wonders if you are using rsync'ed
+## servers, where the inode number of identical files differs.
+## Note: It may cause problems on your server and you may need to remove it
+FileETag MTime Size
+########## End - ETag Optimization
+########## Begin - Optimal default expiration time
+## Note: this might cause problems and you might have to comment it out by
+## placing a hash in front of this section's lines
+## Note: Some people prefer using "now plus 1 month" instead of "now plus 1 year".
+## Suit to taste.
+<IfModule mod_expires.c>
+        # Enable expiration control
+        ExpiresActive On
+
+        # Default expiration: 1 hour after request
+        ExpiresDefault "now plus 1 hour"
+        
+        # CSS and JS expiration: 1 week after request
+        ExpiresByType text/css "now plus 1 week"
+        ExpiresByType application/javascript "now plus 1 week"
+        ExpiresByType application/x-javascript "now plus 1 week"
+        
+        # Image files expiration: 1 month after request
+        ExpiresByType image/bmp "now plus 1 month"
+        ExpiresByType image/gif "now plus 1 month"
+        ExpiresByType image/jpeg "now plus 1 month"
+        ExpiresByType image/jp2 "now plus 1 month"
+        ExpiresByType image/pipeg "now plus 1 month"
+        ExpiresByType image/png "now plus 1 month"
+        ExpiresByType image/svg+xml "now plus 1 month"
+        ExpiresByType image/tiff "now plus 1 month"
+        ExpiresByType image/vnd.microsoft.icon "now plus 1 month"
+        ExpiresByType image/x-icon "now plus 1 month"
+        ExpiresByType image/ico "now plus 1 month"
+        ExpiresByType image/icon "now plus 1 month"
+        ExpiresByType text/ico "now plus 1 month"
+        ExpiresByType application/ico "now plus 1 month"
+        ExpiresByType image/vnd.wap.wbmp "now plus 1 month"
+        ExpiresByType application/vnd.wap.wbxml "now plus 1 month"
+        ExpiresByType application/smil "now plus 1 month"
+        
+        # Audio files expiration: 1 month after request
+        ExpiresByType audio/basic "now plus 1 month"
+        ExpiresByType audio/mid "now plus 1 month"
+        ExpiresByType audio/midi "now plus 1 month"
+        ExpiresByType audio/mpeg "now plus 1 month"
+        ExpiresByType audio/x-aiff "now plus 1 month"
+        ExpiresByType audio/x-mpegurl "now plus 1 month"
+        ExpiresByType audio/x-pn-realaudio "now plus 1 month"
+        ExpiresByType audio/x-wav "now plus 1 month"
+        
+        # Movie files expiration: 1 month after request
+        ExpiresByType application/x-shockwave-flash "now plus 1 month"
+        ExpiresByType x-world/x-vrml "now plus 1 month"
+        ExpiresByType video/x-msvideo "now plus 1 month"
+        ExpiresByType video/mpeg "now plus 1 month"
+        ExpiresByType video/mp4 "now plus 1 month"
+        ExpiresByType video/quicktime "now plus 1 month"
+        ExpiresByType video/x-la-asf "now plus 1 month"
+        ExpiresByType video/x-ms-asf "now plus 1 month"
+</IfModule>
+########## End - Optimal expiration time
+########## Begin - Automatic compression of resources
+# Compress text, html, javascript, css, xml, kudos to Komra.de
+# May kill access to your site for old versions of Internet Explorer
+# The server needs to be compiled with mod_deflate otherwise it will send HTTP 500 Error.
+# mod_deflate is not available on Apache 1.x series. Can only be used with Apache 2.x server.
+# AddOutputFilterByType is now deprecated by Apache. Use mod_filter in the future.
+<IfModule mod_deflate.c>
+
+    ############################################
+    ## enable apache served files compression Gzip
+
+    # Activer le filtre pour tout le contenu
+    SetOutputFilter DEFLATE
+    
+    AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript
+    # Netscape 4.x cr�e quelques probl�mes�
+    BrowserMatch ^Mozilla/4 gzip-only-text/html
+         
+    # Netscape 4.06-4.08 en ont encore d'autres
+    BrowserMatch ^Mozilla/4\.0[678] no-gzip
+       
+    # IE se d�guise en Netscape, mais OK
+    BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+     
+    # On ne compresse pas les images: le sont d�ja
+    SetEnvIfNoCase Request_URI \.(?:gif|jpe?g|png)$ no-gzip dont-vary
+         
+    # Pour que les proxies ne transmettent pas un mauvais contenu
+    Header append Vary User-Agent env=!dont-vary
+   
+    #End Deflate
+</IfModule>
+########## End - Automatic compression of resources
+
+
+#RewriteRule ^/master-isa/$ http://thema.univ-fcomte.fr/master-isa/formation-geographique/objectifs-du-master [R=301,L]
+#RewriteRule ^/master-isa http://thema.univ-fcomte.fr/master-isa/formation-geographique/objectifs-du-master [R=301,L]
+
+# Redirige vers l'URL anglaise avec le nom d'utilisateur si on passe en anglais
+#RewriteCond %{REQUEST_URI} ^/en/page_personnelle$
+#RewriteCond %{HTTP_REFERER} /page_personnelle/([^/]+)
+#RewriteRule ^(.*)$ /en/page_personnelle/%1 [R=301,L]
+
+#Redirect /page_personnelle/sschiavone /en/page_personnelle/sschiavone
+
+php_value upload_max_filesize 32M
+php_value post_max_size 48M
+
+
+
+
+
+
+
+Redirect 301 /page_personnelle/iagbossou https://thema.umlp.fr/annuaire/igor-agbossou
+Redirect 301 /page_personnelle/tamirault https://thema.umlp.fr/annuaire/thierry-amirault
+Redirect 301 /page_personnelle/jpantoni https://thema.umlp.fr/annuaire/jean-philippe-antoni
+Redirect 301 /page_personnelle/jpaveline https://thema.umlp.fr/annuaire/julia-pearl-aveline
+Redirect 301 /page_personnelle/sbaron https://thema.umlp.fr/annuaire/sindy-baron-blanco
+Redirect 301 /page_personnelle/rbatail2 https://thema.umlp.fr/annuaire/remy-bataillie
+Redirect 301 /page_personnelle/jjbavoux https://thema.umlp.fr/annuaire/jean-jacques-bavoux
+Redirect 301 /page_personnelle/cbelinmunier https://thema.umlp.fr/annuaire/christine-belin-munier
+Redirect 301 /page_personnelle/abellil https://thema.umlp.fr/annuaire/anissa-bellil
+Redirect 301 /page_personnelle/pberion https://thema.umlp.fr/annuaire/pascal-berion
+Redirect 301 /page_personnelle/ebernard https://thema.umlp.fr/annuaire/�ric-bernard
+Redirect 301 /page_personnelle/abiedak https://thema.umlp.fr/annuaire/anna-biedak
+Redirect 301 /page_personnelle/vbon https://thema.umlp.fr/annuaire/valentin-bon
+Redirect 301 /page_personnelle/yboquet https://thema.umlp.fr/annuaire/yves-boquet
+Redirect 301 /page_personnelle/833-nbrun https://thema.umlp.fr/annuaire/nicolas-brun
+Redirect 301 /page_personnelle/tbuhler https://thema.umlp.fr/annuaire/thomas-buhler
+Redirect 301 /page_personnelle/scarpentier https://thema.umlp.fr/annuaire/samuel-carpentier-postel
+Redirect 301 /page_personnelle/rchapuis https://thema.umlp.fr/annuaire/robert-chapuis
+Redirect 301 /page_personnelle/jcompera https://thema.umlp.fr/annuaire/joseph-comperat
+Redirect 301 /page_personnelle/jcottin https://thema.umlp.fr/annuaire/julien-cottin
+Redirect 301 /page_personnelle/ncoudorpicard https://thema.umlp.fr/annuaire/nathalie-coudor-picard
+Redirect 301 /page_personnelle/acounilh https://thema.umlp.fr/annuaire/aurore-counilh
+Redirect 301 /page_personnelle/835-adargaud https://thema.umlp.fr/annuaire/amandine-dargaud
+Redirect 301 /page_personnelle/mdiall27 https://thema.umlp.fr/annuaire/mamadou-oury-diallo
+Redirect 301 /page_personnelle/hanae https://thema.umlp.fr/annuaire/hanae-el-gouj
+Redirect 301 /page_personnelle/jemery https://thema.umlp.fr/annuaire/justin-emery
+Redirect 301 /page_personnelle/vmannone https://thema.umlp.fr/annuaire/val�rie-facchinetti-mannone
+Redirect 301 /page_personnelle/jfenchong https://thema.umlp.fr/annuaire/julie-fen-chong
+Redirect 301 /page_personnelle/jfoltete https://thema.umlp.fr/annuaire/jean-christophe-foltete
+Redirect 301 /page_personnelle/pfrankhauser https://thema.umlp.fr/annuaire/pierre-frankhauser
+Redirect 301 /page_personnelle/pgillon https://thema.umlp.fr/annuaire/pascal-gillon
+Redirect 301 /page_personnelle/xgirardet https://thema.umlp.fr/annuaire/xavier-girardet
+Redirect 301 /page_personnelle/jgravier https://thema.umlp.fr/annuaire/julie-gravier
+Redirect 301 /page_personnelle/agriffond https://thema.umlp.fr/annuaire/anne-griffond-boitier
+Redirect 301 /page_personnelle/mgriselin https://thema.umlp.fr/annuaire/madeleine-griselin
+Redirect 301 /page_personnelle/fgrosjean https://thema.umlp.fr/annuaire/fr�d�ric-grosjean
+Redirect 301 /page_personnelle/686-fgualdi https://thema.umlp.fr/annuaire/fran�oise-gualdi
+Redirect 301 /page_personnelle/mhaffner https://thema.umlp.fr/annuaire/maud-haffner
+Redirect 301 /page_personnelle/bhani https://thema.umlp.fr/annuaire/bahija-hani
+Redirect 301 /page_personnelle/nharisen https://thema.umlp.fr/annuaire/nivedita-varma-harisena
+Redirect 301 /page_personnelle/hhouot https://thema.umlp.fr/annuaire/h�l�ne-houot
+Redirect 301 /page_personnelle/ajegou https://thema.umlp.fr/annuaire/anne-jegou
+Redirect 301 /page_personnelle/pjobard https://thema.umlp.fr/annuaire/pauline-jobard
+Redirect 301 /page_personnelle/mkohler https://thema.umlp.fr/annuaire/manon-kohler
+Redirect 301 /page_personnelle/clagesse https://thema.umlp.fr/annuaire/claire-lagesse
+Redirect 301 /page_personnelle/alarceneux https://thema.umlp.fr/annuaire/andr�-larceneux
+Redirect 301 /page_personnelle/834-glaziou https://thema.umlp.fr/annuaire/ga�tan-laziou
+Redirect 301 /page_personnelle/nlepy https://thema.umlp.fr/annuaire/nicolas-l�py
+Redirect 301 /page_personnelle/flitot https://thema.umlp.fr/annuaire/florian-litot
+Redirect 301 /page_personnelle/lmagnin8 https://thema.umlp.fr/annuaire/l�o-magnin-hoffbeck
+Redirect 301 /page_personnelle/smalih https://thema.umlp.fr/annuaire/michael-seyed-alizera-malih
+Redirect 301 /page_personnelle/dmarage https://thema.umlp.fr/annuaire/damien-marage
+Redirect 301 /page_personnelle/nmarriner https://thema.umlp.fr/annuaire/nick-marriner
+Redirect 301 /page_personnelle/jmartin https://thema.umlp.fr/annuaire/j�r�me-martin
+Redirect 301 /page_personnelle/pmille https://thema.umlp.fr/annuaire/patrick-mille
+Redirect 301 /page_personnelle/amoine https://thema.umlp.fr/annuaire/alexandre-moine
+Redirect 301 /page_personnelle/jamorand https://thema.umlp.fr/annuaire/jean-abdoulaye-morand
+Redirect 301 /page_personnelle/snageleisen https://thema.umlp.fr/annuaire/s�bastien-nageleisen
+Redirect 301 /page_personnelle/mnativel https://thema.umlp.fr/annuaire/marion-nativel
+Redirect 301 /page_personnelle/sormaux https://thema.umlp.fr/annuaire/serge-ormaux
+Redirect 301 /page_personnelle/couedrao https://thema.umlp.fr/annuaire/cheick-rachide-ouedraogo
+Redirect 301 /page_personnelle/mpoupelin https://thema.umlp.fr/annuaire/m�lissa-poupelin
+Redirect 301 /page_personnelle/jroussel https://thema.umlp.fr/annuaire/j�remy-roussel
+Redirect 301 /page_personnelle/droy https://thema.umlp.fr/annuaire/damien-roy
+Redirect 301 /page_personnelle/isaadaou https://thema.umlp.fr/annuaire/islem-saadaoui
+Redirect 301 /page_personnelle/ysahrao2 https://thema.umlp.fr/annuaire/yohan-sahraoui
+Redirect 301 /page_personnelle/psavary https://thema.umlp.fr/annuaire/paul-savary
+Redirect 301 /page_personnelle/fsemecurbe https://thema.umlp.fr/annuaire/fran�ois-semecurbe
+Redirect 301 /page_personnelle/psignore https://thema.umlp.fr/annuaire/philippe-signoret
+Redirect 301 /page_personnelle/msimao https://thema.umlp.fr/annuaire/m�lusine-simao
+Redirect 301 /page_personnelle/ctannier https://thema.umlp.fr/annuaire/c�cile-tannier
+Redirect 301 /page_personnelle/tthevenin https://thema.umlp.fr/annuaire/thomas-thevenin
+Redirect 301 /page_personnelle/ftolle https://thema.umlp.fr/annuaire/florian-tolle
+Redirect 301 /page_personnelle/fptourneux https://thema.umlp.fr/annuaire/fran�ois-pierre-tourneux
+Redirect 301 /page_personnelle/jvalance https://thema.umlp.fr/annuaire/j�r�me-valance
+Redirect 301 /page_personnelle/mvrac https://thema.umlp.fr/annuaire/michel-vrac
+Redirect 301 /page_personnelle/gvuidel https://thema.umlp.fr/annuaire/gilles-vuidel
+Redirect 301 /page_personnelle/syoussoufi https://thema.umlp.fr/annuaire/samy-youssoufi

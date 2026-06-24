@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+    <fieldset name="jsRules-subform">
+        <field name="file" size="50" filter="raw" type="textarea" label="PLG_SYSTEM_JSCSSCONTROL_JS_FILE" description="PLG_SYSTEM_JSCSSCONTROL_JS_FILE_DESC"/>
+        <field name="execution" size="50" filter="raw" type="textarea" label="PLG_SYSTEM_JSCSSCONTROL_JS_EXECUTION" description="PLG_SYSTEM_JSCSSCONTROL_JS_EXECUTION_DESC"/>
+        <field name="toggle" type="list" default="0" label="PLG_SYSTEM_JSCSSCONTROL_JS_TOGGLE" description="PLG_SYSTEM_JSCSSCONTROL_JS_TOGGLE_DESC">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+    </fieldset>
+</form>

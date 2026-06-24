@@ -1,0 +1,28 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'COM_REMSEARCH_ALL_WORDS' => 'Tous les mots',
+  'COM_REMSEARCH_ALPHABETICAL' => 'Par ordre alphabétique',
+  'COM_REMSEARCH_ANY_WORDS' => 'N\'importe quel mot',
+  'COM_REMSEARCH_ERROR_ENTERKEYWORD' => 'Entre un mot-clé de recherche',
+  'COM_REMSEARCH_ERROR_IGNOREKEYWORD' => 'Un ou plusieurs mots communs ont été ignorés dans la recherche.',
+  'COM_REMSEARCH_ERROR_SEARCH_MESSAGE' => 'Le terme recherché doit avoir un minimum de %1$s caractères et un maximum de %2$s caractères.',
+  'COM_REMSEARCH_EXACT_PHRASE' => 'Phrase exacte',
+  'COM_REMSEARCH_FIELD_SEARCH_PHRASES_DESC' => 'Montre les options de recherche.',
+  'COM_REMSEARCH_FIELD_SEARCH_PHRASES_LABEL' => 'Utilise les options de recherche',
+  'COM_REMSEARCH_FIELD_SEARCH_AREAS_DESC' => 'Montre les champs de recherche (avec cases à cocher).',
+  'COM_REMSEARCH_FIELD_SEARCH_AREAS_LABEL' => 'Utilise les options de recherche',
+  'COM_REMSEARCH_FILTER_SUBMIT' => 'Rechercher',
+  'COM_REMSEARCH_FOR' => 'Rechercher:',
+  'COM_REMSEARCH_MOST_POPULAR' => 'Les plus populaires',
+  'COM_REMSEARCH_NEWEST_FIRST' => 'Les plus récents en premier',
+  'COM_REMSEARCH_OLDEST_FIRST' => 'Les plus anciens en premier',
+  'COM_REMSEARCH_ORDERING' => 'Répertoriés:',
+  'COM_REMSEARCH_SEARCH' => 'Recherche',
+  'COM_REMSEARCH_SEARCH_AGAIN' => 'Chercher à nouveau',
+  'COM_REMSEARCH_SEARCH_KEYWORD' => 'mot-clé de recherche:',
+  'COM_REMSEARCH_SEARCH_KEYWORD_N_RESULTS_1' => '<strong>Total: un résultat trouvé.</strong>',
+  'COM_REMSEARCH_SEARCH_KEYWORD_N_RESULTS' => '<strong>Total: %s résultats trouvés.</strong>',
+  'COM_REMSEARCH_SEARCH_ONLY' => 'Chercher uniquement:',
+  'COM_REMSEARCH_SEARCH_RESULT' => 'Résultat de la recherche',
+);

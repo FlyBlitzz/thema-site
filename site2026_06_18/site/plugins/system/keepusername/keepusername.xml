@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" version="3.0" method="upgrade">
+    <name>System - Keep Username in URL</name>
+    <author>Your Name</author>
+    <creationDate>2024-11-07</creationDate>
+    <copyright>OpenAI</copyright>
+    <license>GNU General Public License</license>
+    <version>1.0.0</version>
+    <description>Plugin to keep username in URL when changing language.</description>
+    <files>
+        <filename plugin="keepusername">keepusername.php</filename>
+        <filename>index.html</filename>
+    </files>
+</extension>
+

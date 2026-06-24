@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" version="3.9" group="system" method="upgrade">
+    <name>PLG_SYSTEM_JSCSSCONTROL</name>
+    <version>3.3.0-FREE</version>
+    <creationDate>2020-06-14</creationDate>
+    <license>http://www.gnu.org/licenses/gpl</license>
+    <copyright>Copyright 2020 Viktor Vogel. All rights reserved.</copyright>
+    <author>Viktor Vogel</author>
+    <authoremail>admin@kubik-rubik.de</authoremail>
+    <authorUrl>https://kubik-rubik.de/</authorUrl>
+    <description>PLG_SYSTEM_JSCSSCONTROL_XML_DESCRIPTION</description>
+    <files>
+        <filename plugin="jscsscontrol">jscsscontrol.php</filename>
+        <filename plugin="jscsscontrol">index.html</filename>
+        <folder plugin="jscsscontrol">src</folder>
+    </files>
+    <languages folder="language">
+        <language tag="de-DE">de-DE/de-DE.plg_system_jscsscontrol.ini</language>
+        <language tag="de-DE">de-DE/de-DE.plg_system_jscsscontrol.sys.ini</language>
+        <language tag="en-GB">en-GB/en-GB.plg_system_jscsscontrol.ini</language>
+        <language tag="en-GB">en-GB/en-GB.plg_system_jscsscontrol.sys.ini</language>
+    </languages>
+    <scriptfile>src/Script.php</scriptfile>
+    <updateservers>
+        <server type="extension" priority="1" name="PLG_SYSTEM_JSCSSCONTROL">https://check.kubik-rubik.de/updates/jscsscontrol.xml</server>
+    </updateservers>
+    <config>
+        <fields name="params" addfieldpath="/plugins/system/jscsscontrol/src/fields">
+            <fieldset name="settings">
+                <field type="krDonationCodeCheck"/>
+                <field name="coreFiles" type="krTitle" label="PLG_SYSTEM_JSCSSCONTROL_KRTITLE_COREFILES"/>
+                <field name="removeJcaption" type="list" default="0" label="PLG_SYSTEM_JSCSSCONTROL_REMOVE_JCAPTION" description="PLG_SYSTEM_JSCSSCONTROL_REMOVE_JCAPTION_DESC">
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+                <field name="removeTooltip" type="list" default="0" label="PLG_SYSTEM_JSCSSCONTROL_REMOVE_TOOLTIP" description="PLG_SYSTEM_JSCSSCONTROL_REMOVE_TOOLTIP_DESC">
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+                <field name="expertSettings" type="krTitle" label="PLG_SYSTEM_JSCSSCONTROL_KRTITLE_EXPERTSETTINGS"/>
+                <field name="debug" type="list" default="0" label="PLG_SYSTEM_JSCSSCONTROL_DEBUG" description="PLG_SYSTEM_JSCSSCONTROL_DEBUG_DESC">
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+                <field name="executeAdmin" type="list" default="0" label="PLG_SYSTEM_JSCSSCONTROL_EXECUTEADMIN" description="PLG_SYSTEM_JSCSSCONTROL_EXECUTEADMIN_DESC">
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+            </fieldset>
+            <fieldset name="jsRules">
+                <field type="krDonationCodeCheck"/>
+                <field name="jsRules" type="subform" formsource="plugins/system/jscsscontrol/src/fields/jsRules.xml" multiple="true" layout="joomla.form.field.subform.repeatable" groupByFieldset="true" label="PLG_SYSTEM_JSCSSCONTROL_JS_LIST" description="PLG_SYSTEM_JSCSSCONTROL_JS_LIST_DESC"/>
+            </fieldset>
+            <fieldset name="cssRules">
+                <field type="krDonationCodeCheck"/>
+                <field name="cssRules" type="subform" formsource="plugins/system/jscsscontrol/src/fields/cssRules.xml" multiple="true" layout="joomla.form.field.subform.repeatable" groupByFieldset="true" label="PLG_SYSTEM_JSCSSCONTROL_CSS_LIST" description="PLG_SYSTEM_JSCSSCONTROL_CSS_LIST_DESC"/>
+            </fieldset>
+            <fieldset name="donation">
+                <field type="krDonationCodeCheck" name="donation"/>
+                <field name="donation_code" type="text" default="" size="40" label="KR_DONATION_CODE" description="KR_DONATION_CODE_DESC"/>
+                <field type="krProButton" name="jscsscontrol"/>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

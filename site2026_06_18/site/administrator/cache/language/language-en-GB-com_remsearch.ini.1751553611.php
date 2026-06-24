@@ -1,0 +1,27 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'COM_REMSEARCH_ALL_WORDS' => 'All words',
+  'COM_REMSEARCH_ALPHABETICAL' => 'Alphabetical',
+  'COM_REMSEARCH_ANY_WORDS' => 'Any words',
+  'COM_REMSEARCH_ERROR_ENTERKEYWORD' => 'Enter a search keyword',
+  'COM_REMSEARCH_ERROR_IGNOREKEYWORD' => 'One or more common words were ignored in the search.',
+  'COM_REMSEARCH_ERROR_SEARCH_MESSAGE' => 'Search term must be a minimum of %1$s characters and a maximum of %2$s characters.',
+  'COM_REMSEARCH_EXACT_PHRASE' => 'Exact Phrase',
+  'COM_REMSEARCH_FIELD_SEARCH_PHRASES_DESC' => 'Show the search options.',
+  'COM_REMSEARCH_FIELD_SEARCH_PHRASES_LABEL' => 'Use Search Options',
+  'COM_REMSEARCH_FIELD_SEARCH_AREAS_DESC' => 'Show the search areas checkboxes.',
+  'COM_REMSEARCH_FIELD_SEARCH_AREAS_LABEL' => 'Use Search Areas',
+  'COM_REMSEARCH_FOR' => 'Search for:',
+  'COM_REMSEARCH_MOST_POPULAR' => 'Most Popular',
+  'COM_REMSEARCH_NEWEST_FIRST' => 'Newest First',
+  'COM_REMSEARCH_OLDEST_FIRST' => 'Oldest First',
+  'COM_REMSEARCH_ORDERING' => 'Ordering:',
+  'COM_REMSEARCH_SEARCH' => 'Search',
+  'COM_REMSEARCH_SEARCH_AGAIN' => 'Search Again',
+  'COM_REMSEARCH_SEARCH_KEYWORD' => 'Search Keyword:',
+  'COM_REMSEARCH_SEARCH_KEYWORD_N_RESULTS_1' => '<strong>Total: One result found.</strong>',
+  'COM_REMSEARCH_SEARCH_KEYWORD_N_RESULTS' => '<strong>Total: %s results found.</strong>',
+  'COM_REMSEARCH_SEARCH_ONLY' => 'Search Only:',
+  'COM_REMSEARCH_SEARCH_RESULT' => 'Search Result',
+);

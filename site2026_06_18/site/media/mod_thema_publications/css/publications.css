@@ -1,0 +1,100 @@
+.publication-layout .no-results {
+  margin-top: 40px;
+  font-size: 18px;
+  color: #777;
+}
+
+/* =========================================
+   FILTRES
+========================================= */
+
+.publication-layout .filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.publication-layout .filters select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* =========================================
+   CATEGORIES
+========================================= */
+
+.publication-layout .category-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+/* =========================================
+   PUBLICATIONS
+========================================= */
+
+.publication-layout .pub-card {
+  margin-bottom: 22px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   CONTENU PUBLICATION
+========================================= */
+
+.publication-layout .pub-title {
+  color: #000;
+  text-decoration: none;
+  font-weight: normal;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.publication-layout .pub-title:hover {
+  color: #2aa84a;
+}
+
+.publication-layout .pub-authors {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #333;
+}
+
+.publication-layout .pub-details {
+  margin-top: 2px;
+  font-size: 13px;
+  color: #777;
+}
+
+/* =========================================
+   LAYOUT GLOBAL PUBLICATIONS
+========================================= */
+
+.publication-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================================
+   CONTENU PRINCIPAL
+========================================= */
+
+.publication-layout .publication-main {
+  min-width: 0;
+}
+
+@media (max-width: 576px) {
+  .publication-layout .filters {
+    gap: 8px;
+  }
+
+  .publication-layout .filters select {
+    width: 100%;
+  }
+}

@@ -1,0 +1,11 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_FIELDS_IMAGELIST' => 'Champs - Liste d\'images',
+  'PLG_FIELDS_IMAGELIST_LABEL' => 'Liste d\'images (%s)',
+  'PLG_FIELDS_IMAGELIST_PARAMS_DIRECTORY_DESC' => 'Ce répertoire est relatif au répertoire "images" qui est à la racine du site.',
+  'PLG_FIELDS_IMAGELIST_PARAMS_DIRECTORY_LABEL' => 'Répertoire',
+  'PLG_FIELDS_IMAGELIST_PARAMS_IMAGE_CLASS_LABEL' => 'Classe de l\'image',
+  'PLG_FIELDS_IMAGELIST_PARAMS_MULTIPLE_LABEL' => 'Multiple',
+  'PLG_FIELDS_IMAGELIST_XML_DESCRIPTION' => 'Ce plugin permet de créer de nouveaux champs de type \'iamgelist\' dans les extensions où les champs personnalisés sont implémentés.',
+);

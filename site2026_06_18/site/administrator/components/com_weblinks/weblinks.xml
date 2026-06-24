@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.5" method="upgrade">
+	<name>com_weblinks</name>
+	<element>com_weblinks</element>
+	<author>Joomla! Project</author>
+	<creationDate>2026-05-16</creationDate>
+	<copyright>(C) 2005 - 2026 Open Source Matters. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail>admin@joomla.org</authorEmail>
+	<authorUrl>www.joomla.org</authorUrl>
+	<version>5.1.0</version>
+	<description>COM_WEBLINKS_XML_DESCRIPTION</description>
+	<changelogurl>https://raw.githubusercontent.com/joomla-extensions/weblinks/5.x-dev/changelogs/com_weblinks_changelog.xml</changelogurl>
+	<scriptfile>script.php</scriptfile>
+	<namespace path="src">Joomla\Component\Weblinks</namespace>
+
+	<install>
+		<sql>
+			<file charset="utf8" driver="mysql">sql/install.mysql.sql</file>
+			<file charset="utf8" driver="postgresql">sql/install.postgresql.sql</file>
+		</sql>
+	</install>
+	<uninstall>
+		<sql>
+			<file charset="utf8" driver="mysql">sql/uninstall.mysql.sql</file>
+			<file charset="utf8" driver="postgresql">sql/uninstall.postgresql.sql</file>
+		</sql>
+	</uninstall>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysql</schemapath>
+			<schemapath type="postgresql">sql/updates/postgresql</schemapath>
+		</schemas>
+	</update>
+
+	<media folder="media/com_weblinks" destination="com_weblinks">
+		<folder>css</folder>
+<folder>js</folder>
+	</media>
+
+	<files folder="components/com_weblinks">
+		<folder>tmpl</folder>
+<folder>forms</folder>
+<folder>src</folder>
+<folder>helpers</folder>
+	</files>
+	<languages folder="language">
+		<language tag="ur-IN">ur-IN/com_weblinks.ini</language>
+<language tag="af-ZA">af-ZA/com_weblinks.ini</language>
+<language tag="hi-IN">hi-IN/com_weblinks.ini</language>
+<language tag="eo-XX">eo-XX/com_weblinks.ini</language>
+<language tag="es-CO">es-CO/com_weblinks.ini</language>
+<language tag="de-LI">de-LI/com_weblinks.ini</language>
+<language tag="pt-BR">pt-BR/com_weblinks.ini</language>
+<language tag="eu-ES">eu-ES/com_weblinks.ini</language>
+<language tag="ky-KG">ky-KG/com_weblinks.ini</language>
+<language tag="tr-TR">tr-TR/com_weblinks.ini</language>
+<language tag="bn-BD">bn-BD/com_weblinks.ini</language>
+<language tag="el-GR">el-GR/com_weblinks.ini</language>
+<language tag="it-IT">it-IT/com_weblinks.ini</language>
+<language tag="sr-RS">sr-RS/com_weblinks.ini</language>
+<language tag="ro-RO">ro-RO/com_weblinks.ini</language>
+<language tag="fi-FI">fi-FI/com_weblinks.ini</language>
+<language tag="en-AU">en-AU/com_weblinks.ini</language>
+<language tag="ca-ES">ca-ES/com_weblinks.ini</language>
+<language tag="zh-CN">zh-CN/com_weblinks.ini</language>
+<language tag="sr-YU">sr-YU/com_weblinks.ini</language>
+<language tag="lt-LT">lt-LT/com_weblinks.ini</language>
+<language tag="ta-IN">ta-IN/com_weblinks.ini</language>
+<language tag="da-DK">da-DK/com_weblinks.ini</language>
+<language tag="en-GB">en-GB/com_weblinks.ini</language>
+<language tag="nl-NL">nl-NL/com_weblinks.ini</language>
+<language tag="et-EE">et-EE/com_weblinks.ini</language>
+<language tag="hu-HU">hu-HU/com_weblinks.ini</language>
+<language tag="ja-JP">ja-JP/com_weblinks.ini</language>
+<language tag="fa-AF">fa-AF/com_weblinks.ini</language>
+<language tag="pt-PT">pt-PT/com_weblinks.ini</language>
+<language tag="be-BY">be-BY/com_weblinks.ini</language>
+<language tag="uk-UA">uk-UA/com_weblinks.ini</language>
+<language tag="sl-SI">sl-SI/com_weblinks.ini</language>
+<language tag="sk-SK">sk-SK/com_weblinks.ini</language>
+<language tag="cy-GB">cy-GB/com_weblinks.ini</language>
+<language tag="de-DE">de-DE/com_weblinks.sys.ini</language>
+<language tag="de-DE">de-DE/com_weblinks.ini</language>
+<language tag="hr-HR">hr-HR/com_weblinks.ini</language>
+<language tag="bg-BG">bg-BG/com_weblinks.ini</language>
+<language tag="kk-KZ">kk-KZ/com_weblinks.ini</language>
+<language tag="lv-LV">lv-LV/com_weblinks.ini</language>
+<language tag="sv-SE">sv-SE/com_weblinks.ini</language>
+<language tag="id-ID">id-ID/com_weblinks.ini</language>
+<language tag="nl-BE">nl-BE/com_weblinks.ini</language>
+<language tag="cs-CZ">cs-CZ/com_weblinks.ini</language>
+<language tag="es-ES">es-ES/com_weblinks.ini</language>
+<language tag="ar-AA">ar-AA/com_weblinks.ini</language>
+<language tag="de-AT">de-AT/com_weblinks.ini</language>
+<language tag="ga-IE">ga-IE/com_weblinks.ini</language>
+<language tag="en-US">en-US/com_weblinks.ini</language>
+<language tag="zh-TW">zh-TW/com_weblinks.ini</language>
+<language tag="de-LU">de-LU/com_weblinks.ini</language>
+<language tag="fr-CA">fr-CA/com_weblinks.ini</language>
+<language tag="th-TH">th-TH/com_weblinks.ini</language>
+<language tag="si-LK">si-LK/com_weblinks.ini</language>
+<language tag="fr-FR">fr-FR/com_weblinks.ini</language>
+<language tag="fa-IR">fa-IR/com_weblinks.ini</language>
+<language tag="nb-NO">nb-NO/com_weblinks.ini</language>
+<language tag="de-CH">de-CH/com_weblinks.ini</language>
+<language tag="ru-RU">ru-RU/com_weblinks.ini</language>
+<language tag="pl-PL">pl-PL/com_weblinks.ini</language>
+	</languages>
+	<administration>
+		<menu img="class:weblinks">com_weblinks
+			<params>
+				<dashboard>weblink</dashboard>
+			</params>
+		</menu>
+		<submenu>
+			<!--
+				Note that all & must be escaped to &amp; for the file to be valid
+				XML and be parsed by the installer
+			-->
+			<menu link="option=com_weblinks" view="links" img="class:weblinks"
+				alt="Weblinks/Links">com_weblinks_links</menu>
+			<menu link="option=com_categories&amp;extension=com_weblinks"
+				view="categories" img="class:weblinks-cat" alt="Weblinks/Categories">com_weblinks_categories</menu>
+			<menu link="option=com_fields&amp;view=fields&amp;context=com_weblinks.weblink"
+				  alt="Weblinks/Fields">com_weblinks_fields</menu>
+			<menu link="option=com_fields&amp;view=groups&amp;context=com_weblinks.weblink"
+				  alt="Weblinks/Field Groups">com_weblinks_field_groups</menu>
+		</submenu>
+		<files folder="administrator/components/com_weblinks">
+			<folder>tmpl</folder>
+<file>weblinks.xml</file>
+<folder>sql</folder>
+<folder>forms</folder>
+<folder>services</folder>
+<folder>presets</folder>
+<file>script.php</file>
+<file>access.xml</file>
+<folder>src</folder>
+<file>config.xml</file>
+<folder>helpers</folder>
+		</files>
+		<languages folder="administrator/language">
+			<language tag="ur-IN">ur-IN/com_weblinks.sys.ini</language>
+<language tag="ur-IN">ur-IN/com_weblinks.ini</language>
+<language tag="af-ZA">af-ZA/com_weblinks.sys.ini</language>
+<language tag="af-ZA">af-ZA/com_weblinks.ini</language>
+<language tag="hi-IN">hi-IN/com_weblinks.sys.ini</language>
+<language tag="hi-IN">hi-IN/com_weblinks.ini</language>
+<language tag="eo-XX">eo-XX/com_weblinks.sys.ini</language>
+<language tag="eo-XX">eo-XX/com_weblinks.ini</language>
+<language tag="es-CO">es-CO/com_weblinks.sys.ini</language>
+<language tag="es-CO">es-CO/com_weblinks.ini</language>
+<language tag="de-LI">de-LI/com_weblinks.sys.ini</language>
+<language tag="de-LI">de-LI/com_weblinks.ini</language>
+<language tag="pt-BR">pt-BR/com_weblinks.sys.ini</language>
+<language tag="pt-BR">pt-BR/com_weblinks.ini</language>
+<language tag="eu-ES">eu-ES/com_weblinks.sys.ini</language>
+<language tag="eu-ES">eu-ES/com_weblinks.ini</language>
+<language tag="ky-KG">ky-KG/com_weblinks.sys.ini</language>
+<language tag="ky-KG">ky-KG/com_weblinks.ini</language>
+<language tag="tr-TR">tr-TR/com_weblinks.sys.ini</language>
+<language tag="tr-TR">tr-TR/com_weblinks.ini</language>
+<language tag="bn-BD">bn-BD/com_weblinks.sys.ini</language>
+<language tag="bn-BD">bn-BD/com_weblinks.ini</language>
+<language tag="el-GR">el-GR/com_weblinks.sys.ini</language>
+<language tag="el-GR">el-GR/com_weblinks.ini</language>
+<language tag="it-IT">it-IT/com_weblinks.sys.ini</language>
+<language tag="it-IT">it-IT/com_weblinks.ini</language>
+<language tag="sr-RS">sr-RS/com_weblinks.sys.ini</language>
+<language tag="sr-RS">sr-RS/com_weblinks.ini</language>
+<language tag="ro-RO">ro-RO/com_weblinks.sys.ini</language>
+<language tag="ro-RO">ro-RO/com_weblinks.ini</language>
+<language tag="fi-FI">fi-FI/com_weblinks.sys.ini</language>
+<language tag="fi-FI">fi-FI/com_weblinks.ini</language>
+<language tag="en-AU">en-AU/com_weblinks.sys.ini</language>
+<language tag="en-AU">en-AU/com_weblinks.ini</language>
+<language tag="ca-ES">ca-ES/com_weblinks.sys.ini</language>
+<language tag="ca-ES">ca-ES/com_weblinks.ini</language>
+<language tag="zh-CN">zh-CN/com_weblinks.sys.ini</language>
+<language tag="zh-CN">zh-CN/com_weblinks.ini</language>
+<language tag="sr-YU">sr-YU/com_weblinks.sys.ini</language>
+<language tag="sr-YU">sr-YU/com_weblinks.ini</language>
+<language tag="lt-LT">lt-LT/com_weblinks.sys.ini</language>
+<language tag="lt-LT">lt-LT/com_weblinks.ini</language>
+<language tag="ta-IN">ta-IN/com_weblinks.sys.ini</language>
+<language tag="ta-IN">ta-IN/com_weblinks.ini</language>
+<language tag="da-DK">da-DK/com_weblinks.sys.ini</language>
+<language tag="da-DK">da-DK/com_weblinks.ini</language>
+<language tag="en-GB">en-GB/com_weblinks.sys.ini</language>
+<language tag="en-GB">en-GB/com_weblinks.ini</language>
+<language tag="nl-NL">nl-NL/com_weblinks.sys.ini</language>
+<language tag="nl-NL">nl-NL/com_weblinks.ini</language>
+<language tag="et-EE">et-EE/com_weblinks.sys.ini</language>
+<language tag="et-EE">et-EE/com_weblinks.ini</language>
+<language tag="hu-HU">hu-HU/com_weblinks.sys.ini</language>
+<language tag="hu-HU">hu-HU/com_weblinks.ini</language>
+<language tag="ja-JP">ja-JP/com_weblinks.sys.ini</language>
+<language tag="ja-JP">ja-JP/com_weblinks.ini</language>
+<language tag="fa-AF">fa-AF/com_weblinks.sys.ini</language>
+<language tag="fa-AF">fa-AF/com_weblinks.ini</language>
+<language tag="pt-PT">pt-PT/com_weblinks.sys.ini</language>
+<language tag="pt-PT">pt-PT/com_weblinks.ini</language>
+<language tag="be-BY">be-BY/com_weblinks.sys.ini</language>
+<language tag="be-BY">be-BY/com_weblinks.ini</language>
+<language tag="uk-UA">uk-UA/com_weblinks.sys.ini</language>
+<language tag="uk-UA">uk-UA/com_weblinks.ini</language>
+<language tag="sl-SI">sl-SI/com_weblinks.sys.ini</language>
+<language tag="sl-SI">sl-SI/com_weblinks.ini</language>
+<language tag="sk-SK">sk-SK/com_weblinks.sys.ini</language>
+<language tag="sk-SK">sk-SK/com_weblinks.ini</language>
+<language tag="cy-GB">cy-GB/com_weblinks.sys.ini</language>
+<language tag="cy-GB">cy-GB/com_weblinks.ini</language>
+<language tag="de-DE">de-DE/com_weblinks.sys.ini</language>
+<language tag="de-DE">de-DE/com_weblinks.ini</language>
+<language tag="hr-HR">hr-HR/com_weblinks.sys.ini</language>
+<language tag="hr-HR">hr-HR/com_weblinks.ini</language>
+<language tag="bg-BG">bg-BG/com_weblinks.sys.ini</language>
+<language tag="bg-BG">bg-BG/com_weblinks.ini</language>
+<language tag="kk-KZ">kk-KZ/com_weblinks.sys.ini</language>
+<language tag="kk-KZ">kk-KZ/com_weblinks.ini</language>
+<language tag="lv-LV">lv-LV/com_weblinks.sys.ini</language>
+<language tag="lv-LV">lv-LV/com_weblinks.ini</language>
+<language tag="sv-SE">sv-SE/com_weblinks.sys.ini</language>
+<language tag="sv-SE">sv-SE/com_weblinks.ini</language>
+<language tag="id-ID">id-ID/com_weblinks.sys.ini</language>
+<language tag="id-ID">id-ID/com_weblinks.ini</language>
+<language tag="nl-BE">nl-BE/com_weblinks.sys.ini</language>
+<language tag="nl-BE">nl-BE/com_weblinks.ini</language>
+<language tag="cs-CZ">cs-CZ/com_weblinks.sys.ini</language>
+<language tag="cs-CZ">cs-CZ/com_weblinks.ini</language>
+<language tag="es-ES">es-ES/com_weblinks.sys.ini</language>
+<language tag="es-ES">es-ES/com_weblinks.ini</language>
+<language tag="ar-AA">ar-AA/com_weblinks.sys.ini</language>
+<language tag="ar-AA">ar-AA/com_weblinks.ini</language>
+<language tag="de-AT">de-AT/com_weblinks.sys.ini</language>
+<language tag="de-AT">de-AT/com_weblinks.ini</language>
+<language tag="ga-IE">ga-IE/com_weblinks.sys.ini</language>
+<language tag="ga-IE">ga-IE/com_weblinks.ini</language>
+<language tag="en-US">en-US/com_weblinks.sys.ini</language>
+<language tag="en-US">en-US/com_weblinks.ini</language>
+<language tag="zh-TW">zh-TW/com_weblinks.sys.ini</language>
+<language tag="zh-TW">zh-TW/com_weblinks.ini</language>
+<language tag="de-LU">de-LU/com_weblinks.sys.ini</language>
+<language tag="de-LU">de-LU/com_weblinks.ini</language>
+<language tag="fr-CA">fr-CA/com_weblinks.sys.ini</language>
+<language tag="fr-CA">fr-CA/com_weblinks.ini</language>
+<language tag="th-TH">th-TH/com_weblinks.sys.ini</language>
+<language tag="th-TH">th-TH/com_weblinks.ini</language>
+<language tag="si-LK">si-LK/com_weblinks.sys.ini</language>
+<language tag="si-LK">si-LK/com_weblinks.ini</language>
+<language tag="fr-FR">fr-FR/com_weblinks.sys.ini</language>
+<language tag="fr-FR">fr-FR/com_weblinks.ini</language>
+<language tag="fa-IR">fa-IR/com_weblinks.sys.ini</language>
+<language tag="fa-IR">fa-IR/com_weblinks.ini</language>
+<language tag="nb-NO">nb-NO/com_weblinks.sys.ini</language>
+<language tag="nb-NO">nb-NO/com_weblinks.ini</language>
+<language tag="de-CH">de-CH/com_weblinks.sys.ini</language>
+<language tag="de-CH">de-CH/com_weblinks.ini</language>
+<language tag="ru-RU">ru-RU/com_weblinks.sys.ini</language>
+<language tag="ru-RU">ru-RU/com_weblinks.ini</language>
+<language tag="pl-PL">pl-PL/com_weblinks.sys.ini</language>
+<language tag="pl-PL">pl-PL/com_weblinks.ini</language>
+		</languages>
+	</administration>
+	<api>
+		<files folder="api/components/com_weblinks">
+			<folder>src</folder>
+		</files>
+	</api>
+	<dashboards>
+		<dashboard title="COM_WEBLINKS_DASHBOARD_TITLE" icon="icon-file-alt">weblink</dashboard>
+	</dashboards>
+</extension>

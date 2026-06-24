@@ -1,0 +1,6 @@
+<?php
+defined('_JEXEC') or die;
+return array (
+  'PLG_SYSTEM_MINIORANGEDIRSYNC' => 'Système Miniorange - Intégration LDAP avec Active Directory et OpenLDAP - Connexion NTLM et Kerberos',
+  'PLG_SYSTEM_MINIORANGEDIRSYNC_XML_DESCRIPTION' => 'Ce plugin est utilisé pour authentifier les utilisateurs de LDAP à Joomla',
+);

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension method="upgrade" type="component">
+    <name>com_schuweb_sitemap</name>
+    <creationDate>09. November 2025</creationDate>
+    <author>Sven Schultschik</author>
+    <copyright>Copyright (C) 2019 - 2025 Sven Schultschik. All rights reserved</copyright>
+    <authorEmail>extensions@schultschik.de</authorEmail>
+    <authorUrl>extensions.schultschik.de</authorUrl>
+    <version>5.3.2</version>
+    <license>https://www.gnu.org/licenses/gpl-3.0.html GNU/GPLv3</license>
+    <description>SchuWeb Sitemap - Sitemap Generator for Joomla!</description>
+    <namespace path="src/">SchuWeb\Component\Sitemap</namespace>
+    <scriptfile>extension.script.php</scriptfile>
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.utf8.sql</file>
+            <file driver="postgresql" charset="utf8">sql/install.postgresql.sql</file>
+        </sql>
+    </install>
+    <update>
+        <schemas>
+            <schemapath type="mysql">sql/updates/mysql</schemapath>
+        </schemas>
+    </update>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8">sql/uninstall.utf8.sql</file>
+            <file driver="postgresql" charset="utf8">sql/uninstall.postgresql.sql</file>
+        </sql>
+    </uninstall>
+    <files folder="site">
+        <folder>language</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages folder="site/language">
+        <language tag="en-GB">en-GB/com_schuweb_sitemap.ini</language>
+        <language tag="es-ES">es-ES/com_schuweb_sitemap.ini</language>
+        <language tag="fa-IR">fa-IR/com_schuweb_sitemap.ini</language>
+        <language tag="fr-FR">fr-FR/com_schuweb_sitemap.ini</language>
+        <language tag="cs-CZ">cs-CZ/com_schuweb_sitemap.ini</language>
+        <language tag="nl-NL">nl-NL/com_schuweb_sitemap.ini</language>
+        <language tag="ru-RU">ru-RU/com_schuweb_sitemap.ini</language>
+    </languages>
+    <media folder="media" destination="com_schuweb_sitemap">
+		<folder>js</folder>
+		<filename>joomla.asset.json</filename>
+    </media>
+    <administration>
+        <menu>com_schuweb_sitemap_TITLE</menu>
+        <files folder="admin">
+            <filename>schuweb_sitemap.xml</filename>
+            <folder>forms</folder>
+            <folder>language</folder>
+            <folder>models</folder>
+            <folder>services</folder>
+            <folder>sql</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+        </files>
+
+        <languages folder="admin/language">
+            <language tag="en-GB">en-GB/com_schuweb_sitemap.ini</language>
+            <language tag="en-GB">en-GB/com_schuweb_sitemap.sys.ini</language>
+            <language tag="es-ES">es-ES/com_schuweb_sitemap.ini</language>
+            <language tag="es-ES">es-ES/com_schuweb_sitemap.sys.ini</language>
+            <language tag="fa-IR">fa-IR/com_schuweb_sitemap.ini</language>
+            <language tag="fa-IR">fa-IR/com_schuweb_sitemap.sys.ini</language>
+            <language tag="fr-FR">fr-FR/com_schuweb_sitemap.ini</language>
+            <language tag="fr-FR">fr-FR/com_schuweb_sitemap.sys.ini</language>
+            <language tag="cs-CZ">cs-CZ/com_schuweb_sitemap.ini</language>
+            <language tag="cs-CZ">cs-CZ/com_schuweb_sitemap.sys.ini</language>
+            <language tag="nl-NL">nl-NL/com_schuweb_sitemap.ini</language>
+            <language tag="nl-NL">nl-NL/com_schuweb_sitemap.sys.ini</language>
+            <language tag="ru-RU">ru-RU/com_schuweb_sitemap.ini</language>
+            <language tag="ru-RU">ru-RU/com_schuweb_sitemap.sys.ini</language>
+        </languages>
+    </administration>
+</extension>

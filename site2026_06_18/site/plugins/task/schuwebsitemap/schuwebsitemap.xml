@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="task" method="upgrade">
+    <name>PLG_TASK_SCHUWEBSITEMAP</name>
+    <author>Sven Schultschik</author>
+    <creationDate>09. November 2025</creationDate>
+    <copyright>Copyright (C) 2024 - 2025 Sven Schultschik. All rights reserved</copyright>
+    <license>https://www.gnu.org/licenses/gpl-3.0.html GNU/GPLv3</license>
+    <authorEmail>extensions@schultschik.de</authorEmail>
+    <authorUrl>extensions.schultschik.de</authorUrl>
+    <version>5.3.2</version>
+    <description>PLG_TASK_SCHUWEBSITEMAP_DESCRIPTION</description>
+    <namespace path="src">SchuWeb\Plugin\Task\SchuWebSitemap</namespace>
+    <files>
+        <folder plugin="schuwebsitemap">services</folder>
+        <folder>src</folder>
+        <folder>forms</folder>
+    </files>
+    <scriptfile>script.php</scriptfile>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_task_schuwebsitemap.ini</language>
+        <language tag="en-GB">en-GB/plg_task_schuwebsitemap.sys.ini</language>
+        <language tag="fr-FR">fr-FR/plg_task_schuwebsitemap.ini</language>
+        <language tag="fr-FR">fr-FR/plg_task_schuwebsitemap.sys.ini</language>
+    </languages>
+</extension>

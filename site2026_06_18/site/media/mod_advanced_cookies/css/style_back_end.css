@@ -1,0 +1,62 @@
+
+.hob_cookie_advanced a {
+    color: #3071a9;
+}
+
+
+
+.hob_cookie_advanced img.hob_cookie_logo {
+    float: left;
+    padding: 0 20px 20px 0;
+}
+
+.hob_cookie_advanced img.hob_cookie_logohob {
+    float: left;
+    padding: 20px;
+}
+
+.hob_cookie_advanced div {
+    padding-bottom: 5px;
+    width: 1000px;
+}
+
+
+.hob_cookie_advanced table {
+    width: 100%;
+    background-color: transparent;
+    border-collapse: collapse;
+    border-spacing: 0;
+
+}
+.hob_cookie_advanced  .licence {
+    color: red;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    border-left: solid 2px red;
+    padding-left: 10px;
+}
+
+.hob_cookie_advanced .hobrgpd_table tr {
+    border-bottom: solid 1px #ffffff;
+    background-color: #f3f3f3;
+
+}
+
+.hob_cookie_advanced .hobrgpd_table td {
+    padding: 5px;
+}
+
+.hob_cookie_advanced .hob_propos {
+    margin-top: 20px;
+    padding: 10px;
+    border: solid 1px #0064B7;
+    border-radius: 0 30px;
+    width: 40%;
+    max-width: 600px;
+
+}
+
+.bold_text {
+    font-weight: bold;
+    font-size: larger;
+}
